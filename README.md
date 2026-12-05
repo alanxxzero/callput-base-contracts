@@ -391,7 +391,7 @@ installing dependencies.
 ```sh
 git clone https://github.com/alanxxzero/callput-base-contracts.git
 cd callput-base-contracts
-git checkout a8f9d836bac766b807b9a9b1feb32dc27ff7b67d
+git checkout 2d74e90b49a01b337cea36ce98c21a73180f6086
 npm ci
 npm run compile
 ```

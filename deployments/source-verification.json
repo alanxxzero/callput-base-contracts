@@ -1,6 +1,7 @@
 {
   "chainId": 8453,
-  "checkedAt": "2026-12-06 KST (2026-12-05 UTC)",
+  "checkedAt": "2026-12-05T18:38:13Z",
+  "checkedDateKST": "2026-12-06",
   "blockNumber": 66519494,
   "blockHash": "0xbf277b3af28bbdc886e02239fdff2058cac2d9b7e6f1d5460109ce7c15070895",
   "total": 118,
