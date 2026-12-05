@@ -1,0 +1,2428 @@
+{
+  "chainId": 8453,
+  "checkedAt": "2026-12-06 KST (2026-12-05 UTC)",
+  "blockNumber": 66519494,
+  "blockHash": "0xbf277b3af28bbdc886e02239fdff2058cac2d9b7e6f1d5460109ce7c15070895",
+  "total": 118,
+  "basescanCounts": {
+    "unverified": 27,
+    "verified_exact": 5,
+    "matching_contract": 85,
+    "verified_genesis": 1
+  },
+  "sourcifyCounts": {
+    "unverified": 48,
+    "match": 10,
+    "exact_match": 60
+  },
+  "limitations": [
+    "BaseScan verified_exact and verified_genesis refer to source published at that address. matching_contract denotes the explorer\u2019s bytecode match to source at another address. unverified means the address page offered source verification.",
+    "Sourcify exact_match includes compiler metadata. match denotes a verified match with differences allowed by Sourcify. Explorer lookups reflect the date of the check.",
+    "Local build comparisons include all 25 CallPut implementations and 21 direct market identifiers. Proxy shells, ProxyAdmin, Safe and external assets are inventoried separately."
+  ],
+  "contracts": [
+    {
+      "address": "0x000ccfe36f03729fe69f33c7b20274c698a0797a",
+      "labels": [
+        "OPTIONS_MARKET implementation"
+      ],
+      "basescan": "unverified",
+      "basescanUrl": "https://basescan.org/address/0x000ccfe36f03729fe69f33c7b20274c698a0797a#code",
+      "sourcify": "unverified",
+      "sourcifyRuntime": null,
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x000ccfe36f03729fe69f33c7b20274c698a0797a",
+      "runtimeHash": "0x7d0763b7cc98b9cc5be55a043d3c2c8746cd4b5e3a2637eb0415cb2ca93f2b65",
+      "basescanCheckedAt": "2026-12-05T18:32:10+00:00",
+      "localBuild": {
+        "contract": "OptionsMarket",
+        "buildGroup": "current",
+        "source": "contracts/OptionsMarket.sol",
+        "comparison": "full_runtime",
+        "compiledRuntimeHash": "0x7d0763b7cc98b9cc5be55a043d3c2c8746cd4b5e3a2637eb0415cb2ca93f2b65",
+        "executableHash": "0xa0fff7c33a469bdd5cad30c8846c5a116c68c5c698796b6d02f3fed75c40906f",
+        "compiledExecutableHash": "0xa0fff7c33a469bdd5cad30c8846c5a116c68c5c698796b6d02f3fed75c40906f"
+      }
+    },
+    {
+      "address": "0x0555E30da8f98308EdB960aa94C0Db47230d2B9c",
+      "labels": [
+        "WBTC"
+      ],
+      "basescan": "verified_exact",
+      "basescanUrl": "https://basescan.org/address/0x0555e30da8f98308edb960aa94c0db47230d2b9c#code",
+      "sourcify": "match",
+      "sourcifyRuntime": "match",
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x0555e30da8f98308edb960aa94c0db47230d2b9c",
+      "runtimeHash": "0xc28b4031dfe1ce6c045d58e0fbdf6d095f11cb9289bca97e627cd22b3c28845f",
+      "basescanCheckedAt": "2026-12-05T18:32:41+00:00"
+    },
+    {
+      "address": "0x05e2bd5b42897018019f4e5309ee363e18efddf6",
+      "labels": [
+        "FEE_DISTRIBUTOR implementation"
+      ],
+      "basescan": "unverified",
+      "basescanUrl": "https://basescan.org/address/0x05e2bd5b42897018019f4e5309ee363e18efddf6#code",
+      "sourcify": "unverified",
+      "sourcifyRuntime": null,
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x05e2bd5b42897018019f4e5309ee363e18efddf6",
+      "runtimeHash": "0x46875522c269653dfbc554c03c3da578381b3ede0c5eba2a27b3261ad08cf559",
+      "basescanCheckedAt": "2026-12-05T18:32:26+00:00",
+      "localBuild": {
+        "contract": "FeeDistributor",
+        "buildGroup": "current",
+        "source": "contracts/peripherals/FeeDistributor.sol",
+        "comparison": "full_runtime",
+        "compiledRuntimeHash": "0x46875522c269653dfbc554c03c3da578381b3ede0c5eba2a27b3261ad08cf559",
+        "executableHash": "0xff2e90de0ec8a936e82d6d088c1276d99a48555a3c3a3cdbcfda70a1eda59529",
+        "compiledExecutableHash": "0xff2e90de0ec8a936e82d6d088c1276d99a48555a3c3a3cdbcfda70a1eda59529"
+      }
+    },
+    {
+      "address": "0x11e66d4a97aB5709Ba1D541D8d01Bb5b733D1Ec2",
+      "labels": [
+        "PLTR_OPTIONS_TOKEN"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0x11e66d4a97ab5709ba1d541d8d01bb5b733d1ec2#code",
+      "sourcify": "match",
+      "sourcifyRuntime": "match",
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x11e66d4a97ab5709ba1d541d8d01bb5b733d1ec2",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "basescanCheckedAt": "2026-12-05T18:34:46+00:00",
+      "basescanMatchingAddress": "0xd0b14797b9D08493392865647384974470202A78",
+      "proxyArtifact": {
+        "artifact": "TransparentUpgradeableProxy",
+        "source": "@openzeppelin/upgrades-core@1.40.0",
+        "comparison": "full_runtime"
+      }
+    },
+    {
+      "address": "0x12180108505230FD5698fE8175F9697a53f389ff",
+      "labels": [
+        "S_VAULT_UTILS"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0x12180108505230fd5698fe8175f9697a53f389ff#code",
+      "sourcify": "exact_match",
+      "sourcifyRuntime": "exact_match",
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x12180108505230fd5698fe8175f9697a53f389ff",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "basescanCheckedAt": "2026-12-05T18:33:08+00:00",
+      "basescanMatchingAddress": "0xd0b14797b9D08493392865647384974470202A78",
+      "proxyArtifact": {
+        "artifact": "TransparentUpgradeableProxy",
+        "source": "@openzeppelin/upgrades-core@1.40.0",
+        "comparison": "full_runtime"
+      }
+    },
+    {
+      "address": "0x182aA7Cb0Eab75E33ee861902B5C49Ae2dD0ce10",
+      "labels": [
+        "PROXY_ADMIN"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0x182aa7cb0eab75e33ee861902b5c49ae2dd0ce10#code",
+      "sourcify": "exact_match",
+      "sourcifyRuntime": "exact_match",
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x182aa7cb0eab75e33ee861902b5c49ae2dd0ce10",
+      "runtimeHash": "0x4e8a5693ecb0da4b8382ea10c4a2de307f3aefc5e894324ea538d420ee085cbc",
+      "basescanCheckedAt": "2026-12-05T18:34:28+00:00",
+      "basescanMatchingAddress": "0x88ed81de2d62849B337c3f31cd84D041bF26A38C",
+      "proxyArtifact": {
+        "artifact": "ProxyAdmin",
+        "source": "@openzeppelin/upgrades-core@1.40.0",
+        "comparison": "full_runtime"
+      }
+    },
+    {
+      "address": "0x1b5a053107C520E09248D8b24e169a4613892957",
+      "labels": [
+        "M_OLP_MANAGER"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0x1b5a053107c520e09248d8b24e169a4613892957#code",
+      "sourcify": "exact_match",
+      "sourcifyRuntime": "exact_match",
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x1b5a053107c520e09248d8b24e169a4613892957",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "basescanCheckedAt": "2026-12-05T18:33:23+00:00",
+      "basescanMatchingAddress": "0xd0b14797b9D08493392865647384974470202A78",
+      "proxyArtifact": {
+        "artifact": "TransparentUpgradeableProxy",
+        "source": "@openzeppelin/upgrades-core@1.40.0",
+        "comparison": "full_runtime"
+      }
+    },
+    {
+      "address": "0x1e2A220B0c054580dD0E0dfE69a7694D9d1D2037",
+      "labels": [
+        "QQQ"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0x1e2a220b0c054580dd0e0dfe69a7694d9d1d2037#code",
+      "sourcify": "unverified",
+      "sourcifyRuntime": null,
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x1e2a220b0c054580dd0e0dfe69a7694d9d1d2037",
+      "runtimeHash": "0x8f48c4f1cb4147bce1eab0faec408c7662af5af1fa0dc41a758226fa8f4cb0b5",
+      "basescanCheckedAt": "2026-12-05T18:33:51+00:00",
+      "basescanMatchingAddress": "0x22832Ecdc92710fC9471a390B0F6f5a947f16474",
+      "localBuild": {
+        "contract": "ERC20",
+        "source": "contracts/tokens/ERC20.sol",
+        "buildGroup": "current",
+        "comparison": "full_runtime",
+        "compiledRuntimeHash": "0x8f48c4f1cb4147bce1eab0faec408c7662af5af1fa0dc41a758226fa8f4cb0b5",
+        "executableHash": "0x9edb9d8f591fc4dded67cdab4a2abff16cd0583e5e0d190269b935eb4a51dfa6",
+        "compiledExecutableHash": "0x9edb9d8f591fc4dded67cdab4a2abff16cd0583e5e0d190269b935eb4a51dfa6"
+      }
+    },
+    {
+      "address": "0x212Ba97E9341C97B6E88B8c92dfCFC37B6950c17",
+      "labels": [
+        "M_REWARD_TRACKER"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0x212ba97e9341c97b6e88b8c92dfcfc37b6950c17#code",
+      "sourcify": "exact_match",
+      "sourcifyRuntime": "exact_match",
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x212ba97e9341c97b6e88b8c92dfcfc37b6950c17",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "basescanCheckedAt": "2026-12-05T18:33:27+00:00",
+      "basescanMatchingAddress": "0xd0b14797b9D08493392865647384974470202A78",
+      "proxyArtifact": {
+        "artifact": "TransparentUpgradeableProxy",
+        "source": "@openzeppelin/upgrades-core@1.40.0",
+        "comparison": "full_runtime"
+      }
+    },
+    {
+      "address": "0x22832Ecdc92710fC9471a390B0F6f5a947f16474",
+      "labels": [
+        "HOOD"
+      ],
+      "basescan": "verified_exact",
+      "basescanUrl": "https://basescan.org/address/0x22832ecdc92710fc9471a390b0f6f5a947f16474#code",
+      "sourcify": "exact_match",
+      "sourcifyRuntime": "exact_match",
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x22832ecdc92710fc9471a390b0f6f5a947f16474",
+      "runtimeHash": "0x8f48c4f1cb4147bce1eab0faec408c7662af5af1fa0dc41a758226fa8f4cb0b5",
+      "basescanCheckedAt": "2026-12-05T18:34:47+00:00",
+      "localBuild": {
+        "contract": "ERC20",
+        "source": "contracts/tokens/ERC20.sol",
+        "buildGroup": "current",
+        "comparison": "full_runtime",
+        "compiledRuntimeHash": "0x8f48c4f1cb4147bce1eab0faec408c7662af5af1fa0dc41a758226fa8f4cb0b5",
+        "executableHash": "0x9edb9d8f591fc4dded67cdab4a2abff16cd0583e5e0d190269b935eb4a51dfa6",
+        "compiledExecutableHash": "0x9edb9d8f591fc4dded67cdab4a2abff16cd0583e5e0d190269b935eb4a51dfa6"
+      }
+    },
+    {
+      "address": "0x24703D4D9EC6F260Bd72F19d4df2833f0b5439e5",
+      "labels": [
+        "META"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0x24703d4d9ec6f260bd72f19d4df2833f0b5439e5#code",
+      "sourcify": "unverified",
+      "sourcifyRuntime": null,
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x24703d4d9ec6f260bd72f19d4df2833f0b5439e5",
+      "runtimeHash": "0x8f48c4f1cb4147bce1eab0faec408c7662af5af1fa0dc41a758226fa8f4cb0b5",
+      "basescanCheckedAt": "2026-12-05T18:34:29+00:00",
+      "basescanMatchingAddress": "0x22832Ecdc92710fC9471a390B0F6f5a947f16474",
+      "localBuild": {
+        "contract": "ERC20",
+        "source": "contracts/tokens/ERC20.sol",
+        "buildGroup": "current",
+        "comparison": "full_runtime",
+        "compiledRuntimeHash": "0x8f48c4f1cb4147bce1eab0faec408c7662af5af1fa0dc41a758226fa8f4cb0b5",
+        "executableHash": "0x9edb9d8f591fc4dded67cdab4a2abff16cd0583e5e0d190269b935eb4a51dfa6",
+        "compiledExecutableHash": "0x9edb9d8f591fc4dded67cdab4a2abff16cd0583e5e0d190269b935eb4a51dfa6"
+      }
+    },
+    {
+      "address": "0x29fcb43b46531bca003ddc8fcb67ffe91900c762",
+      "labels": [
+        "GOVERNANCE_SAFE implementation"
+      ],
+      "basescan": "verified_exact",
+      "basescanUrl": "https://basescan.org/address/0x29fcb43b46531bca003ddc8fcb67ffe91900c762#code",
+      "sourcify": "exact_match",
+      "sourcifyRuntime": "exact_match",
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x29fcb43b46531bca003ddc8fcb67ffe91900c762",
+      "runtimeHash": "0xb1f926978a0f44a2c0ec8fe822418ae969bd8c3f18d61e5103100339894f81ff",
+      "basescanCheckedAt": "2026-12-05T18:32:38+00:00"
+    },
+    {
+      "address": "0x2Ad942ca8F22761CDc5F40FDb70Dd5ac5fF40641",
+      "labels": [
+        "COIN_OPTIONS_TOKEN"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0x2ad942ca8f22761cdc5f40fdb70dd5ac5ff40641#code",
+      "sourcify": "exact_match",
+      "sourcifyRuntime": "exact_match",
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x2ad942ca8f22761cdc5f40fdb70dd5ac5ff40641",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "basescanCheckedAt": "2026-12-05T18:34:02+00:00",
+      "basescanMatchingAddress": "0xd0b14797b9D08493392865647384974470202A78",
+      "proxyArtifact": {
+        "artifact": "TransparentUpgradeableProxy",
+        "source": "@openzeppelin/upgrades-core@1.40.0",
+        "comparison": "full_runtime"
+      }
+    },
+    {
+      "address": "0x2b177DA7e990eabbF1cA3EE3cbeDf2cFF453f071",
+      "labels": [
+        "SPCX"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0x2b177da7e990eabbf1ca3ee3cbedf2cff453f071#code",
+      "sourcify": "unverified",
+      "sourcifyRuntime": null,
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x2b177da7e990eabbf1ca3ee3cbedf2cff453f071",
+      "runtimeHash": "0x8f48c4f1cb4147bce1eab0faec408c7662af5af1fa0dc41a758226fa8f4cb0b5",
+      "basescanCheckedAt": "2026-12-05T18:34:04+00:00",
+      "basescanMatchingAddress": "0x22832Ecdc92710fC9471a390B0F6f5a947f16474",
+      "localBuild": {
+        "contract": "ERC20",
+        "source": "contracts/tokens/ERC20.sol",
+        "buildGroup": "current",
+        "comparison": "full_runtime",
+        "compiledRuntimeHash": "0x8f48c4f1cb4147bce1eab0faec408c7662af5af1fa0dc41a758226fa8f4cb0b5",
+        "executableHash": "0x9edb9d8f591fc4dded67cdab4a2abff16cd0583e5e0d190269b935eb4a51dfa6",
+        "compiledExecutableHash": "0x9edb9d8f591fc4dded67cdab4a2abff16cd0583e5e0d190269b935eb4a51dfa6"
+      }
+    },
+    {
+      "address": "0x2ce6311ddae708829bc0784c967b7d77d19fd779",
+      "labels": [
+        "USDC implementation"
+      ],
+      "basescan": "verified_exact",
+      "basescanUrl": "https://basescan.org/address/0x2ce6311ddae708829bc0784c967b7d77d19fd779#code",
+      "sourcify": "exact_match",
+      "sourcifyRuntime": "exact_match",
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x2ce6311ddae708829bc0784c967b7d77d19fd779",
+      "runtimeHash": "0x11b75a237997ab8328f65b2d5a55c10f0346d0a175741ed42ddf4f2c66b9e873",
+      "basescanCheckedAt": "2026-12-05T18:32:06+00:00"
+    },
+    {
+      "address": "0x2f36a53a123426799a752dE9db0d0Fda3481e4D5",
+      "labels": [
+        "S_OLP_QUEUE"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0x2f36a53a123426799a752de9db0d0fda3481e4d5#code",
+      "sourcify": "exact_match",
+      "sourcifyRuntime": "exact_match",
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x2f36a53a123426799a752de9db0d0fda3481e4d5",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "basescanCheckedAt": "2026-12-05T18:33:37+00:00",
+      "basescanMatchingAddress": "0xd0b14797b9D08493392865647384974470202A78",
+      "proxyArtifact": {
+        "artifact": "TransparentUpgradeableProxy",
+        "source": "@openzeppelin/upgrades-core@1.40.0",
+        "comparison": "full_runtime"
+      }
+    },
+    {
+      "address": "0x30da29bdd2e620d0a406d2f238f866d31019305b",
+      "labels": [
+        "S_OLP_MANAGER implementation",
+        "M_OLP_MANAGER implementation",
+        "L_OLP_MANAGER implementation"
+      ],
+      "basescan": "unverified",
+      "basescanUrl": "https://basescan.org/address/0x30da29bdd2e620d0a406d2f238f866d31019305b#code",
+      "sourcify": "unverified",
+      "sourcifyRuntime": null,
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x30da29bdd2e620d0a406d2f238f866d31019305b",
+      "runtimeHash": "0x268b7a228deaf9122128d85b3e075819bc5ad773f1d4c6400bc761f41817b848",
+      "basescanCheckedAt": "2026-12-05T18:32:17+00:00",
+      "localBuild": {
+        "contract": "OlpManager",
+        "buildGroup": "current",
+        "source": "contracts/OlpManager.sol",
+        "comparison": "full_runtime",
+        "compiledRuntimeHash": "0x268b7a228deaf9122128d85b3e075819bc5ad773f1d4c6400bc761f41817b848",
+        "executableHash": "0x563ab933f8aa6f9a6adb07aab5ec76c528b44c0e65839162be81b7e45f8d50f2",
+        "compiledExecutableHash": "0x563ab933f8aa6f9a6adb07aab5ec76c528b44c0e65839162be81b7e45f8d50f2"
+      }
+    },
+    {
+      "address": "0x321C9BaC0F88A84E942857377B5550e830431AF6",
+      "labels": [
+        "REFERRAL"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0x321c9bac0f88a84e942857377b5550e830431af6#code",
+      "sourcify": "exact_match",
+      "sourcifyRuntime": "exact_match",
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x321c9bac0f88a84e942857377b5550e830431af6",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "basescanCheckedAt": "2026-12-05T18:34:26+00:00",
+      "basescanMatchingAddress": "0xd0b14797b9D08493392865647384974470202A78",
+      "proxyArtifact": {
+        "artifact": "TransparentUpgradeableProxy",
+        "source": "@openzeppelin/upgrades-core@1.40.0",
+        "comparison": "full_runtime"
+      }
+    },
+    {
+      "address": "0x34014a1f7e635831b3f072fa87dc520437c09a72",
+      "labels": [
+        "POSITION_VALUE_FEED implementation"
+      ],
+      "basescan": "unverified",
+      "basescanUrl": "https://basescan.org/address/0x34014a1f7e635831b3f072fa87dc520437c09a72#code",
+      "sourcify": "unverified",
+      "sourcifyRuntime": null,
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x34014a1f7e635831b3f072fa87dc520437c09a72",
+      "runtimeHash": "0x9a470be0814bb0d045e523970edc1da0a87a48c97df43846b986495bbc4da393",
+      "basescanCheckedAt": "2026-12-05T18:32:31+00:00",
+      "localBuild": {
+        "contract": "PositionValueFeed",
+        "buildGroup": "current",
+        "source": "contracts/oracles/PositionValueFeed.sol",
+        "comparison": "full_runtime",
+        "compiledRuntimeHash": "0x9a470be0814bb0d045e523970edc1da0a87a48c97df43846b986495bbc4da393",
+        "executableHash": "0x248231d7420317e54b3cddefcd7d2157f11c431f7006f9735e2564ee54ce8d55",
+        "compiledExecutableHash": "0x248231d7420317e54b3cddefcd7d2157f11c431f7006f9735e2564ee54ce8d55"
+      }
+    },
+    {
+      "address": "0x3886905F9990943631c252ebe01F53FA964f49Fa",
+      "labels": [
+        "QQQ_OPTIONS_TOKEN"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0x3886905f9990943631c252ebe01f53fa964f49fa#code",
+      "sourcify": "exact_match",
+      "sourcifyRuntime": "exact_match",
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x3886905f9990943631c252ebe01f53fa964f49fa",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "basescanCheckedAt": "2026-12-05T18:33:52+00:00",
+      "basescanMatchingAddress": "0xd0b14797b9D08493392865647384974470202A78",
+      "proxyArtifact": {
+        "artifact": "TransparentUpgradeableProxy",
+        "source": "@openzeppelin/upgrades-core@1.40.0",
+        "comparison": "full_runtime"
+      }
+    },
+    {
+      "address": "0x3F992965F0E8DC7A11FbF34591040C66dF324678",
+      "labels": [
+        "M_OLP_QUEUE"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0x3f992965f0e8dc7a11fbf34591040c66df324678#code",
+      "sourcify": "exact_match",
+      "sourcifyRuntime": "exact_match",
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x3f992965f0e8dc7a11fbf34591040c66df324678",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "basescanCheckedAt": "2026-12-05T18:33:38+00:00",
+      "basescanMatchingAddress": "0xd0b14797b9D08493392865647384974470202A78",
+      "proxyArtifact": {
+        "artifact": "TransparentUpgradeableProxy",
+        "source": "@openzeppelin/upgrades-core@1.40.0",
+        "comparison": "full_runtime"
+      }
+    },
+    {
+      "address": "0x4200000000000000000000000000000000000006",
+      "labels": [
+        "WETH"
+      ],
+      "basescan": "verified_genesis",
+      "basescanUrl": "https://basescan.org/address/0x4200000000000000000000000000000000000006#code",
+      "sourcify": "match",
+      "sourcifyRuntime": "match",
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x4200000000000000000000000000000000000006",
+      "runtimeHash": "0x8a3a1f6a9f9dce633117adee5b458245835a8645a8c8726a26382a4622508b1c",
+      "basescanCheckedAt": "2026-12-05T18:32:42+00:00"
+    },
+    {
+      "address": "0x4535c9d93b2db132f7049b6ac49ccf3e8bfe343e",
+      "labels": [
+        "CONTROLLER implementation"
+      ],
+      "basescan": "unverified",
+      "basescanUrl": "https://basescan.org/address/0x4535c9d93b2db132f7049b6ac49ccf3e8bfe343e#code",
+      "sourcify": "unverified",
+      "sourcifyRuntime": null,
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x4535c9d93b2db132f7049b6ac49ccf3e8bfe343e",
+      "runtimeHash": "0x2f986618ebe59b2bdea99d7377fd15e12c882881cc4e44d946207669af378d6b",
+      "basescanCheckedAt": "2026-12-05T18:32:13+00:00",
+      "localBuild": {
+        "contract": "Controller",
+        "buildGroup": "historical",
+        "source": "contracts/Controller.sol",
+        "comparison": "full_runtime",
+        "compiledRuntimeHash": "0x2f986618ebe59b2bdea99d7377fd15e12c882881cc4e44d946207669af378d6b",
+        "executableHash": "0xd462f21f0001bd33b45b3307a9672cf9bcc1c604f30d62e0afb91d47998d3be3",
+        "compiledExecutableHash": "0xd462f21f0001bd33b45b3307a9672cf9bcc1c604f30d62e0afb91d47998d3be3"
+      }
+    },
+    {
+      "address": "0x45a0D59e1Af36F29c429394e10272a582553877d",
+      "labels": [
+        "CRCL_OPTIONS_TOKEN"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0x45a0d59e1af36f29c429394e10272a582553877d#code",
+      "sourcify": "match",
+      "sourcifyRuntime": "match",
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x45a0d59e1af36f29c429394e10272a582553877d",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "basescanCheckedAt": "2026-12-05T18:34:38+00:00",
+      "basescanMatchingAddress": "0xd0b14797b9D08493392865647384974470202A78",
+      "proxyArtifact": {
+        "artifact": "TransparentUpgradeableProxy",
+        "source": "@openzeppelin/upgrades-core@1.40.0",
+        "comparison": "full_runtime"
+      }
+    },
+    {
+      "address": "0x465AdA83Fe637A8eb978bCDEc6525bBE4BAccD92",
+      "labels": [
+        "L_REWARD_TRACKER"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0x465ada83fe637a8eb978bcdec6525bbe4baccd92#code",
+      "sourcify": "exact_match",
+      "sourcifyRuntime": "exact_match",
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x465ada83fe637a8eb978bcdec6525bbe4baccd92",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "basescanCheckedAt": "2026-12-05T18:33:28+00:00",
+      "basescanMatchingAddress": "0xd0b14797b9D08493392865647384974470202A78",
+      "proxyArtifact": {
+        "artifact": "TransparentUpgradeableProxy",
+        "source": "@openzeppelin/upgrades-core@1.40.0",
+        "comparison": "full_runtime"
+      }
+    },
+    {
+      "address": "0x4a0db9B000F2917f799E20e6eEBbd7791113947c",
+      "labels": [
+        "L_OLP_MANAGER"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0x4a0db9b000f2917f799e20e6eebbd7791113947c#code",
+      "sourcify": "exact_match",
+      "sourcifyRuntime": "exact_match",
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x4a0db9b000f2917f799e20e6eebbd7791113947c",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "basescanCheckedAt": "2026-12-05T18:33:24+00:00",
+      "basescanMatchingAddress": "0xd0b14797b9D08493392865647384974470202A78",
+      "proxyArtifact": {
+        "artifact": "TransparentUpgradeableProxy",
+        "source": "@openzeppelin/upgrades-core@1.40.0",
+        "comparison": "full_runtime"
+      }
+    },
+    {
+      "address": "0x4dee94ebc8b48e25d6b9c7c730b873b38a4d8762",
+      "labels": [
+        "S_REWARD_TRACKER implementation",
+        "M_REWARD_TRACKER implementation",
+        "L_REWARD_TRACKER implementation"
+      ],
+      "basescan": "unverified",
+      "basescanUrl": "https://basescan.org/address/0x4dee94ebc8b48e25d6b9c7c730b873b38a4d8762#code",
+      "sourcify": "unverified",
+      "sourcifyRuntime": null,
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x4dee94ebc8b48e25d6b9c7c730b873b38a4d8762",
+      "runtimeHash": "0x2a2bff55a991b1f9aaf4a2833776458bd6bc451a1e2d951495f66726bcdfcbeb",
+      "basescanCheckedAt": "2026-12-05T18:32:19+00:00",
+      "localBuild": {
+        "contract": "RewardTracker",
+        "buildGroup": "current",
+        "source": "contracts/staking/RewardTracker.sol",
+        "comparison": "full_runtime",
+        "compiledRuntimeHash": "0x2a2bff55a991b1f9aaf4a2833776458bd6bc451a1e2d951495f66726bcdfcbeb",
+        "executableHash": "0x8d6c7c8e5c77b18910225822c10084972c97ad39de870b3de97b8fa068aacda1",
+        "compiledExecutableHash": "0x8d6c7c8e5c77b18910225822c10084972c97ad39de870b3de97b8fa068aacda1"
+      }
+    },
+    {
+      "address": "0x4f7A323E1067286962553269bA98386a5b44b118",
+      "labels": [
+        "NVDA_OPTIONS_TOKEN"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0x4f7a323e1067286962553269ba98386a5b44b118#code",
+      "sourcify": "exact_match",
+      "sourcifyRuntime": "exact_match",
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x4f7a323e1067286962553269ba98386a5b44b118",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "basescanCheckedAt": "2026-12-05T18:34:00+00:00",
+      "basescanMatchingAddress": "0xd0b14797b9D08493392865647384974470202A78",
+      "proxyArtifact": {
+        "artifact": "TransparentUpgradeableProxy",
+        "source": "@openzeppelin/upgrades-core@1.40.0",
+        "comparison": "full_runtime"
+      }
+    },
+    {
+      "address": "0x5031aa107820158cc6ce24687c37e71c9d8c6cb4",
+      "labels": [
+        "POSITION_MANAGER implementation"
+      ],
+      "basescan": "unverified",
+      "basescanUrl": "https://basescan.org/address/0x5031aa107820158cc6ce24687c37e71c9d8c6cb4#code",
+      "sourcify": "unverified",
+      "sourcifyRuntime": null,
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x5031aa107820158cc6ce24687c37e71c9d8c6cb4",
+      "runtimeHash": "0xa13f81abb6611e537900bafaffe4b39fa780ced96eefbcf4ab4c7117a816113d",
+      "basescanCheckedAt": "2026-12-05T18:32:24+00:00",
+      "localBuild": {
+        "contract": "PositionManager",
+        "buildGroup": "historical",
+        "source": "contracts/PositionManager.sol",
+        "comparison": "full_runtime",
+        "compiledRuntimeHash": "0xa13f81abb6611e537900bafaffe4b39fa780ced96eefbcf4ab4c7117a816113d",
+        "executableHash": "0x993748be6a34438ea1b168f7cee12fbf9e2296b8c2c8e9d64444dd03662c0924",
+        "compiledExecutableHash": "0x993748be6a34438ea1b168f7cee12fbf9e2296b8c2c8e9d64444dd03662c0924"
+      }
+    },
+    {
+      "address": "0x5100b47F48aAf1b31f9Af29c8E9D27823385a131",
+      "labels": [
+        "EWY"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0x5100b47f48aaf1b31f9af29c8e9d27823385a131#code",
+      "sourcify": "unverified",
+      "sourcifyRuntime": null,
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x5100b47f48aaf1b31f9af29c8e9d27823385a131",
+      "runtimeHash": "0x8f48c4f1cb4147bce1eab0faec408c7662af5af1fa0dc41a758226fa8f4cb0b5",
+      "basescanCheckedAt": "2026-12-05T18:33:56+00:00",
+      "basescanMatchingAddress": "0x22832Ecdc92710fC9471a390B0F6f5a947f16474",
+      "localBuild": {
+        "contract": "ERC20",
+        "source": "contracts/tokens/ERC20.sol",
+        "buildGroup": "current",
+        "comparison": "full_runtime",
+        "compiledRuntimeHash": "0x8f48c4f1cb4147bce1eab0faec408c7662af5af1fa0dc41a758226fa8f4cb0b5",
+        "executableHash": "0x9edb9d8f591fc4dded67cdab4a2abff16cd0583e5e0d190269b935eb4a51dfa6",
+        "compiledExecutableHash": "0x9edb9d8f591fc4dded67cdab4a2abff16cd0583e5e0d190269b935eb4a51dfa6"
+      }
+    },
+    {
+      "address": "0x52ca26e783aa02bd98ba6caa21c12ed3eee6ac3b",
+      "labels": [
+        "OPTIONS_AUTHORITY implementation"
+      ],
+      "basescan": "unverified",
+      "basescanUrl": "https://basescan.org/address/0x52ca26e783aa02bd98ba6caa21c12ed3eee6ac3b#code",
+      "sourcify": "unverified",
+      "sourcifyRuntime": null,
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x52ca26e783aa02bd98ba6caa21c12ed3eee6ac3b",
+      "runtimeHash": "0xb99960955a647f8a4b65235e22618b3cd86a029bc1dc96bf764843bdd1c41753",
+      "basescanCheckedAt": "2026-12-05T18:32:07+00:00",
+      "localBuild": {
+        "contract": "OptionsAuthority",
+        "buildGroup": "current",
+        "source": "contracts/OptionsAuthority.sol",
+        "comparison": "full_runtime",
+        "compiledRuntimeHash": "0xb99960955a647f8a4b65235e22618b3cd86a029bc1dc96bf764843bdd1c41753",
+        "executableHash": "0x41796560e8bb96613aee0a34fbb96f4e74666ae10e90015c5b6ef3a22767248b",
+        "compiledExecutableHash": "0x41796560e8bb96613aee0a34fbb96f4e74666ae10e90015c5b6ef3a22767248b"
+      }
+    },
+    {
+      "address": "0x54a5b13eaee6e9539cc32c9cc4c887fd80810842",
+      "labels": [
+        "S_OLP implementation",
+        "M_OLP implementation",
+        "L_OLP implementation"
+      ],
+      "basescan": "unverified",
+      "basescanUrl": "https://basescan.org/address/0x54a5b13eaee6e9539cc32c9cc4c887fd80810842#code",
+      "sourcify": "unverified",
+      "sourcifyRuntime": null,
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x54a5b13eaee6e9539cc32c9cc4c887fd80810842",
+      "runtimeHash": "0x23b95c5d808686764c51585048ee3d2996b9a38a7edefd3fe8e3779a4339b63b",
+      "basescanCheckedAt": "2026-12-05T18:32:16+00:00",
+      "localBuild": {
+        "contract": "OLP",
+        "buildGroup": "current",
+        "source": "contracts/tokens/OLP.sol",
+        "comparison": "full_runtime",
+        "compiledRuntimeHash": "0x23b95c5d808686764c51585048ee3d2996b9a38a7edefd3fe8e3779a4339b63b",
+        "executableHash": "0x5d8ed8793749bbecdab6913cb8b814315ad43405ed55b11def96a9e1f927f537",
+        "compiledExecutableHash": "0x5d8ed8793749bbecdab6913cb8b814315ad43405ed55b11def96a9e1f927f537"
+      }
+    },
+    {
+      "address": "0x56b7dc3bc57bcc70674c42b14fe2d496cf742cd6",
+      "labels": [
+        "SPOT_PRICE_FEED implementation"
+      ],
+      "basescan": "unverified",
+      "basescanUrl": "https://basescan.org/address/0x56b7dc3bc57bcc70674c42b14fe2d496cf742cd6#code",
+      "sourcify": "unverified",
+      "sourcifyRuntime": null,
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x56b7dc3bc57bcc70674c42b14fe2d496cf742cd6",
+      "runtimeHash": "0x82623c7b5e9b5fb1ce68f318e6c03dbcd0cb6e60e0954efd3f2a574353f60832",
+      "basescanCheckedAt": "2026-12-05T18:32:33+00:00",
+      "localBuild": {
+        "contract": "SpotPriceFeed",
+        "buildGroup": "current",
+        "source": "contracts/oracles/SpotPriceFeed.sol",
+        "comparison": "full_runtime",
+        "compiledRuntimeHash": "0x82623c7b5e9b5fb1ce68f318e6c03dbcd0cb6e60e0954efd3f2a574353f60832",
+        "executableHash": "0x327464a68cd7b8e75fd99791e93b735febf705c823ca8100152cbd8f556f9cea",
+        "compiledExecutableHash": "0x327464a68cd7b8e75fd99791e93b735febf705c823ca8100152cbd8f556f9cea"
+      }
+    },
+    {
+      "address": "0x596fc712f3e46995eee5a01ff21bc3dac9f3eaff",
+      "labels": [
+        "S_REWARD_ROUTER_V2 implementation",
+        "M_REWARD_ROUTER_V2 implementation",
+        "L_REWARD_ROUTER_V2 implementation"
+      ],
+      "basescan": "unverified",
+      "basescanUrl": "https://basescan.org/address/0x596fc712f3e46995eee5a01ff21bc3dac9f3eaff#code",
+      "sourcify": "unverified",
+      "sourcifyRuntime": null,
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x596fc712f3e46995eee5a01ff21bc3dac9f3eaff",
+      "runtimeHash": "0xdcf7bf575f274a6953642bf94195676712c44c39b82950583eeed6efc0ea3495",
+      "basescanCheckedAt": "2026-12-05T18:32:21+00:00",
+      "localBuild": {
+        "contract": "RewardRouterV2",
+        "buildGroup": "current",
+        "source": "contracts/staking/RewardRouterV2.sol",
+        "comparison": "full_runtime",
+        "compiledRuntimeHash": "0xdcf7bf575f274a6953642bf94195676712c44c39b82950583eeed6efc0ea3495",
+        "executableHash": "0x3661a5a2f6f90f7206d659f70a92d25871d076467bc505c6ee7128a285f47f59",
+        "compiledExecutableHash": "0x3661a5a2f6f90f7206d659f70a92d25871d076467bc505c6ee7128a285f47f59"
+      }
+    },
+    {
+      "address": "0x5CA572Ebd1473858d4Fb91e52573450022a625d2",
+      "labels": [
+        "S_OLP"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0x5ca572ebd1473858d4fb91e52573450022a625d2#code",
+      "sourcify": "exact_match",
+      "sourcifyRuntime": "exact_match",
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x5ca572ebd1473858d4fb91e52573450022a625d2",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "basescanCheckedAt": "2026-12-05T18:33:17+00:00",
+      "basescanMatchingAddress": "0xd0b14797b9D08493392865647384974470202A78",
+      "proxyArtifact": {
+        "artifact": "TransparentUpgradeableProxy",
+        "source": "@openzeppelin/upgrades-core@1.40.0",
+        "comparison": "full_runtime"
+      }
+    },
+    {
+      "address": "0x636CDdd2F8b18193Fea67e46F904a92706407316",
+      "labels": [
+        "GOVERNANCE_SAFE"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0x636cddd2f8b18193fea67e46f904a92706407316#code",
+      "sourcify": "exact_match",
+      "sourcifyRuntime": "exact_match",
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x636cddd2f8b18193fea67e46f904a92706407316",
+      "runtimeHash": "0xd7d408ebcd99b2b70be43e20253d6d92a8ea8fab29bd3be7f55b10032331fb4c",
+      "basescanCheckedAt": "2026-12-05T18:34:55+00:00",
+      "basescanMatchingAddress": "0x2E6C632a9BFDBCA9299E376e5E7A4e029aC35Bf0"
+    },
+    {
+      "address": "0x639c3fa6E74eDAA3b3A864b1509d6a4E00980bb6",
+      "labels": [
+        "L_REWARD_DISTRIBUTOR"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0x639c3fa6e74edaa3b3a864b1509d6a4e00980bb6#code",
+      "sourcify": "exact_match",
+      "sourcifyRuntime": "exact_match",
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x639c3fa6e74edaa3b3a864b1509d6a4e00980bb6",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "basescanCheckedAt": "2026-12-05T18:33:32+00:00",
+      "basescanMatchingAddress": "0xd0b14797b9D08493392865647384974470202A78",
+      "proxyArtifact": {
+        "artifact": "TransparentUpgradeableProxy",
+        "source": "@openzeppelin/upgrades-core@1.40.0",
+        "comparison": "full_runtime"
+      }
+    },
+    {
+      "address": "0x63DF674D0ae251e6041860fe52FF65189D3f4dd5",
+      "labels": [
+        "MSFT"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0x63df674d0ae251e6041860fe52ff65189d3f4dd5#code",
+      "sourcify": "unverified",
+      "sourcifyRuntime": null,
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x63df674d0ae251e6041860fe52ff65189d3f4dd5",
+      "runtimeHash": "0x8f48c4f1cb4147bce1eab0faec408c7662af5af1fa0dc41a758226fa8f4cb0b5",
+      "basescanCheckedAt": "2026-12-05T18:34:42+00:00",
+      "basescanMatchingAddress": "0x22832Ecdc92710fC9471a390B0F6f5a947f16474",
+      "localBuild": {
+        "contract": "ERC20",
+        "source": "contracts/tokens/ERC20.sol",
+        "buildGroup": "current",
+        "comparison": "full_runtime",
+        "compiledRuntimeHash": "0x8f48c4f1cb4147bce1eab0faec408c7662af5af1fa0dc41a758226fa8f4cb0b5",
+        "executableHash": "0x9edb9d8f591fc4dded67cdab4a2abff16cd0583e5e0d190269b935eb4a51dfa6",
+        "compiledExecutableHash": "0x9edb9d8f591fc4dded67cdab4a2abff16cd0583e5e0d190269b935eb4a51dfa6"
+      }
+    },
+    {
+      "address": "0x648DE615abD9339F5C85ed00cfD946C69BF858fA",
+      "labels": [
+        "ETH_OPTIONS_TOKEN"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0x648de615abd9339f5c85ed00cfd946c69bf858fa#code",
+      "sourcify": "exact_match",
+      "sourcifyRuntime": "exact_match",
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x648de615abd9339f5c85ed00cfd946c69bf858fa",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "basescanCheckedAt": "2026-12-05T18:33:47+00:00",
+      "basescanMatchingAddress": "0xd0b14797b9D08493392865647384974470202A78",
+      "proxyArtifact": {
+        "artifact": "TransparentUpgradeableProxy",
+        "source": "@openzeppelin/upgrades-core@1.40.0",
+        "comparison": "full_runtime"
+      }
+    },
+    {
+      "address": "0x667cAeBB1504b05d10A337b7623632b41441Ee82",
+      "labels": [
+        "GOOGL_OPTIONS_TOKEN"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0x667caebb1504b05d10a337b7623632b41441ee82#code",
+      "sourcify": "match",
+      "sourcifyRuntime": "match",
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x667caebb1504b05d10a337b7623632b41441ee82",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "basescanCheckedAt": "2026-12-05T18:34:33+00:00",
+      "basescanMatchingAddress": "0xd0b14797b9D08493392865647384974470202A78",
+      "proxyArtifact": {
+        "artifact": "TransparentUpgradeableProxy",
+        "source": "@openzeppelin/upgrades-core@1.40.0",
+        "comparison": "full_runtime"
+      }
+    },
+    {
+      "address": "0x682692bEBb8B084Bc4d59e388f0726D55544CFd3",
+      "labels": [
+        "AMZN"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0x682692bebb8b084bc4d59e388f0726d55544cfd3#code",
+      "sourcify": "unverified",
+      "sourcifyRuntime": null,
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x682692bebb8b084bc4d59e388f0726d55544cfd3",
+      "runtimeHash": "0x8f48c4f1cb4147bce1eab0faec408c7662af5af1fa0dc41a758226fa8f4cb0b5",
+      "basescanCheckedAt": "2026-12-05T18:34:39+00:00",
+      "basescanMatchingAddress": "0x22832Ecdc92710fC9471a390B0F6f5a947f16474",
+      "localBuild": {
+        "contract": "ERC20",
+        "source": "contracts/tokens/ERC20.sol",
+        "buildGroup": "current",
+        "comparison": "full_runtime",
+        "compiledRuntimeHash": "0x8f48c4f1cb4147bce1eab0faec408c7662af5af1fa0dc41a758226fa8f4cb0b5",
+        "executableHash": "0x9edb9d8f591fc4dded67cdab4a2abff16cd0583e5e0d190269b935eb4a51dfa6",
+        "compiledExecutableHash": "0x9edb9d8f591fc4dded67cdab4a2abff16cd0583e5e0d190269b935eb4a51dfa6"
+      }
+    },
+    {
+      "address": "0x68D167810e044641cc44178063a185BeA0F6EFf0",
+      "labels": [
+        "EWY_OPTIONS_TOKEN"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0x68d167810e044641cc44178063a185bea0f6eff0#code",
+      "sourcify": "exact_match",
+      "sourcifyRuntime": "exact_match",
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x68d167810e044641cc44178063a185bea0f6eff0",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "basescanCheckedAt": "2026-12-05T18:33:57+00:00",
+      "basescanMatchingAddress": "0xd0b14797b9D08493392865647384974470202A78",
+      "proxyArtifact": {
+        "artifact": "TransparentUpgradeableProxy",
+        "source": "@openzeppelin/upgrades-core@1.40.0",
+        "comparison": "full_runtime"
+      }
+    },
+    {
+      "address": "0x6ad232A0dD0D26Dc54e1117e7b7Dc548BE4eB652",
+      "labels": [
+        "POSITION_VALUE_FEED"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0x6ad232a0dd0d26dc54e1117e7b7dc548be4eb652#code",
+      "sourcify": "exact_match",
+      "sourcifyRuntime": "exact_match",
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x6ad232a0dd0d26dc54e1117e7b7dc548be4eb652",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "basescanCheckedAt": "2026-12-05T18:34:20+00:00",
+      "basescanMatchingAddress": "0xd0b14797b9D08493392865647384974470202A78",
+      "proxyArtifact": {
+        "artifact": "TransparentUpgradeableProxy",
+        "source": "@openzeppelin/upgrades-core@1.40.0",
+        "comparison": "full_runtime"
+      }
+    },
+    {
+      "address": "0x6B904748Fb58D24500638570Cd7ACd520FBD31dc",
+      "labels": [
+        "HOOD_OPTIONS_TOKEN"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0x6b904748fb58d24500638570cd7acd520fbd31dc#code",
+      "sourcify": "match",
+      "sourcifyRuntime": "match",
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x6b904748fb58d24500638570cd7acd520fbd31dc",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "basescanCheckedAt": "2026-12-05T18:34:48+00:00",
+      "basescanMatchingAddress": "0xd0b14797b9D08493392865647384974470202A78",
+      "proxyArtifact": {
+        "artifact": "TransparentUpgradeableProxy",
+        "source": "@openzeppelin/upgrades-core@1.40.0",
+        "comparison": "full_runtime"
+      }
+    },
+    {
+      "address": "0x6B9D16FE5DA5076137EB8Fc7eaDCf30ADeE82Be3",
+      "labels": [
+        "L_REWARD_ROUTER_V2"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0x6b9d16fe5da5076137eb8fc7eadcf30adee82be3#code",
+      "sourcify": "exact_match",
+      "sourcifyRuntime": "exact_match",
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x6b9d16fe5da5076137eb8fc7eadcf30adee82be3",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "basescanCheckedAt": "2026-12-05T18:33:36+00:00",
+      "basescanMatchingAddress": "0xd0b14797b9D08493392865647384974470202A78",
+      "proxyArtifact": {
+        "artifact": "TransparentUpgradeableProxy",
+        "source": "@openzeppelin/upgrades-core@1.40.0",
+        "comparison": "full_runtime"
+      }
+    },
+    {
+      "address": "0x6c924658acce3be7d3ee7c6277f83ea1ec920a5a",
+      "labels": [
+        "REFERRAL implementation"
+      ],
+      "basescan": "unverified",
+      "basescanUrl": "https://basescan.org/address/0x6c924658acce3be7d3ee7c6277f83ea1ec920a5a#code",
+      "sourcify": "unverified",
+      "sourcifyRuntime": null,
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x6c924658acce3be7d3ee7c6277f83ea1ec920a5a",
+      "runtimeHash": "0xa7c7e5adee66b262b4e573265e8155a774e0216a122c1fbb2994b01f761f8cd2",
+      "basescanCheckedAt": "2026-12-05T18:32:37+00:00",
+      "localBuild": {
+        "contract": "Referral",
+        "buildGroup": "current",
+        "source": "contracts/peripherals/Referral.sol",
+        "comparison": "full_runtime",
+        "compiledRuntimeHash": "0xa7c7e5adee66b262b4e573265e8155a774e0216a122c1fbb2994b01f761f8cd2",
+        "executableHash": "0xaba30626ab7c401ccdbdccd69b4a83adea7f2b20fd4e35d2dee4c41d63ba79fd",
+        "compiledExecutableHash": "0xaba30626ab7c401ccdbdccd69b4a83adea7f2b20fd4e35d2dee4c41d63ba79fd"
+      }
+    },
+    {
+      "address": "0x6d5a85E6300Fe2452F1d84aeFb0681269A7eA6D0",
+      "labels": [
+        "S_REWARD_ROUTER_V2"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0x6d5a85e6300fe2452f1d84aefb0681269a7ea6d0#code",
+      "sourcify": "exact_match",
+      "sourcifyRuntime": "exact_match",
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x6d5a85e6300fe2452f1d84aefb0681269a7ea6d0",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "basescanCheckedAt": "2026-12-05T18:33:33+00:00",
+      "basescanMatchingAddress": "0xd0b14797b9D08493392865647384974470202A78",
+      "proxyArtifact": {
+        "artifact": "TransparentUpgradeableProxy",
+        "source": "@openzeppelin/upgrades-core@1.40.0",
+        "comparison": "full_runtime"
+      }
+    },
+    {
+      "address": "0x6FabB8978a449A77bB1713A055cb79e8a916D80e",
+      "labels": [
+        "L_VAULT_UTILS"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0x6fabb8978a449a77bb1713a055cb79e8a916d80e#code",
+      "sourcify": "exact_match",
+      "sourcifyRuntime": "exact_match",
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x6fabb8978a449a77bb1713a055cb79e8a916d80e",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "basescanCheckedAt": "2026-12-05T18:33:11+00:00",
+      "basescanMatchingAddress": "0xd0b14797b9D08493392865647384974470202A78",
+      "proxyArtifact": {
+        "artifact": "TransparentUpgradeableProxy",
+        "source": "@openzeppelin/upgrades-core@1.40.0",
+        "comparison": "full_runtime"
+      }
+    },
+    {
+      "address": "0x73Ad6522a4f0eD2b92451688D87998a027ae4eC5",
+      "labels": [
+        "KDEF_OPTIONS_TOKEN"
+      ],
+      "basescan": "unverified",
+      "basescanUrl": "https://basescan.org/address/0x73ad6522a4f0ed2b92451688d87998a027ae4ec5#code",
+      "sourcify": "unverified",
+      "sourcifyRuntime": null,
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x73ad6522a4f0ed2b92451688d87998a027ae4ec5",
+      "runtimeHash": "0xaf17ceabf4ecaafc8af8f347ec6479cb6fabba8deb53c63ca21605b805083480",
+      "basescanCheckedAt": "2026-12-05T18:34:53+00:00",
+      "proxyArtifact": {
+        "artifact": "TransparentUpgradeableProxy",
+        "source": "standalone",
+        "comparison": "full_runtime"
+      }
+    },
+    {
+      "address": "0x74e9af4d21872f63f146555e2bb35f73adbc498e",
+      "labels": [
+        "SETTLE_MANAGER implementation"
+      ],
+      "basescan": "unverified",
+      "basescanUrl": "https://basescan.org/address/0x74e9af4d21872f63f146555e2bb35f73adbc498e#code",
+      "sourcify": "unverified",
+      "sourcifyRuntime": null,
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x74e9af4d21872f63f146555e2bb35f73adbc498e",
+      "runtimeHash": "0x27a9e465496276070cd6c9eb743921f7d8f42c39b5011c3f60dc5e4b3ea70bfa",
+      "basescanCheckedAt": "2026-12-05T18:32:25+00:00",
+      "localBuild": {
+        "contract": "SettleManager",
+        "buildGroup": "historical",
+        "source": "contracts/SettleManager.sol",
+        "comparison": "full_runtime",
+        "compiledRuntimeHash": "0x27a9e465496276070cd6c9eb743921f7d8f42c39b5011c3f60dc5e4b3ea70bfa",
+        "executableHash": "0x0653a343c306d77dc212c47ca39d563c53443a4598bfa14568b47ffaf5ceb357",
+        "compiledExecutableHash": "0x0653a343c306d77dc212c47ca39d563c53443a4598bfa14568b47ffaf5ceb357"
+      }
+    },
+    {
+      "address": "0x761D2Bd4684bFc70EB4740b186129ec7eB08f880",
+      "labels": [
+        "L_USDG"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0x761d2bd4684bfc70eb4740b186129ec7eb08f880#code",
+      "sourcify": "exact_match",
+      "sourcifyRuntime": "exact_match",
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x761d2bd4684bfc70eb4740b186129ec7eb08f880",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "basescanCheckedAt": "2026-12-05T18:33:16+00:00",
+      "basescanMatchingAddress": "0xd0b14797b9D08493392865647384974470202A78",
+      "proxyArtifact": {
+        "artifact": "TransparentUpgradeableProxy",
+        "source": "@openzeppelin/upgrades-core@1.40.0",
+        "comparison": "full_runtime"
+      }
+    },
+    {
+      "address": "0x76ca8f9b83115d31cd5a6476f36597d45e75c70b",
+      "labels": [
+        "S_REWARD_DISTRIBUTOR implementation",
+        "M_REWARD_DISTRIBUTOR implementation",
+        "L_REWARD_DISTRIBUTOR implementation"
+      ],
+      "basescan": "unverified",
+      "basescanUrl": "https://basescan.org/address/0x76ca8f9b83115d31cd5a6476f36597d45e75c70b#code",
+      "sourcify": "unverified",
+      "sourcifyRuntime": null,
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x76ca8f9b83115d31cd5a6476f36597d45e75c70b",
+      "runtimeHash": "0x661ba0753433cffc5d0dbb894a438352db2dbb1a572a72c4518208766e5505f7",
+      "basescanCheckedAt": "2026-12-05T18:32:20+00:00",
+      "localBuild": {
+        "contract": "RewardDistributor",
+        "buildGroup": "current",
+        "source": "contracts/staking/RewardDistributor.sol",
+        "comparison": "full_runtime",
+        "compiledRuntimeHash": "0x661ba0753433cffc5d0dbb894a438352db2dbb1a572a72c4518208766e5505f7",
+        "executableHash": "0xa5ef18d05c60befca81ab880a1a3bb81d31588943f5d59f5c4bda9ea51329195",
+        "compiledExecutableHash": "0xa5ef18d05c60befca81ab880a1a3bb81d31588943f5d59f5c4bda9ea51329195"
+      }
+    },
+    {
+      "address": "0x77bA171EcFFdB7f1Ee5F5Fd2C028345B5c3CEF81",
+      "labels": [
+        "S_USDG"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0x77ba171ecffdb7f1ee5f5fd2c028345b5c3cef81#code",
+      "sourcify": "exact_match",
+      "sourcifyRuntime": "exact_match",
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x77ba171ecffdb7f1ee5f5fd2c028345b5c3cef81",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "basescanCheckedAt": "2026-12-05T18:33:14+00:00",
+      "basescanMatchingAddress": "0xd0b14797b9D08493392865647384974470202A78",
+      "proxyArtifact": {
+        "artifact": "TransparentUpgradeableProxy",
+        "source": "@openzeppelin/upgrades-core@1.40.0",
+        "comparison": "full_runtime"
+      }
+    },
+    {
+      "address": "0x780b6b94C0FfCf8E659727CE421e976C1b6784Bc",
+      "labels": [
+        "FEE_DISTRIBUTOR"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0x780b6b94c0ffcf8e659727ce421e976c1b6784bc#code",
+      "sourcify": "exact_match",
+      "sourcifyRuntime": "exact_match",
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x780b6b94c0ffcf8e659727ce421e976c1b6784bc",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "basescanCheckedAt": "2026-12-05T18:33:44+00:00",
+      "basescanMatchingAddress": "0xd0b14797b9D08493392865647384974470202A78",
+      "proxyArtifact": {
+        "artifact": "TransparentUpgradeableProxy",
+        "source": "@openzeppelin/upgrades-core@1.40.0",
+        "comparison": "full_runtime"
+      }
+    },
+    {
+      "address": "0x7Ac576A8edCCaf717BD15852B645Ab0D8Bb13e26",
+      "labels": [
+        "M_REWARD_ROUTER_V2"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0x7ac576a8edccaf717bd15852b645ab0d8bb13e26#code",
+      "sourcify": "exact_match",
+      "sourcifyRuntime": "exact_match",
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x7ac576a8edccaf717bd15852b645ab0d8bb13e26",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "basescanCheckedAt": "2026-12-05T18:33:34+00:00",
+      "basescanMatchingAddress": "0xd0b14797b9D08493392865647384974470202A78",
+      "proxyArtifact": {
+        "artifact": "TransparentUpgradeableProxy",
+        "source": "@openzeppelin/upgrades-core@1.40.0",
+        "comparison": "full_runtime"
+      }
+    },
+    {
+      "address": "0x7dC5e07D8FbDE79351D006390777468312ea2a9a",
+      "labels": [
+        "CRCL"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0x7dc5e07d8fbde79351d006390777468312ea2a9a#code",
+      "sourcify": "unverified",
+      "sourcifyRuntime": null,
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x7dc5e07d8fbde79351d006390777468312ea2a9a",
+      "runtimeHash": "0x8f48c4f1cb4147bce1eab0faec408c7662af5af1fa0dc41a758226fa8f4cb0b5",
+      "basescanCheckedAt": "2026-12-05T18:34:37+00:00",
+      "basescanMatchingAddress": "0x22832Ecdc92710fC9471a390B0F6f5a947f16474",
+      "localBuild": {
+        "contract": "ERC20",
+        "source": "contracts/tokens/ERC20.sol",
+        "buildGroup": "current",
+        "comparison": "full_runtime",
+        "compiledRuntimeHash": "0x8f48c4f1cb4147bce1eab0faec408c7662af5af1fa0dc41a758226fa8f4cb0b5",
+        "executableHash": "0x9edb9d8f591fc4dded67cdab4a2abff16cd0583e5e0d190269b935eb4a51dfa6",
+        "compiledExecutableHash": "0x9edb9d8f591fc4dded67cdab4a2abff16cd0583e5e0d190269b935eb4a51dfa6"
+      }
+    },
+    {
+      "address": "0x7e6f70E84262254C519B77AE399E0015b7567504",
+      "labels": [
+        "COIN"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0x7e6f70e84262254c519b77ae399e0015b7567504#code",
+      "sourcify": "unverified",
+      "sourcifyRuntime": null,
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x7e6f70e84262254c519b77ae399e0015b7567504",
+      "runtimeHash": "0x8f48c4f1cb4147bce1eab0faec408c7662af5af1fa0dc41a758226fa8f4cb0b5",
+      "basescanCheckedAt": "2026-12-05T18:34:01+00:00",
+      "basescanMatchingAddress": "0x22832Ecdc92710fC9471a390B0F6f5a947f16474",
+      "localBuild": {
+        "contract": "ERC20",
+        "source": "contracts/tokens/ERC20.sol",
+        "buildGroup": "current",
+        "comparison": "full_runtime",
+        "compiledRuntimeHash": "0x8f48c4f1cb4147bce1eab0faec408c7662af5af1fa0dc41a758226fa8f4cb0b5",
+        "executableHash": "0x9edb9d8f591fc4dded67cdab4a2abff16cd0583e5e0d190269b935eb4a51dfa6",
+        "compiledExecutableHash": "0x9edb9d8f591fc4dded67cdab4a2abff16cd0583e5e0d190269b935eb4a51dfa6"
+      }
+    },
+    {
+      "address": "0x81A58c7F737a18a8964F62A2C165675C1819E77C",
+      "labels": [
+        "SETTLE_MANAGER"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0x81a58c7f737a18a8964f62a2c165675c1819e77c#code",
+      "sourcify": "exact_match",
+      "sourcifyRuntime": "exact_match",
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x81a58c7f737a18a8964f62a2c165675c1819e77c",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "basescanCheckedAt": "2026-12-05T18:33:43+00:00",
+      "basescanMatchingAddress": "0xd0b14797b9D08493392865647384974470202A78",
+      "proxyArtifact": {
+        "artifact": "TransparentUpgradeableProxy",
+        "source": "@openzeppelin/upgrades-core@1.40.0",
+        "comparison": "full_runtime"
+      }
+    },
+    {
+      "address": "0x8228046d990bf432ce9f2a19d1786a3515a3fee1",
+      "labels": [
+        "S_VAULT implementation",
+        "M_VAULT implementation",
+        "L_VAULT implementation"
+      ],
+      "basescan": "unverified",
+      "basescanUrl": "https://basescan.org/address/0x8228046d990bf432ce9f2a19d1786a3515a3fee1#code",
+      "sourcify": "unverified",
+      "sourcifyRuntime": null,
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x8228046d990bf432ce9f2a19d1786a3515a3fee1",
+      "runtimeHash": "0xfd7bb06587488bdbff0f9d163fff9e23b03a3474b4184323272608623e8de48f",
+      "basescanCheckedAt": "2026-12-05T18:32:11+00:00",
+      "localBuild": {
+        "contract": "Vault",
+        "buildGroup": "current",
+        "source": "contracts/Vault.sol",
+        "comparison": "full_runtime",
+        "compiledRuntimeHash": "0xfd7bb06587488bdbff0f9d163fff9e23b03a3474b4184323272608623e8de48f",
+        "executableHash": "0x6637c37d77407dd44d0b1606dc33d2f13568c2b3b93e8b4da748a35dec0a2b5e",
+        "compiledExecutableHash": "0x6637c37d77407dd44d0b1606dc33d2f13568c2b3b93e8b4da748a35dec0a2b5e"
+      }
+    },
+    {
+      "address": "0x8257c5570240346DD00ddF952d750d71DEF25A3e",
+      "labels": [
+        "SPY_OPTIONS_TOKEN"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0x8257c5570240346dd00ddf952d750d71def25a3e#code",
+      "sourcify": "exact_match",
+      "sourcifyRuntime": "exact_match",
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x8257c5570240346dd00ddf952d750d71def25a3e",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "basescanCheckedAt": "2026-12-05T18:33:54+00:00",
+      "basescanMatchingAddress": "0xd0b14797b9D08493392865647384974470202A78",
+      "proxyArtifact": {
+        "artifact": "TransparentUpgradeableProxy",
+        "source": "@openzeppelin/upgrades-core@1.40.0",
+        "comparison": "full_runtime"
+      }
+    },
+    {
+      "address": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "labels": [
+        "USDC"
+      ],
+      "basescan": "verified_exact",
+      "basescanUrl": "https://basescan.org/address/0x833589fcd6edb6e08f4c7c32d4f71b54bda02913#code",
+      "sourcify": "exact_match",
+      "sourcifyRuntime": "exact_match",
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+      "runtimeHash": "0xa6705a10bb756b5dea144591118be77d7af0c3eee3bf2dfe2583dcb0364fefab",
+      "basescanCheckedAt": "2026-12-05T18:32:59+00:00"
+    },
+    {
+      "address": "0x83B04701B227B045CBBAF921377137fF595a54af",
+      "labels": [
+        "POSITION_MANAGER"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0x83b04701b227b045cbbaf921377137ff595a54af#code",
+      "sourcify": "exact_match",
+      "sourcifyRuntime": "exact_match",
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x83b04701b227b045cbbaf921377137ff595a54af",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "basescanCheckedAt": "2026-12-05T18:33:41+00:00",
+      "basescanMatchingAddress": "0xd0b14797b9D08493392865647384974470202A78",
+      "proxyArtifact": {
+        "artifact": "TransparentUpgradeableProxy",
+        "source": "@openzeppelin/upgrades-core@1.40.0",
+        "comparison": "full_runtime"
+      }
+    },
+    {
+      "address": "0x8420122c36f6d3556c1e84b5ac5402aadc0aab19",
+      "labels": [
+        "FAST_PRICE_EVENTS implementation"
+      ],
+      "basescan": "unverified",
+      "basescanUrl": "https://basescan.org/address/0x8420122c36f6d3556c1e84b5ac5402aadc0aab19#code",
+      "sourcify": "unverified",
+      "sourcifyRuntime": null,
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x8420122c36f6d3556c1e84b5ac5402aadc0aab19",
+      "runtimeHash": "0x83a18357cf13d6669e1f97658abae1fa3ee99ef045ae8acfb8854eee1ebb056c",
+      "basescanCheckedAt": "2026-12-05T18:32:28+00:00",
+      "localBuild": {
+        "contract": "FastPriceEvents",
+        "buildGroup": "current",
+        "source": "contracts/oracles/FastPriceEvents.sol",
+        "comparison": "full_runtime",
+        "compiledRuntimeHash": "0x83a18357cf13d6669e1f97658abae1fa3ee99ef045ae8acfb8854eee1ebb056c",
+        "executableHash": "0x5f588940267f031f5bbcb9cc4fb07ef3c98a4468a0b72d0951f36e39f9adee1c",
+        "compiledExecutableHash": "0x5f588940267f031f5bbcb9cc4fb07ef3c98a4468a0b72d0951f36e39f9adee1c"
+      }
+    },
+    {
+      "address": "0x86Da0CD1dCcd5504724188e53Beb55a172214067",
+      "labels": [
+        "M_USDG"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0x86da0cd1dccd5504724188e53beb55a172214067#code",
+      "sourcify": "exact_match",
+      "sourcifyRuntime": "exact_match",
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x86da0cd1dccd5504724188e53beb55a172214067",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "basescanCheckedAt": "2026-12-05T18:33:15+00:00",
+      "basescanMatchingAddress": "0xd0b14797b9D08493392865647384974470202A78",
+      "proxyArtifact": {
+        "artifact": "TransparentUpgradeableProxy",
+        "source": "@openzeppelin/upgrades-core@1.40.0",
+        "comparison": "full_runtime"
+      }
+    },
+    {
+      "address": "0x9060a53f764578230674074cbCa9Daa9fbCa85A8",
+      "labels": [
+        "VIEW_AGGREGATOR"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0x9060a53f764578230674074cbca9daa9fbca85a8#code",
+      "sourcify": "exact_match",
+      "sourcifyRuntime": "exact_match",
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x9060a53f764578230674074cbca9daa9fbca85a8",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "basescanCheckedAt": "2026-12-05T18:34:25+00:00",
+      "basescanMatchingAddress": "0xd0b14797b9D08493392865647384974470202A78",
+      "proxyArtifact": {
+        "artifact": "TransparentUpgradeableProxy",
+        "source": "@openzeppelin/upgrades-core@1.40.0",
+        "comparison": "full_runtime"
+      }
+    },
+    {
+      "address": "0x929d3f5fe43f378467a4af3cc9f0c10931f83262",
+      "labels": [
+        "S_OLP_QUEUE implementation",
+        "M_OLP_QUEUE implementation",
+        "L_OLP_QUEUE implementation"
+      ],
+      "basescan": "unverified",
+      "basescanUrl": "https://basescan.org/address/0x929d3f5fe43f378467a4af3cc9f0c10931f83262#code",
+      "sourcify": "unverified",
+      "sourcifyRuntime": null,
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x929d3f5fe43f378467a4af3cc9f0c10931f83262",
+      "runtimeHash": "0x0ac681a079d8bee117ac0ed067a74162edbafc59544001abe560ee641d324399",
+      "basescanCheckedAt": "2026-12-05T18:32:22+00:00",
+      "localBuild": {
+        "contract": "OlpQueue",
+        "buildGroup": "current",
+        "source": "contracts/staking/OlpQueue.sol",
+        "comparison": "full_runtime",
+        "compiledRuntimeHash": "0x0ac681a079d8bee117ac0ed067a74162edbafc59544001abe560ee641d324399",
+        "executableHash": "0xdffcd27a846cbd2cdd4e2da57c6405fd784ecfc7182f8c44a333e4e126e7157e",
+        "compiledExecutableHash": "0xdffcd27a846cbd2cdd4e2da57c6405fd784ecfc7182f8c44a333e4e126e7157e"
+      }
+    },
+    {
+      "address": "0x9337ed1666b28f2d6b8b7058c45f91d8bbd419ed",
+      "labels": [
+        "BTC_OPTIONS_TOKEN implementation",
+        "ETH_OPTIONS_TOKEN implementation",
+        "TSLA_OPTIONS_TOKEN implementation",
+        "QQQ_OPTIONS_TOKEN implementation",
+        "SPY_OPTIONS_TOKEN implementation",
+        "EWY_OPTIONS_TOKEN implementation",
+        "NVDA_OPTIONS_TOKEN implementation",
+        "COIN_OPTIONS_TOKEN implementation",
+        "SPCX_OPTIONS_TOKEN implementation",
+        "MU_OPTIONS_TOKEN implementation",
+        "SKHY_OPTIONS_TOKEN implementation",
+        "SNDK_OPTIONS_TOKEN implementation",
+        "DRAM_OPTIONS_TOKEN implementation",
+        "META_OPTIONS_TOKEN implementation",
+        "GOOGL_OPTIONS_TOKEN implementation",
+        "AAPL_OPTIONS_TOKEN implementation",
+        "CRCL_OPTIONS_TOKEN implementation",
+        "AMZN_OPTIONS_TOKEN implementation",
+        "MSFT_OPTIONS_TOKEN implementation",
+        "PLTR_OPTIONS_TOKEN implementation",
+        "HOOD_OPTIONS_TOKEN implementation",
+        "SOXL_OPTIONS_TOKEN implementation",
+        "KDEF_OPTIONS_TOKEN implementation"
+      ],
+      "basescan": "unverified",
+      "basescanUrl": "https://basescan.org/address/0x9337ed1666b28f2d6b8b7058c45f91d8bbd419ed#code",
+      "sourcify": "unverified",
+      "sourcifyRuntime": null,
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x9337ed1666b28f2d6b8b7058c45f91d8bbd419ed",
+      "runtimeHash": "0x3d96f09cd3e0a5e1185450800331657765a0eb5911ccfdcf130d43ea5d72e8c3",
+      "basescanCheckedAt": "2026-12-05T18:32:27+00:00",
+      "localBuild": {
+        "contract": "OptionsToken",
+        "buildGroup": "current",
+        "source": "contracts/tokens/OptionsToken.sol",
+        "comparison": "full_runtime",
+        "compiledRuntimeHash": "0x3d96f09cd3e0a5e1185450800331657765a0eb5911ccfdcf130d43ea5d72e8c3",
+        "executableHash": "0xb20b318fea4331dfcda554be0e71a8a1d2578ab50ce7a763d49ef779541072bb",
+        "compiledExecutableHash": "0xb20b318fea4331dfcda554be0e71a8a1d2578ab50ce7a763d49ef779541072bb"
+      }
+    },
+    {
+      "address": "0x9525981E4843049E4C0ca1bc3a8bd21cb0Acc7c9",
+      "labels": [
+        "SNDK"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0x9525981e4843049e4c0ca1bc3a8bd21cb0acc7c9#code",
+      "sourcify": "unverified",
+      "sourcifyRuntime": null,
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x9525981e4843049e4c0ca1bc3a8bd21cb0acc7c9",
+      "runtimeHash": "0x8f48c4f1cb4147bce1eab0faec408c7662af5af1fa0dc41a758226fa8f4cb0b5",
+      "basescanCheckedAt": "2026-12-05T18:34:11+00:00",
+      "basescanMatchingAddress": "0x22832Ecdc92710fC9471a390B0F6f5a947f16474",
+      "localBuild": {
+        "contract": "ERC20",
+        "source": "contracts/tokens/ERC20.sol",
+        "buildGroup": "current",
+        "comparison": "full_runtime",
+        "compiledRuntimeHash": "0x8f48c4f1cb4147bce1eab0faec408c7662af5af1fa0dc41a758226fa8f4cb0b5",
+        "executableHash": "0x9edb9d8f591fc4dded67cdab4a2abff16cd0583e5e0d190269b935eb4a51dfa6",
+        "compiledExecutableHash": "0x9edb9d8f591fc4dded67cdab4a2abff16cd0583e5e0d190269b935eb4a51dfa6"
+      }
+    },
+    {
+      "address": "0x9549084d4B3e005ceE346f42A77B49b0f356a584",
+      "labels": [
+        "M_REWARD_DISTRIBUTOR"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0x9549084d4b3e005cee346f42a77b49b0f356a584#code",
+      "sourcify": "exact_match",
+      "sourcifyRuntime": "exact_match",
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x9549084d4b3e005cee346f42a77b49b0f356a584",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "basescanCheckedAt": "2026-12-05T18:33:30+00:00",
+      "basescanMatchingAddress": "0xd0b14797b9D08493392865647384974470202A78",
+      "proxyArtifact": {
+        "artifact": "TransparentUpgradeableProxy",
+        "source": "@openzeppelin/upgrades-core@1.40.0",
+        "comparison": "full_runtime"
+      }
+    },
+    {
+      "address": "0x9895295b7c9106FF638A8EB3Abc7699d2d9aae85",
+      "labels": [
+        "META_OPTIONS_TOKEN"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0x9895295b7c9106ff638a8eb3abc7699d2d9aae85#code",
+      "sourcify": "match",
+      "sourcifyRuntime": "match",
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x9895295b7c9106ff638a8eb3abc7699d2d9aae85",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "basescanCheckedAt": "2026-12-05T18:34:30+00:00",
+      "basescanMatchingAddress": "0xd0b14797b9D08493392865647384974470202A78",
+      "proxyArtifact": {
+        "artifact": "TransparentUpgradeableProxy",
+        "source": "@openzeppelin/upgrades-core@1.40.0",
+        "comparison": "full_runtime"
+      }
+    },
+    {
+      "address": "0x98c448D9157fD68147fA41cCaD25D898DDF8b85a",
+      "labels": [
+        "SKHY"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0x98c448d9157fd68147fa41ccad25d898ddf8b85a#code",
+      "sourcify": "unverified",
+      "sourcifyRuntime": null,
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x98c448d9157fd68147fa41ccad25d898ddf8b85a",
+      "runtimeHash": "0x8f48c4f1cb4147bce1eab0faec408c7662af5af1fa0dc41a758226fa8f4cb0b5",
+      "basescanCheckedAt": "2026-12-05T18:34:09+00:00",
+      "basescanMatchingAddress": "0x22832Ecdc92710fC9471a390B0F6f5a947f16474",
+      "localBuild": {
+        "contract": "ERC20",
+        "source": "contracts/tokens/ERC20.sol",
+        "buildGroup": "current",
+        "comparison": "full_runtime",
+        "compiledRuntimeHash": "0x8f48c4f1cb4147bce1eab0faec408c7662af5af1fa0dc41a758226fa8f4cb0b5",
+        "executableHash": "0x9edb9d8f591fc4dded67cdab4a2abff16cd0583e5e0d190269b935eb4a51dfa6",
+        "compiledExecutableHash": "0x9edb9d8f591fc4dded67cdab4a2abff16cd0583e5e0d190269b935eb4a51dfa6"
+      }
+    },
+    {
+      "address": "0x9edD0fd9AB1139932Cc67a1c0FA133A82449F89B",
+      "labels": [
+        "SOXL"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0x9edd0fd9ab1139932cc67a1c0fa133a82449f89b#code",
+      "sourcify": "exact_match",
+      "sourcifyRuntime": "exact_match",
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x9edd0fd9ab1139932cc67a1c0fa133a82449f89b",
+      "runtimeHash": "0x8f48c4f1cb4147bce1eab0faec408c7662af5af1fa0dc41a758226fa8f4cb0b5",
+      "basescanCheckedAt": "2026-12-05T18:34:50+00:00",
+      "basescanMatchingAddress": "0x22832Ecdc92710fC9471a390B0F6f5a947f16474",
+      "localBuild": {
+        "contract": "ERC20",
+        "source": "contracts/tokens/ERC20.sol",
+        "buildGroup": "current",
+        "comparison": "full_runtime",
+        "compiledRuntimeHash": "0x8f48c4f1cb4147bce1eab0faec408c7662af5af1fa0dc41a758226fa8f4cb0b5",
+        "executableHash": "0x9edb9d8f591fc4dded67cdab4a2abff16cd0583e5e0d190269b935eb4a51dfa6",
+        "compiledExecutableHash": "0x9edb9d8f591fc4dded67cdab4a2abff16cd0583e5e0d190269b935eb4a51dfa6"
+      }
+    },
+    {
+      "address": "0x9eFCa77b626021f98342721Eba1a936137583b19",
+      "labels": [
+        "SPOT_PRICE_FEED"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0x9efca77b626021f98342721eba1a936137583b19#code",
+      "sourcify": "exact_match",
+      "sourcifyRuntime": "exact_match",
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0x9efca77b626021f98342721eba1a936137583b19",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "basescanCheckedAt": "2026-12-05T18:34:22+00:00",
+      "basescanMatchingAddress": "0xd0b14797b9D08493392865647384974470202A78",
+      "proxyArtifact": {
+        "artifact": "TransparentUpgradeableProxy",
+        "source": "@openzeppelin/upgrades-core@1.40.0",
+        "comparison": "full_runtime"
+      }
+    },
+    {
+      "address": "0xa1a0b37ba1b0516b7fe2db3faa8210b2e287a1ec",
+      "labels": [
+        "SETTLE_PRICE_FEED implementation"
+      ],
+      "basescan": "unverified",
+      "basescanUrl": "https://basescan.org/address/0xa1a0b37ba1b0516b7fe2db3faa8210b2e287a1ec#code",
+      "sourcify": "unverified",
+      "sourcifyRuntime": null,
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0xa1a0b37ba1b0516b7fe2db3faa8210b2e287a1ec",
+      "runtimeHash": "0xd15f315e8e1d6bdce11ac9e2314bb89e452a5c449d762c7c4845d5a6d4cf9c0a",
+      "basescanCheckedAt": "2026-12-05T18:32:32+00:00",
+      "localBuild": {
+        "contract": "SettlePriceFeed",
+        "buildGroup": "current",
+        "source": "contracts/oracles/SettlePriceFeed.sol",
+        "comparison": "full_runtime",
+        "compiledRuntimeHash": "0xd15f315e8e1d6bdce11ac9e2314bb89e452a5c449d762c7c4845d5a6d4cf9c0a",
+        "executableHash": "0xb7c4166074043177ec35f521a3cac113b886002af5a82743905217700f77185f",
+        "compiledExecutableHash": "0xb7c4166074043177ec35f521a3cac113b886002af5a82743905217700f77185f"
+      }
+    },
+    {
+      "address": "0xa22D3145DD7E32BfE47F19C9aD5AA584Dfe612f5",
+      "labels": [
+        "SOXL_OPTIONS_TOKEN"
+      ],
+      "basescan": "unverified",
+      "basescanUrl": "https://basescan.org/address/0xa22d3145dd7e32bfe47f19c9ad5aa584dfe612f5#code",
+      "sourcify": "unverified",
+      "sourcifyRuntime": null,
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0xa22d3145dd7e32bfe47f19c9ad5aa584dfe612f5",
+      "runtimeHash": "0xaf17ceabf4ecaafc8af8f347ec6479cb6fabba8deb53c63ca21605b805083480",
+      "basescanCheckedAt": "2026-12-05T18:34:51+00:00",
+      "proxyArtifact": {
+        "artifact": "TransparentUpgradeableProxy",
+        "source": "standalone",
+        "comparison": "full_runtime"
+      }
+    },
+    {
+      "address": "0xa40C5B16Ce0dC7E1E50593d83Bdc283F4539452E",
+      "labels": [
+        "PLTR"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0xa40c5b16ce0dc7e1e50593d83bdc283f4539452e#code",
+      "sourcify": "unverified",
+      "sourcifyRuntime": null,
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0xa40c5b16ce0dc7e1e50593d83bdc283f4539452e",
+      "runtimeHash": "0x8f48c4f1cb4147bce1eab0faec408c7662af5af1fa0dc41a758226fa8f4cb0b5",
+      "basescanCheckedAt": "2026-12-05T18:34:44+00:00",
+      "basescanMatchingAddress": "0x22832Ecdc92710fC9471a390B0F6f5a947f16474",
+      "localBuild": {
+        "contract": "ERC20",
+        "source": "contracts/tokens/ERC20.sol",
+        "buildGroup": "current",
+        "comparison": "full_runtime",
+        "compiledRuntimeHash": "0x8f48c4f1cb4147bce1eab0faec408c7662af5af1fa0dc41a758226fa8f4cb0b5",
+        "executableHash": "0x9edb9d8f591fc4dded67cdab4a2abff16cd0583e5e0d190269b935eb4a51dfa6",
+        "compiledExecutableHash": "0x9edb9d8f591fc4dded67cdab4a2abff16cd0583e5e0d190269b935eb4a51dfa6"
+      }
+    },
+    {
+      "address": "0xA504da11dD80311A7288F628D45DfB68e61dD1f4",
+      "labels": [
+        "SNDK_OPTIONS_TOKEN"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0xa504da11dd80311a7288f628d45dfb68e61dd1f4#code",
+      "sourcify": "unverified",
+      "sourcifyRuntime": null,
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0xa504da11dd80311a7288f628d45dfb68e61dd1f4",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "basescanCheckedAt": "2026-12-05T18:34:13+00:00",
+      "basescanMatchingAddress": "0xd0b14797b9D08493392865647384974470202A78",
+      "proxyArtifact": {
+        "artifact": "TransparentUpgradeableProxy",
+        "source": "@openzeppelin/upgrades-core@1.40.0",
+        "comparison": "full_runtime"
+      }
+    },
+    {
+      "address": "0xA6Bf25B9cB1BD079c9640aA9C798130d668600d9",
+      "labels": [
+        "TSLA_OPTIONS_TOKEN"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0xa6bf25b9cb1bd079c9640aa9c798130d668600d9#code",
+      "sourcify": "exact_match",
+      "sourcifyRuntime": "exact_match",
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0xa6bf25b9cb1bd079c9640aa9c798130d668600d9",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "basescanCheckedAt": "2026-12-05T18:33:49+00:00",
+      "basescanMatchingAddress": "0xd0b14797b9D08493392865647384974470202A78",
+      "proxyArtifact": {
+        "artifact": "TransparentUpgradeableProxy",
+        "source": "@openzeppelin/upgrades-core@1.40.0",
+        "comparison": "full_runtime"
+      }
+    },
+    {
+      "address": "0xA7F820af600221871Be838533696925020d25B73",
+      "labels": [
+        "L_OLP"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0xa7f820af600221871be838533696925020d25b73#code",
+      "sourcify": "exact_match",
+      "sourcifyRuntime": "exact_match",
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0xa7f820af600221871be838533696925020d25b73",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "basescanCheckedAt": "2026-12-05T18:33:20+00:00",
+      "basescanMatchingAddress": "0xd0b14797b9D08493392865647384974470202A78",
+      "proxyArtifact": {
+        "artifact": "TransparentUpgradeableProxy",
+        "source": "@openzeppelin/upgrades-core@1.40.0",
+        "comparison": "full_runtime"
+      }
+    },
+    {
+      "address": "0xa88F30D4b5F33A621A435f99a1d997Fa52f90c09",
+      "labels": [
+        "M_VAULT"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0xa88f30d4b5f33a621a435f99a1d997fa52f90c09#code",
+      "sourcify": "exact_match",
+      "sourcifyRuntime": "exact_match",
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0xa88f30d4b5f33a621a435f99a1d997fa52f90c09",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "basescanCheckedAt": "2026-12-05T18:33:06+00:00",
+      "basescanMatchingAddress": "0xd0b14797b9D08493392865647384974470202A78",
+      "proxyArtifact": {
+        "artifact": "TransparentUpgradeableProxy",
+        "source": "@openzeppelin/upgrades-core@1.40.0",
+        "comparison": "full_runtime"
+      }
+    },
+    {
+      "address": "0xA99d360aF317b962c37a8FC2E5096c55E6087233",
+      "labels": [
+        "OPTIONS_AUTHORITY"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0xa99d360af317b962c37a8fc2e5096c55e6087233#code",
+      "sourcify": "exact_match",
+      "sourcifyRuntime": "exact_match",
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0xa99d360af317b962c37a8fc2e5096c55e6087233",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "basescanCheckedAt": "2026-12-05T18:33:00+00:00",
+      "basescanMatchingAddress": "0xd0b14797b9D08493392865647384974470202A78",
+      "proxyArtifact": {
+        "artifact": "TransparentUpgradeableProxy",
+        "source": "@openzeppelin/upgrades-core@1.40.0",
+        "comparison": "full_runtime"
+      }
+    },
+    {
+      "address": "0xab99e202aa9c9238f3007481b9770fcce5661f12",
+      "labels": [
+        "VAULT_PRICE_FEED implementation"
+      ],
+      "basescan": "unverified",
+      "basescanUrl": "https://basescan.org/address/0xab99e202aa9c9238f3007481b9770fcce5661f12#code",
+      "sourcify": "unverified",
+      "sourcifyRuntime": null,
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0xab99e202aa9c9238f3007481b9770fcce5661f12",
+      "runtimeHash": "0xb435fb892e9130e5dea859ca5a8ec72ddc0a9fadb1638a65c899e71c9b726d68",
+      "basescanCheckedAt": "2026-12-05T18:32:09+00:00",
+      "localBuild": {
+        "contract": "VaultPriceFeed",
+        "buildGroup": "historical",
+        "source": "contracts/oracles/VaultPriceFeed.sol",
+        "comparison": "full_runtime",
+        "compiledRuntimeHash": "0xb435fb892e9130e5dea859ca5a8ec72ddc0a9fadb1638a65c899e71c9b726d68",
+        "executableHash": "0x798b1735a7ddfb88bb804cac55f43387fe79692c9a8956887ac65ab2a0f5472e",
+        "compiledExecutableHash": "0x798b1735a7ddfb88bb804cac55f43387fe79692c9a8956887ac65ab2a0f5472e"
+      }
+    },
+    {
+      "address": "0xAc6bdD45d70DC41d6426B6433c1D017170cf33A4",
+      "labels": [
+        "VAULT_PRICE_FEED"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0xac6bdd45d70dc41d6426b6433c1d017170cf33a4#code",
+      "sourcify": "exact_match",
+      "sourcifyRuntime": "exact_match",
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0xac6bdd45d70dc41d6426b6433c1d017170cf33a4",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "basescanCheckedAt": "2026-12-05T18:33:01+00:00",
+      "basescanMatchingAddress": "0xd0b14797b9D08493392865647384974470202A78",
+      "proxyArtifact": {
+        "artifact": "TransparentUpgradeableProxy",
+        "source": "@openzeppelin/upgrades-core@1.40.0",
+        "comparison": "full_runtime"
+      }
+    },
+    {
+      "address": "0xaE9444667fBFDf79B82A203fcA4868Ef7CeeEF45",
+      "labels": [
+        "M_OLP"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0xae9444667fbfdf79b82a203fca4868ef7ceeef45#code",
+      "sourcify": "exact_match",
+      "sourcifyRuntime": "exact_match",
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0xae9444667fbfdf79b82a203fca4868ef7ceeef45",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "basescanCheckedAt": "2026-12-05T18:33:19+00:00",
+      "basescanMatchingAddress": "0xd0b14797b9D08493392865647384974470202A78",
+      "proxyArtifact": {
+        "artifact": "TransparentUpgradeableProxy",
+        "source": "@openzeppelin/upgrades-core@1.40.0",
+        "comparison": "full_runtime"
+      }
+    },
+    {
+      "address": "0xb0a617bCa4c67f7A57d96b3b9f70d00f66Da9D71",
+      "labels": [
+        "TSLA"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0xb0a617bca4c67f7a57d96b3b9f70d00f66da9d71#code",
+      "sourcify": "unverified",
+      "sourcifyRuntime": null,
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0xb0a617bca4c67f7a57d96b3b9f70d00f66da9d71",
+      "runtimeHash": "0x8f48c4f1cb4147bce1eab0faec408c7662af5af1fa0dc41a758226fa8f4cb0b5",
+      "basescanCheckedAt": "2026-12-05T18:33:48+00:00",
+      "basescanMatchingAddress": "0x22832Ecdc92710fC9471a390B0F6f5a947f16474",
+      "localBuild": {
+        "contract": "ERC20",
+        "source": "contracts/tokens/ERC20.sol",
+        "buildGroup": "current",
+        "comparison": "full_runtime",
+        "compiledRuntimeHash": "0x8f48c4f1cb4147bce1eab0faec408c7662af5af1fa0dc41a758226fa8f4cb0b5",
+        "executableHash": "0x9edb9d8f591fc4dded67cdab4a2abff16cd0583e5e0d190269b935eb4a51dfa6",
+        "compiledExecutableHash": "0x9edb9d8f591fc4dded67cdab4a2abff16cd0583e5e0d190269b935eb4a51dfa6"
+      }
+    },
+    {
+      "address": "0xb16cba1159f7f5eb1b2c3874fe82cfcec411c80d",
+      "labels": [
+        "S_USDG implementation",
+        "M_USDG implementation",
+        "L_USDG implementation"
+      ],
+      "basescan": "unverified",
+      "basescanUrl": "https://basescan.org/address/0xb16cba1159f7f5eb1b2c3874fe82cfcec411c80d#code",
+      "sourcify": "unverified",
+      "sourcifyRuntime": null,
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0xb16cba1159f7f5eb1b2c3874fe82cfcec411c80d",
+      "runtimeHash": "0x94cd2aef89a2109fd0b12d1546fdbb0a235bcdb4dd68e8b00a207c82f907bb5b",
+      "basescanCheckedAt": "2026-12-05T18:32:15+00:00",
+      "localBuild": {
+        "contract": "USDG",
+        "buildGroup": "current",
+        "source": "contracts/tokens/USDG.sol",
+        "comparison": "full_runtime",
+        "compiledRuntimeHash": "0x94cd2aef89a2109fd0b12d1546fdbb0a235bcdb4dd68e8b00a207c82f907bb5b",
+        "executableHash": "0x23dd787ce65f3e87710cf1190d03db6d1ac6b012ee7088fcbf6591181f00edbd",
+        "compiledExecutableHash": "0x23dd787ce65f3e87710cf1190d03db6d1ac6b012ee7088fcbf6591181f00edbd"
+      }
+    },
+    {
+      "address": "0xb2689994896cE5b73b4141E7A724581d414cAd81",
+      "labels": [
+        "L_VAULT"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0xb2689994896ce5b73b4141e7a724581d414cad81#code",
+      "sourcify": "exact_match",
+      "sourcifyRuntime": "exact_match",
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0xb2689994896ce5b73b4141e7a724581d414cad81",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "basescanCheckedAt": "2026-12-05T18:33:07+00:00",
+      "basescanMatchingAddress": "0xd0b14797b9D08493392865647384974470202A78",
+      "proxyArtifact": {
+        "artifact": "TransparentUpgradeableProxy",
+        "source": "@openzeppelin/upgrades-core@1.40.0",
+        "comparison": "full_runtime"
+      }
+    },
+    {
+      "address": "0xb9d77f9181ee7887bfffd5e8ddc817345383a8af",
+      "labels": [
+        "FAST_PRICE_FEED implementation"
+      ],
+      "basescan": "unverified",
+      "basescanUrl": "https://basescan.org/address/0xb9d77f9181ee7887bfffd5e8ddc817345383a8af#code",
+      "sourcify": "unverified",
+      "sourcifyRuntime": null,
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0xb9d77f9181ee7887bfffd5e8ddc817345383a8af",
+      "runtimeHash": "0x54bd36b0959039f8c2968c889b95c590cc5fa76449d130a5ef1e60459d2f749b",
+      "basescanCheckedAt": "2026-12-05T18:32:30+00:00",
+      "localBuild": {
+        "contract": "FastPriceFeed",
+        "buildGroup": "current",
+        "source": "contracts/oracles/FastPriceFeed.sol",
+        "comparison": "full_runtime",
+        "compiledRuntimeHash": "0x54bd36b0959039f8c2968c889b95c590cc5fa76449d130a5ef1e60459d2f749b",
+        "executableHash": "0xb06b4fa1ee06814c1b6ef6b4713ffde5fd186c443d4dbbbf6a7b971f471bbedc",
+        "compiledExecutableHash": "0xb06b4fa1ee06814c1b6ef6b4713ffde5fd186c443d4dbbbf6a7b971f471bbedc"
+      }
+    },
+    {
+      "address": "0xbb2EC5C3DA6C17Cd470812C8B4E660a283390711",
+      "labels": [
+        "MU_OPTIONS_TOKEN"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0xbb2ec5c3da6c17cd470812c8b4e660a283390711#code",
+      "sourcify": "unverified",
+      "sourcifyRuntime": null,
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0xbb2ec5c3da6c17cd470812c8b4e660a283390711",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "basescanCheckedAt": "2026-12-05T18:34:08+00:00",
+      "basescanMatchingAddress": "0xd0b14797b9D08493392865647384974470202A78",
+      "proxyArtifact": {
+        "artifact": "TransparentUpgradeableProxy",
+        "source": "@openzeppelin/upgrades-core@1.40.0",
+        "comparison": "full_runtime"
+      }
+    },
+    {
+      "address": "0xBCE136f8d8EE722A6C910a3d4598bcab1F9404A3",
+      "labels": [
+        "SPY"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0xbce136f8d8ee722a6c910a3d4598bcab1f9404a3#code",
+      "sourcify": "unverified",
+      "sourcifyRuntime": null,
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0xbce136f8d8ee722a6c910a3d4598bcab1f9404a3",
+      "runtimeHash": "0x8f48c4f1cb4147bce1eab0faec408c7662af5af1fa0dc41a758226fa8f4cb0b5",
+      "basescanCheckedAt": "2026-12-05T18:33:53+00:00",
+      "basescanMatchingAddress": "0x22832Ecdc92710fC9471a390B0F6f5a947f16474",
+      "localBuild": {
+        "contract": "ERC20",
+        "source": "contracts/tokens/ERC20.sol",
+        "buildGroup": "current",
+        "comparison": "full_runtime",
+        "compiledRuntimeHash": "0x8f48c4f1cb4147bce1eab0faec408c7662af5af1fa0dc41a758226fa8f4cb0b5",
+        "executableHash": "0x9edb9d8f591fc4dded67cdab4a2abff16cd0583e5e0d190269b935eb4a51dfa6",
+        "compiledExecutableHash": "0x9edb9d8f591fc4dded67cdab4a2abff16cd0583e5e0d190269b935eb4a51dfa6"
+      }
+    },
+    {
+      "address": "0xbd2c2a9e1a8f4d5dcee8eafdbf20e85623ff86fc",
+      "labels": [
+        "PRIMARY_ORACLE implementation"
+      ],
+      "basescan": "unverified",
+      "basescanUrl": "https://basescan.org/address/0xbd2c2a9e1a8f4d5dcee8eafdbf20e85623ff86fc#code",
+      "sourcify": "unverified",
+      "sourcifyRuntime": null,
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0xbd2c2a9e1a8f4d5dcee8eafdbf20e85623ff86fc",
+      "runtimeHash": "0x0d1ba30c958c173da7e61cdaa9299b8034cef08159719f92f5d0f80d3d87eaac",
+      "basescanCheckedAt": "2026-12-05T18:32:34+00:00",
+      "localBuild": {
+        "contract": "BasePrimaryOracle",
+        "buildGroup": "current",
+        "source": "contracts/oracles/chains/BasePrimaryOracle.sol",
+        "comparison": "full_runtime",
+        "compiledRuntimeHash": "0x0d1ba30c958c173da7e61cdaa9299b8034cef08159719f92f5d0f80d3d87eaac",
+        "executableHash": "0x0edb0ac048752cb517eea6118722a20abbca0a2f87951c7b2f206fdb94af2e99",
+        "compiledExecutableHash": "0x0edb0ac048752cb517eea6118722a20abbca0a2f87951c7b2f206fdb94af2e99"
+      }
+    },
+    {
+      "address": "0xBD40a87CcBD20E44C45F19A074E7d67Ee85327c7",
+      "labels": [
+        "OPTIONS_MARKET"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0xbd40a87ccbd20e44c45f19a074e7d67ee85327c7#code",
+      "sourcify": "exact_match",
+      "sourcifyRuntime": "exact_match",
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0xbd40a87ccbd20e44c45f19a074e7d67ee85327c7",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "basescanCheckedAt": "2026-12-05T18:33:03+00:00",
+      "basescanMatchingAddress": "0xd0b14797b9D08493392865647384974470202A78",
+      "proxyArtifact": {
+        "artifact": "TransparentUpgradeableProxy",
+        "source": "@openzeppelin/upgrades-core@1.40.0",
+        "comparison": "full_runtime"
+      }
+    },
+    {
+      "address": "0xC1F589a742bB672585e043Ba1E4a6b60d35fAA13",
+      "labels": [
+        "M_VAULT_UTILS"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0xc1f589a742bb672585e043ba1e4a6b60d35faa13#code",
+      "sourcify": "exact_match",
+      "sourcifyRuntime": "exact_match",
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0xc1f589a742bb672585e043ba1e4a6b60d35faa13",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "basescanCheckedAt": "2026-12-05T18:33:10+00:00",
+      "basescanMatchingAddress": "0xd0b14797b9D08493392865647384974470202A78",
+      "proxyArtifact": {
+        "artifact": "TransparentUpgradeableProxy",
+        "source": "@openzeppelin/upgrades-core@1.40.0",
+        "comparison": "full_runtime"
+      }
+    },
+    {
+      "address": "0xc399D89bd99B7b68026703482bb6A2B9c69cE444",
+      "labels": [
+        "BTC_OPTIONS_TOKEN"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0xc399d89bd99b7b68026703482bb6a2b9c69ce444#code",
+      "sourcify": "exact_match",
+      "sourcifyRuntime": "exact_match",
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0xc399d89bd99b7b68026703482bb6a2b9c69ce444",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "basescanCheckedAt": "2026-12-05T18:33:45+00:00",
+      "basescanMatchingAddress": "0xd0b14797b9D08493392865647384974470202A78",
+      "proxyArtifact": {
+        "artifact": "TransparentUpgradeableProxy",
+        "source": "@openzeppelin/upgrades-core@1.40.0",
+        "comparison": "full_runtime"
+      }
+    },
+    {
+      "address": "0xC78764f0ebf90B1e76fea753FEC810eBbeEf9922",
+      "labels": [
+        "FAST_PRICE_EVENTS"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0xc78764f0ebf90b1e76fea753fec810ebbeef9922#code",
+      "sourcify": "exact_match",
+      "sourcifyRuntime": "exact_match",
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0xc78764f0ebf90b1e76fea753fec810ebbeef9922",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "basescanCheckedAt": "2026-12-05T18:34:17+00:00",
+      "basescanMatchingAddress": "0xd0b14797b9D08493392865647384974470202A78",
+      "proxyArtifact": {
+        "artifact": "TransparentUpgradeableProxy",
+        "source": "@openzeppelin/upgrades-core@1.40.0",
+        "comparison": "full_runtime"
+      }
+    },
+    {
+      "address": "0xc96C6DF58fBBAECC1626D36EFC81D2905D7a54C8",
+      "labels": [
+        "MU"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0xc96c6df58fbbaecc1626d36efc81d2905d7a54c8#code",
+      "sourcify": "unverified",
+      "sourcifyRuntime": null,
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0xc96c6df58fbbaecc1626d36efc81d2905d7a54c8",
+      "runtimeHash": "0x8f48c4f1cb4147bce1eab0faec408c7662af5af1fa0dc41a758226fa8f4cb0b5",
+      "basescanCheckedAt": "2026-12-05T18:34:06+00:00",
+      "basescanMatchingAddress": "0x22832Ecdc92710fC9471a390B0F6f5a947f16474",
+      "localBuild": {
+        "contract": "ERC20",
+        "source": "contracts/tokens/ERC20.sol",
+        "buildGroup": "current",
+        "comparison": "full_runtime",
+        "compiledRuntimeHash": "0x8f48c4f1cb4147bce1eab0faec408c7662af5af1fa0dc41a758226fa8f4cb0b5",
+        "executableHash": "0x9edb9d8f591fc4dded67cdab4a2abff16cd0583e5e0d190269b935eb4a51dfa6",
+        "compiledExecutableHash": "0x9edb9d8f591fc4dded67cdab4a2abff16cd0583e5e0d190269b935eb4a51dfa6"
+      }
+    },
+    {
+      "address": "0xcA00BFE890A30AF19c516eb042A63C14A394bE69",
+      "labels": [
+        "NVDA"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0xca00bfe890a30af19c516eb042a63c14a394be69#code",
+      "sourcify": "unverified",
+      "sourcifyRuntime": null,
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0xca00bfe890a30af19c516eb042a63c14a394be69",
+      "runtimeHash": "0x8f48c4f1cb4147bce1eab0faec408c7662af5af1fa0dc41a758226fa8f4cb0b5",
+      "basescanCheckedAt": "2026-12-05T18:33:58+00:00",
+      "basescanMatchingAddress": "0x22832Ecdc92710fC9471a390B0F6f5a947f16474",
+      "localBuild": {
+        "contract": "ERC20",
+        "source": "contracts/tokens/ERC20.sol",
+        "buildGroup": "current",
+        "comparison": "full_runtime",
+        "compiledRuntimeHash": "0x8f48c4f1cb4147bce1eab0faec408c7662af5af1fa0dc41a758226fa8f4cb0b5",
+        "executableHash": "0x9edb9d8f591fc4dded67cdab4a2abff16cd0583e5e0d190269b935eb4a51dfa6",
+        "compiledExecutableHash": "0x9edb9d8f591fc4dded67cdab4a2abff16cd0583e5e0d190269b935eb4a51dfa6"
+      }
+    },
+    {
+      "address": "0xcA327e3b39DAd7A06b0f5259065705565F37b9DE",
+      "labels": [
+        "AAPL"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0xca327e3b39dad7a06b0f5259065705565f37b9de#code",
+      "sourcify": "unverified",
+      "sourcifyRuntime": null,
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0xca327e3b39dad7a06b0f5259065705565f37b9de",
+      "runtimeHash": "0x8f48c4f1cb4147bce1eab0faec408c7662af5af1fa0dc41a758226fa8f4cb0b5",
+      "basescanCheckedAt": "2026-12-05T18:34:34+00:00",
+      "basescanMatchingAddress": "0x22832Ecdc92710fC9471a390B0F6f5a947f16474",
+      "localBuild": {
+        "contract": "ERC20",
+        "source": "contracts/tokens/ERC20.sol",
+        "buildGroup": "current",
+        "comparison": "full_runtime",
+        "compiledRuntimeHash": "0x8f48c4f1cb4147bce1eab0faec408c7662af5af1fa0dc41a758226fa8f4cb0b5",
+        "executableHash": "0x9edb9d8f591fc4dded67cdab4a2abff16cd0583e5e0d190269b935eb4a51dfa6",
+        "compiledExecutableHash": "0x9edb9d8f591fc4dded67cdab4a2abff16cd0583e5e0d190269b935eb4a51dfa6"
+      }
+    },
+    {
+      "address": "0xCa32A46B7F95d227293Fea228B2212EF797ec338",
+      "labels": [
+        "S_OLP_MANAGER"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0xca32a46b7f95d227293fea228b2212ef797ec338#code",
+      "sourcify": "exact_match",
+      "sourcifyRuntime": "exact_match",
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0xca32a46b7f95d227293fea228b2212ef797ec338",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "basescanCheckedAt": "2026-12-05T18:33:21+00:00",
+      "basescanMatchingAddress": "0xd0b14797b9D08493392865647384974470202A78",
+      "proxyArtifact": {
+        "artifact": "TransparentUpgradeableProxy",
+        "source": "@openzeppelin/upgrades-core@1.40.0",
+        "comparison": "full_runtime"
+      }
+    },
+    {
+      "address": "0xcee828087ff795209ebc8471b56fb9db5a97bf43",
+      "labels": [
+        "S_VAULT_UTILS implementation",
+        "M_VAULT_UTILS implementation",
+        "L_VAULT_UTILS implementation"
+      ],
+      "basescan": "unverified",
+      "basescanUrl": "https://basescan.org/address/0xcee828087ff795209ebc8471b56fb9db5a97bf43#code",
+      "sourcify": "unverified",
+      "sourcifyRuntime": null,
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0xcee828087ff795209ebc8471b56fb9db5a97bf43",
+      "runtimeHash": "0x52c1cf4ceb7f8e0e59653b0d790cfe1469bbe30c78f1575b150cd922778f2bd4",
+      "basescanCheckedAt": "2026-12-05T18:32:12+00:00",
+      "localBuild": {
+        "contract": "VaultUtils",
+        "buildGroup": "historical",
+        "source": "contracts/VaultUtils.sol",
+        "comparison": "full_runtime",
+        "compiledRuntimeHash": "0x52c1cf4ceb7f8e0e59653b0d790cfe1469bbe30c78f1575b150cd922778f2bd4",
+        "executableHash": "0x29b6c59b25c50dac00220a89e78987169393971a65b124590bea60ea8c1ef461",
+        "compiledExecutableHash": "0x29b6c59b25c50dac00220a89e78987169393971a65b124590bea60ea8c1ef461"
+      }
+    },
+    {
+      "address": "0xD866425f79603d444b21bA6C6B17e31C00E1692f",
+      "labels": [
+        "SPCX_OPTIONS_TOKEN"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0xd866425f79603d444b21ba6c6b17e31c00e1692f#code",
+      "sourcify": "exact_match",
+      "sourcifyRuntime": "exact_match",
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0xd866425f79603d444b21ba6c6b17e31c00e1692f",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "basescanCheckedAt": "2026-12-05T18:34:05+00:00",
+      "basescanMatchingAddress": "0xd0b14797b9D08493392865647384974470202A78",
+      "proxyArtifact": {
+        "artifact": "TransparentUpgradeableProxy",
+        "source": "@openzeppelin/upgrades-core@1.40.0",
+        "comparison": "full_runtime"
+      }
+    },
+    {
+      "address": "0xdCd9bAE81ae3f528476c7d6170172c8e98F8e5E1",
+      "labels": [
+        "MSFT_OPTIONS_TOKEN"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0xdcd9bae81ae3f528476c7d6170172c8e98f8e5e1#code",
+      "sourcify": "match",
+      "sourcifyRuntime": "match",
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0xdcd9bae81ae3f528476c7d6170172c8e98f8e5e1",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "basescanCheckedAt": "2026-12-05T18:34:43+00:00",
+      "basescanMatchingAddress": "0xd0b14797b9D08493392865647384974470202A78",
+      "proxyArtifact": {
+        "artifact": "TransparentUpgradeableProxy",
+        "source": "@openzeppelin/upgrades-core@1.40.0",
+        "comparison": "full_runtime"
+      }
+    },
+    {
+      "address": "0xDd9AA01dBc1dad45eDeCda7E3a5852bF191213e9",
+      "labels": [
+        "S_REWARD_DISTRIBUTOR"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0xdd9aa01dbc1dad45edecda7e3a5852bf191213e9#code",
+      "sourcify": "exact_match",
+      "sourcifyRuntime": "exact_match",
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0xdd9aa01dbc1dad45edecda7e3a5852bf191213e9",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "basescanCheckedAt": "2026-12-05T18:33:29+00:00",
+      "basescanMatchingAddress": "0xd0b14797b9D08493392865647384974470202A78",
+      "proxyArtifact": {
+        "artifact": "TransparentUpgradeableProxy",
+        "source": "@openzeppelin/upgrades-core@1.40.0",
+        "comparison": "full_runtime"
+      }
+    },
+    {
+      "address": "0xE06D4622E2fdd2417785cF4B24739dCE34217702",
+      "labels": [
+        "KDEF"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0xe06d4622e2fdd2417785cf4b24739dce34217702#code",
+      "sourcify": "exact_match",
+      "sourcifyRuntime": "exact_match",
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0xe06d4622e2fdd2417785cf4b24739dce34217702",
+      "runtimeHash": "0x8f48c4f1cb4147bce1eab0faec408c7662af5af1fa0dc41a758226fa8f4cb0b5",
+      "basescanCheckedAt": "2026-12-05T18:34:52+00:00",
+      "basescanMatchingAddress": "0x22832Ecdc92710fC9471a390B0F6f5a947f16474",
+      "localBuild": {
+        "contract": "ERC20",
+        "source": "contracts/tokens/ERC20.sol",
+        "buildGroup": "current",
+        "comparison": "full_runtime",
+        "compiledRuntimeHash": "0x8f48c4f1cb4147bce1eab0faec408c7662af5af1fa0dc41a758226fa8f4cb0b5",
+        "executableHash": "0x9edb9d8f591fc4dded67cdab4a2abff16cd0583e5e0d190269b935eb4a51dfa6",
+        "compiledExecutableHash": "0x9edb9d8f591fc4dded67cdab4a2abff16cd0583e5e0d190269b935eb4a51dfa6"
+      }
+    },
+    {
+      "address": "0xe99DB918aaFaC955fdB22A52e37a1A514c4332eF",
+      "labels": [
+        "SKHY_OPTIONS_TOKEN"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0xe99db918aafac955fdb22a52e37a1a514c4332ef#code",
+      "sourcify": "exact_match",
+      "sourcifyRuntime": "exact_match",
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0xe99db918aafac955fdb22a52e37a1a514c4332ef",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "basescanCheckedAt": "2026-12-05T18:34:10+00:00",
+      "basescanMatchingAddress": "0xd0b14797b9D08493392865647384974470202A78",
+      "proxyArtifact": {
+        "artifact": "TransparentUpgradeableProxy",
+        "source": "@openzeppelin/upgrades-core@1.40.0",
+        "comparison": "full_runtime"
+      }
+    },
+    {
+      "address": "0xeaEC004AA3a97B83BF718e053d15a7E6dA417E55",
+      "labels": [
+        "AAPL_OPTIONS_TOKEN"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0xeaec004aa3a97b83bf718e053d15a7e6da417e55#code",
+      "sourcify": "match",
+      "sourcifyRuntime": "match",
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0xeaec004aa3a97b83bf718e053d15a7e6da417e55",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "basescanCheckedAt": "2026-12-05T18:34:35+00:00",
+      "basescanMatchingAddress": "0xd0b14797b9D08493392865647384974470202A78",
+      "proxyArtifact": {
+        "artifact": "TransparentUpgradeableProxy",
+        "source": "@openzeppelin/upgrades-core@1.40.0",
+        "comparison": "full_runtime"
+      }
+    },
+    {
+      "address": "0xEd089a7CC0eA5E62e0E4F0204FEd87F3C26F286B",
+      "labels": [
+        "S_REWARD_TRACKER"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0xed089a7cc0ea5e62e0e4f0204fed87f3c26f286b#code",
+      "sourcify": "exact_match",
+      "sourcifyRuntime": "exact_match",
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0xed089a7cc0ea5e62e0e4f0204fed87f3c26f286b",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "basescanCheckedAt": "2026-12-05T18:33:25+00:00",
+      "basescanMatchingAddress": "0xd0b14797b9D08493392865647384974470202A78",
+      "proxyArtifact": {
+        "artifact": "TransparentUpgradeableProxy",
+        "source": "@openzeppelin/upgrades-core@1.40.0",
+        "comparison": "full_runtime"
+      }
+    },
+    {
+      "address": "0xEE9269CA87969665D8719553dB7bBAfc8BB177CD",
+      "labels": [
+        "L_OLP_QUEUE"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0xee9269ca87969665d8719553db7bbafc8bb177cd#code",
+      "sourcify": "exact_match",
+      "sourcifyRuntime": "exact_match",
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0xee9269ca87969665d8719553db7bbafc8bb177cd",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "basescanCheckedAt": "2026-12-05T18:33:40+00:00",
+      "basescanMatchingAddress": "0xd0b14797b9D08493392865647384974470202A78",
+      "proxyArtifact": {
+        "artifact": "TransparentUpgradeableProxy",
+        "source": "@openzeppelin/upgrades-core@1.40.0",
+        "comparison": "full_runtime"
+      }
+    },
+    {
+      "address": "0xf65f943ce078a40c9518d9c4b2e895606b003016",
+      "labels": [
+        "VIEW_AGGREGATOR implementation"
+      ],
+      "basescan": "unverified",
+      "basescanUrl": "https://basescan.org/address/0xf65f943ce078a40c9518d9c4b2e895606b003016#code",
+      "sourcify": "unverified",
+      "sourcifyRuntime": null,
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0xf65f943ce078a40c9518d9c4b2e895606b003016",
+      "runtimeHash": "0xb4f42b5340f38740d68cef4b0f54425bebdc1948eb6d5b5f0705bd2ce65843f5",
+      "basescanCheckedAt": "2026-12-05T18:32:36+00:00",
+      "localBuild": {
+        "contract": "ViewAggregator",
+        "buildGroup": "current",
+        "source": "contracts/ViewAggregator.sol",
+        "comparison": "full_runtime",
+        "compiledRuntimeHash": "0xb4f42b5340f38740d68cef4b0f54425bebdc1948eb6d5b5f0705bd2ce65843f5",
+        "executableHash": "0x6e24654ced50aa6a5e7a87fd3ec3003fd7d2a8a5bd0edc5f20e96aa435aed6d2",
+        "compiledExecutableHash": "0x6e24654ced50aa6a5e7a87fd3ec3003fd7d2a8a5bd0edc5f20e96aa435aed6d2"
+      }
+    },
+    {
+      "address": "0xf78ea59667c31a0C2B77757A2C2ab5d980D08536",
+      "labels": [
+        "PRIMARY_ORACLE"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0xf78ea59667c31a0c2b77757a2c2ab5d980d08536#code",
+      "sourcify": "exact_match",
+      "sourcifyRuntime": "exact_match",
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0xf78ea59667c31a0c2b77757a2c2ab5d980d08536",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "basescanCheckedAt": "2026-12-05T18:34:24+00:00",
+      "basescanMatchingAddress": "0xd0b14797b9D08493392865647384974470202A78",
+      "proxyArtifact": {
+        "artifact": "TransparentUpgradeableProxy",
+        "source": "@openzeppelin/upgrades-core@1.40.0",
+        "comparison": "full_runtime"
+      }
+    },
+    {
+      "address": "0xF8766Bbedaa1c7C17bc96f520367713f2b13B45A",
+      "labels": [
+        "GOOGL"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0xf8766bbedaa1c7c17bc96f520367713f2b13b45a#code",
+      "sourcify": "unverified",
+      "sourcifyRuntime": null,
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0xf8766bbedaa1c7c17bc96f520367713f2b13b45a",
+      "runtimeHash": "0x8f48c4f1cb4147bce1eab0faec408c7662af5af1fa0dc41a758226fa8f4cb0b5",
+      "basescanCheckedAt": "2026-12-05T18:34:31+00:00",
+      "basescanMatchingAddress": "0x22832Ecdc92710fC9471a390B0F6f5a947f16474",
+      "localBuild": {
+        "contract": "ERC20",
+        "source": "contracts/tokens/ERC20.sol",
+        "buildGroup": "current",
+        "comparison": "full_runtime",
+        "compiledRuntimeHash": "0x8f48c4f1cb4147bce1eab0faec408c7662af5af1fa0dc41a758226fa8f4cb0b5",
+        "executableHash": "0x9edb9d8f591fc4dded67cdab4a2abff16cd0583e5e0d190269b935eb4a51dfa6",
+        "compiledExecutableHash": "0x9edb9d8f591fc4dded67cdab4a2abff16cd0583e5e0d190269b935eb4a51dfa6"
+      }
+    },
+    {
+      "address": "0xF89d1500cC8E1fe7C314E12475bC6C6Acbf9792E",
+      "labels": [
+        "AMZN_OPTIONS_TOKEN"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0xf89d1500cc8e1fe7c314e12475bc6c6acbf9792e#code",
+      "sourcify": "match",
+      "sourcifyRuntime": "match",
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0xf89d1500cc8e1fe7c314e12475bc6c6acbf9792e",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "basescanCheckedAt": "2026-12-05T18:34:40+00:00",
+      "basescanMatchingAddress": "0xd0b14797b9D08493392865647384974470202A78",
+      "proxyArtifact": {
+        "artifact": "TransparentUpgradeableProxy",
+        "source": "@openzeppelin/upgrades-core@1.40.0",
+        "comparison": "full_runtime"
+      }
+    },
+    {
+      "address": "0xF9Ba07Ba4aD84D6Af640ebf28E2B98c135a207A3",
+      "labels": [
+        "S_VAULT"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0xf9ba07ba4ad84d6af640ebf28e2b98c135a207a3#code",
+      "sourcify": "exact_match",
+      "sourcifyRuntime": "exact_match",
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0xf9ba07ba4ad84d6af640ebf28e2b98c135a207a3",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "basescanCheckedAt": "2026-12-05T18:33:04+00:00",
+      "basescanMatchingAddress": "0xd0b14797b9D08493392865647384974470202A78",
+      "proxyArtifact": {
+        "artifact": "TransparentUpgradeableProxy",
+        "source": "@openzeppelin/upgrades-core@1.40.0",
+        "comparison": "full_runtime"
+      }
+    },
+    {
+      "address": "0xFAe6B56Cb3EaDe8fc7F64bbfE9C3091C142091c1",
+      "labels": [
+        "DRAM"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0xfae6b56cb3eade8fc7f64bbfe9c3091c142091c1#code",
+      "sourcify": "unverified",
+      "sourcifyRuntime": null,
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0xfae6b56cb3eade8fc7f64bbfe9c3091c142091c1",
+      "runtimeHash": "0x8f48c4f1cb4147bce1eab0faec408c7662af5af1fa0dc41a758226fa8f4cb0b5",
+      "basescanCheckedAt": "2026-12-05T18:34:14+00:00",
+      "basescanMatchingAddress": "0x22832Ecdc92710fC9471a390B0F6f5a947f16474",
+      "localBuild": {
+        "contract": "ERC20",
+        "source": "contracts/tokens/ERC20.sol",
+        "buildGroup": "current",
+        "comparison": "full_runtime",
+        "compiledRuntimeHash": "0x8f48c4f1cb4147bce1eab0faec408c7662af5af1fa0dc41a758226fa8f4cb0b5",
+        "executableHash": "0x9edb9d8f591fc4dded67cdab4a2abff16cd0583e5e0d190269b935eb4a51dfa6",
+        "compiledExecutableHash": "0x9edb9d8f591fc4dded67cdab4a2abff16cd0583e5e0d190269b935eb4a51dfa6"
+      }
+    },
+    {
+      "address": "0xFB5B322f9Bac5390A756E9349aBbDE6922BdBdbE",
+      "labels": [
+        "DRAM_OPTIONS_TOKEN"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0xfb5b322f9bac5390a756e9349abbde6922bdbdbe#code",
+      "sourcify": "unverified",
+      "sourcifyRuntime": null,
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0xfb5b322f9bac5390a756e9349abbde6922bdbdbe",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "basescanCheckedAt": "2026-12-05T18:34:15+00:00",
+      "basescanMatchingAddress": "0xd0b14797b9D08493392865647384974470202A78",
+      "proxyArtifact": {
+        "artifact": "TransparentUpgradeableProxy",
+        "source": "@openzeppelin/upgrades-core@1.40.0",
+        "comparison": "full_runtime"
+      }
+    },
+    {
+      "address": "0xfc61ba50AE7B9C4260C9f04631Ff28D5A2Fa4EB2",
+      "labels": [
+        "CONTROLLER"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0xfc61ba50ae7b9c4260c9f04631ff28d5a2fa4eb2#code",
+      "sourcify": "exact_match",
+      "sourcifyRuntime": "exact_match",
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0xfc61ba50ae7b9c4260c9f04631ff28d5a2fa4eb2",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "basescanCheckedAt": "2026-12-05T18:33:12+00:00",
+      "basescanMatchingAddress": "0xd0b14797b9D08493392865647384974470202A78",
+      "proxyArtifact": {
+        "artifact": "TransparentUpgradeableProxy",
+        "source": "@openzeppelin/upgrades-core@1.40.0",
+        "comparison": "full_runtime"
+      }
+    },
+    {
+      "address": "0xfd1Ca63B2b31ebaDDB17EbB7bCAcb5a834DaC3c6",
+      "labels": [
+        "SETTLE_PRICE_FEED"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0xfd1ca63b2b31ebaddb17ebb7bcacb5a834dac3c6#code",
+      "sourcify": "exact_match",
+      "sourcifyRuntime": "exact_match",
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0xfd1ca63b2b31ebaddb17ebb7bcacb5a834dac3c6",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "basescanCheckedAt": "2026-12-05T18:34:21+00:00",
+      "basescanMatchingAddress": "0xd0b14797b9D08493392865647384974470202A78",
+      "proxyArtifact": {
+        "artifact": "TransparentUpgradeableProxy",
+        "source": "@openzeppelin/upgrades-core@1.40.0",
+        "comparison": "full_runtime"
+      }
+    },
+    {
+      "address": "0xFd8fB8C96044cB35491f65F42edaE26047856bE9",
+      "labels": [
+        "FAST_PRICE_FEED"
+      ],
+      "basescan": "matching_contract",
+      "basescanUrl": "https://basescan.org/address/0xfd8fb8c96044cb35491f65f42edae26047856be9#code",
+      "sourcify": "exact_match",
+      "sourcifyRuntime": "exact_match",
+      "sourcifyUrl": "https://sourcify.dev/server/v2/contract/8453/0xfd8fb8c96044cb35491f65f42edae26047856be9",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "basescanCheckedAt": "2026-12-05T18:34:18+00:00",
+      "basescanMatchingAddress": "0xd0b14797b9D08493392865647384974470202A78",
+      "proxyArtifact": {
+        "artifact": "TransparentUpgradeableProxy",
+        "source": "@openzeppelin/upgrades-core@1.40.0",
+        "comparison": "full_runtime"
+      }
+    }
+  ]
+}

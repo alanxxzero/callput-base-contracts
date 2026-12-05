@@ -1,0 +1,1554 @@
+{
+  "network": "Base mainnet",
+  "chainId": 8453,
+  "explorer": "https://basescan.org",
+  "status": "deployed",
+  "sourceCommit": "758dfb0b4f20e5ebadbd72ff0a0285cb776a6513",
+  "sourceTree": "75e167609607c405e0d56866b1769e7e4a5621e6",
+  "historicalSourceCommit": "0cf882bd463ff97ccfaff268e568fd967d341532",
+  "sourceFilesAdded": [
+    "contracts/Utils.base.sol"
+  ],
+  "sourceFilesModified": true,
+  "settlementToken": {
+    "symbol": "USDC",
+    "address": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+    "decimals": 6
+  },
+  "verification": {
+    "blockNumber": 66519494,
+    "blockHash": "0xbf277b3af28bbdc886e02239fdff2058cac2d9b7e6f1d5460109ce7c15070895",
+    "blockTimestamp": "2026-12-05T18:11:14.000Z",
+    "allowedStrategiesMask": "0x1e0",
+    "nextUnderlyingAssetIndex": 24,
+    "marketMainStableAsset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+    "authorityOwner": "0x636CDdd2F8b18193Fea67e46F904a92706407316",
+    "proxyAdminOwner": "0x636CDdd2F8b18193Fea67e46F904a92706407316",
+    "safeThreshold": 3,
+    "isPrimaryOracleEnabled": false,
+    "isSecondarySpotEnabled": true,
+    "secondarySpotPriceFeed": "0x9eFCa77b626021f98342721Eba1a936137583b19"
+  },
+  "contracts": {
+    "OPTIONS_AUTHORITY": {
+      "address": "0xA99d360aF317b962c37a8FC2E5096c55E6087233",
+      "contract": "OptionsAuthority",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "implementation": "0x52cA26e783aa02Bd98Ba6CAA21C12eD3Eee6AC3B",
+      "implementationRuntimeHash": "0xb99960955a647f8a4b65235e22618b3cd86a029bc1dc96bf764843bdd1c41753",
+      "proxyAdmin": "0x182aA7Cb0Eab75E33ee861902B5C49Ae2dD0ce10"
+    },
+    "VAULT_PRICE_FEED": {
+      "address": "0xAc6bdD45d70DC41d6426B6433c1D017170cf33A4",
+      "contract": "VaultPriceFeed",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "implementation": "0xAB99E202aa9c9238f3007481B9770FcCE5661F12",
+      "implementationRuntimeHash": "0xb435fb892e9130e5dea859ca5a8ec72ddc0a9fadb1638a65c899e71c9b726d68",
+      "proxyAdmin": "0x182aA7Cb0Eab75E33ee861902B5C49Ae2dD0ce10"
+    },
+    "OPTIONS_MARKET": {
+      "address": "0xBD40a87CcBD20E44C45F19A074E7d67Ee85327c7",
+      "contract": "OptionsMarket",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "implementation": "0x000ccFe36f03729FE69F33c7b20274C698a0797a",
+      "implementationRuntimeHash": "0x7d0763b7cc98b9cc5be55a043d3c2c8746cd4b5e3a2637eb0415cb2ca93f2b65",
+      "proxyAdmin": "0x182aA7Cb0Eab75E33ee861902B5C49Ae2dD0ce10"
+    },
+    "S_VAULT": {
+      "address": "0xF9Ba07Ba4aD84D6Af640ebf28E2B98c135a207A3",
+      "contract": "Vault",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "implementation": "0x8228046D990bf432ce9F2a19D1786a3515A3FEE1",
+      "implementationRuntimeHash": "0xfd7bb06587488bdbff0f9d163fff9e23b03a3474b4184323272608623e8de48f",
+      "proxyAdmin": "0x182aA7Cb0Eab75E33ee861902B5C49Ae2dD0ce10",
+      "usdcPoolAmountRaw": "193658626393"
+    },
+    "M_VAULT": {
+      "address": "0xa88F30D4b5F33A621A435f99a1d997Fa52f90c09",
+      "contract": "Vault",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "implementation": "0x8228046D990bf432ce9F2a19D1786a3515A3FEE1",
+      "implementationRuntimeHash": "0xfd7bb06587488bdbff0f9d163fff9e23b03a3474b4184323272608623e8de48f",
+      "proxyAdmin": "0x182aA7Cb0Eab75E33ee861902B5C49Ae2dD0ce10",
+      "usdcPoolAmountRaw": "0"
+    },
+    "L_VAULT": {
+      "address": "0xb2689994896cE5b73b4141E7A724581d414cAd81",
+      "contract": "Vault",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "implementation": "0x8228046D990bf432ce9F2a19D1786a3515A3FEE1",
+      "implementationRuntimeHash": "0xfd7bb06587488bdbff0f9d163fff9e23b03a3474b4184323272608623e8de48f",
+      "proxyAdmin": "0x182aA7Cb0Eab75E33ee861902B5C49Ae2dD0ce10",
+      "usdcPoolAmountRaw": "0"
+    },
+    "S_VAULT_UTILS": {
+      "address": "0x12180108505230FD5698fE8175F9697a53f389ff",
+      "contract": "VaultUtils",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "implementation": "0xcEE828087FF795209EBc8471B56Fb9dB5A97Bf43",
+      "implementationRuntimeHash": "0x52c1cf4ceb7f8e0e59653b0d790cfe1469bbe30c78f1575b150cd922778f2bd4",
+      "proxyAdmin": "0x182aA7Cb0Eab75E33ee861902B5C49Ae2dD0ce10"
+    },
+    "M_VAULT_UTILS": {
+      "address": "0xC1F589a742bB672585e043Ba1E4a6b60d35fAA13",
+      "contract": "VaultUtils",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "implementation": "0xcEE828087FF795209EBc8471B56Fb9dB5A97Bf43",
+      "implementationRuntimeHash": "0x52c1cf4ceb7f8e0e59653b0d790cfe1469bbe30c78f1575b150cd922778f2bd4",
+      "proxyAdmin": "0x182aA7Cb0Eab75E33ee861902B5C49Ae2dD0ce10"
+    },
+    "L_VAULT_UTILS": {
+      "address": "0x6FabB8978a449A77bB1713A055cb79e8a916D80e",
+      "contract": "VaultUtils",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "implementation": "0xcEE828087FF795209EBc8471B56Fb9dB5A97Bf43",
+      "implementationRuntimeHash": "0x52c1cf4ceb7f8e0e59653b0d790cfe1469bbe30c78f1575b150cd922778f2bd4",
+      "proxyAdmin": "0x182aA7Cb0Eab75E33ee861902B5C49Ae2dD0ce10"
+    },
+    "CONTROLLER": {
+      "address": "0xfc61ba50AE7B9C4260C9f04631Ff28D5A2Fa4EB2",
+      "contract": "Controller",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "implementation": "0x4535c9d93B2db132F7049b6ac49ccF3E8BfE343E",
+      "implementationRuntimeHash": "0x2f986618ebe59b2bdea99d7377fd15e12c882881cc4e44d946207669af378d6b",
+      "proxyAdmin": "0x182aA7Cb0Eab75E33ee861902B5C49Ae2dD0ce10"
+    },
+    "S_USDG": {
+      "address": "0x77bA171EcFFdB7f1Ee5F5Fd2C028345B5c3CEF81",
+      "contract": "USDG",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "implementation": "0xb16CBa1159f7f5eb1B2c3874FE82CfcEC411c80d",
+      "implementationRuntimeHash": "0x94cd2aef89a2109fd0b12d1546fdbb0a235bcdb4dd68e8b00a207c82f907bb5b",
+      "proxyAdmin": "0x182aA7Cb0Eab75E33ee861902B5C49Ae2dD0ce10",
+      "decimals": 18
+    },
+    "M_USDG": {
+      "address": "0x86Da0CD1dCcd5504724188e53Beb55a172214067",
+      "contract": "USDG",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "implementation": "0xb16CBa1159f7f5eb1B2c3874FE82CfcEC411c80d",
+      "implementationRuntimeHash": "0x94cd2aef89a2109fd0b12d1546fdbb0a235bcdb4dd68e8b00a207c82f907bb5b",
+      "proxyAdmin": "0x182aA7Cb0Eab75E33ee861902B5C49Ae2dD0ce10",
+      "decimals": 18
+    },
+    "L_USDG": {
+      "address": "0x761D2Bd4684bFc70EB4740b186129ec7eB08f880",
+      "contract": "USDG",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "implementation": "0xb16CBa1159f7f5eb1B2c3874FE82CfcEC411c80d",
+      "implementationRuntimeHash": "0x94cd2aef89a2109fd0b12d1546fdbb0a235bcdb4dd68e8b00a207c82f907bb5b",
+      "proxyAdmin": "0x182aA7Cb0Eab75E33ee861902B5C49Ae2dD0ce10",
+      "decimals": 18
+    },
+    "S_OLP": {
+      "address": "0x5CA572Ebd1473858d4Fb91e52573450022a625d2",
+      "contract": "OLP",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "implementation": "0x54a5b13eaeE6e9539Cc32C9Cc4c887FD80810842",
+      "implementationRuntimeHash": "0x23b95c5d808686764c51585048ee3d2996b9a38a7edefd3fe8e3779a4339b63b",
+      "proxyAdmin": "0x182aA7Cb0Eab75E33ee861902B5C49Ae2dD0ce10"
+    },
+    "M_OLP": {
+      "address": "0xaE9444667fBFDf79B82A203fcA4868Ef7CeeEF45",
+      "contract": "OLP",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "implementation": "0x54a5b13eaeE6e9539Cc32C9Cc4c887FD80810842",
+      "implementationRuntimeHash": "0x23b95c5d808686764c51585048ee3d2996b9a38a7edefd3fe8e3779a4339b63b",
+      "proxyAdmin": "0x182aA7Cb0Eab75E33ee861902B5C49Ae2dD0ce10"
+    },
+    "L_OLP": {
+      "address": "0xA7F820af600221871Be838533696925020d25B73",
+      "contract": "OLP",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "implementation": "0x54a5b13eaeE6e9539Cc32C9Cc4c887FD80810842",
+      "implementationRuntimeHash": "0x23b95c5d808686764c51585048ee3d2996b9a38a7edefd3fe8e3779a4339b63b",
+      "proxyAdmin": "0x182aA7Cb0Eab75E33ee861902B5C49Ae2dD0ce10"
+    },
+    "S_OLP_MANAGER": {
+      "address": "0xCa32A46B7F95d227293Fea228B2212EF797ec338",
+      "contract": "OlpManager",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "implementation": "0x30DA29bDd2E620D0a406d2f238f866D31019305b",
+      "implementationRuntimeHash": "0x268b7a228deaf9122128d85b3e075819bc5ad773f1d4c6400bc761f41817b848",
+      "proxyAdmin": "0x182aA7Cb0Eab75E33ee861902B5C49Ae2dD0ce10"
+    },
+    "M_OLP_MANAGER": {
+      "address": "0x1b5a053107C520E09248D8b24e169a4613892957",
+      "contract": "OlpManager",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "implementation": "0x30DA29bDd2E620D0a406d2f238f866D31019305b",
+      "implementationRuntimeHash": "0x268b7a228deaf9122128d85b3e075819bc5ad773f1d4c6400bc761f41817b848",
+      "proxyAdmin": "0x182aA7Cb0Eab75E33ee861902B5C49Ae2dD0ce10"
+    },
+    "L_OLP_MANAGER": {
+      "address": "0x4a0db9B000F2917f799E20e6eEBbd7791113947c",
+      "contract": "OlpManager",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "implementation": "0x30DA29bDd2E620D0a406d2f238f866D31019305b",
+      "implementationRuntimeHash": "0x268b7a228deaf9122128d85b3e075819bc5ad773f1d4c6400bc761f41817b848",
+      "proxyAdmin": "0x182aA7Cb0Eab75E33ee861902B5C49Ae2dD0ce10"
+    },
+    "S_REWARD_TRACKER": {
+      "address": "0xEd089a7CC0eA5E62e0E4F0204FEd87F3C26F286B",
+      "contract": "RewardTracker",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "implementation": "0x4DeE94ebc8b48E25D6b9c7c730B873b38A4d8762",
+      "implementationRuntimeHash": "0x2a2bff55a991b1f9aaf4a2833776458bd6bc451a1e2d951495f66726bcdfcbeb",
+      "proxyAdmin": "0x182aA7Cb0Eab75E33ee861902B5C49Ae2dD0ce10"
+    },
+    "M_REWARD_TRACKER": {
+      "address": "0x212Ba97E9341C97B6E88B8c92dfCFC37B6950c17",
+      "contract": "RewardTracker",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "implementation": "0x4DeE94ebc8b48E25D6b9c7c730B873b38A4d8762",
+      "implementationRuntimeHash": "0x2a2bff55a991b1f9aaf4a2833776458bd6bc451a1e2d951495f66726bcdfcbeb",
+      "proxyAdmin": "0x182aA7Cb0Eab75E33ee861902B5C49Ae2dD0ce10"
+    },
+    "L_REWARD_TRACKER": {
+      "address": "0x465AdA83Fe637A8eb978bCDEc6525bBE4BAccD92",
+      "contract": "RewardTracker",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "implementation": "0x4DeE94ebc8b48E25D6b9c7c730B873b38A4d8762",
+      "implementationRuntimeHash": "0x2a2bff55a991b1f9aaf4a2833776458bd6bc451a1e2d951495f66726bcdfcbeb",
+      "proxyAdmin": "0x182aA7Cb0Eab75E33ee861902B5C49Ae2dD0ce10"
+    },
+    "S_REWARD_DISTRIBUTOR": {
+      "address": "0xDd9AA01dBc1dad45eDeCda7E3a5852bF191213e9",
+      "contract": "RewardDistributor",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "implementation": "0x76cA8f9b83115D31cd5a6476F36597d45e75C70B",
+      "implementationRuntimeHash": "0x661ba0753433cffc5d0dbb894a438352db2dbb1a572a72c4518208766e5505f7",
+      "proxyAdmin": "0x182aA7Cb0Eab75E33ee861902B5C49Ae2dD0ce10"
+    },
+    "M_REWARD_DISTRIBUTOR": {
+      "address": "0x9549084d4B3e005ceE346f42A77B49b0f356a584",
+      "contract": "RewardDistributor",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "implementation": "0x76cA8f9b83115D31cd5a6476F36597d45e75C70B",
+      "implementationRuntimeHash": "0x661ba0753433cffc5d0dbb894a438352db2dbb1a572a72c4518208766e5505f7",
+      "proxyAdmin": "0x182aA7Cb0Eab75E33ee861902B5C49Ae2dD0ce10"
+    },
+    "L_REWARD_DISTRIBUTOR": {
+      "address": "0x639c3fa6E74eDAA3b3A864b1509d6a4E00980bb6",
+      "contract": "RewardDistributor",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "implementation": "0x76cA8f9b83115D31cd5a6476F36597d45e75C70B",
+      "implementationRuntimeHash": "0x661ba0753433cffc5d0dbb894a438352db2dbb1a572a72c4518208766e5505f7",
+      "proxyAdmin": "0x182aA7Cb0Eab75E33ee861902B5C49Ae2dD0ce10"
+    },
+    "S_REWARD_ROUTER_V2": {
+      "address": "0x6d5a85E6300Fe2452F1d84aeFb0681269A7eA6D0",
+      "contract": "RewardRouterV2",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "implementation": "0x596fc712F3E46995Eee5A01Ff21Bc3dAc9f3EafF",
+      "implementationRuntimeHash": "0xdcf7bf575f274a6953642bf94195676712c44c39b82950583eeed6efc0ea3495",
+      "proxyAdmin": "0x182aA7Cb0Eab75E33ee861902B5C49Ae2dD0ce10"
+    },
+    "M_REWARD_ROUTER_V2": {
+      "address": "0x7Ac576A8edCCaf717BD15852B645Ab0D8Bb13e26",
+      "contract": "RewardRouterV2",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "implementation": "0x596fc712F3E46995Eee5A01Ff21Bc3dAc9f3EafF",
+      "implementationRuntimeHash": "0xdcf7bf575f274a6953642bf94195676712c44c39b82950583eeed6efc0ea3495",
+      "proxyAdmin": "0x182aA7Cb0Eab75E33ee861902B5C49Ae2dD0ce10"
+    },
+    "L_REWARD_ROUTER_V2": {
+      "address": "0x6B9D16FE5DA5076137EB8Fc7eaDCf30ADeE82Be3",
+      "contract": "RewardRouterV2",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "implementation": "0x596fc712F3E46995Eee5A01Ff21Bc3dAc9f3EafF",
+      "implementationRuntimeHash": "0xdcf7bf575f274a6953642bf94195676712c44c39b82950583eeed6efc0ea3495",
+      "proxyAdmin": "0x182aA7Cb0Eab75E33ee861902B5C49Ae2dD0ce10"
+    },
+    "S_OLP_QUEUE": {
+      "address": "0x2f36a53a123426799a752dE9db0d0Fda3481e4D5",
+      "contract": "OlpQueue",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "implementation": "0x929D3F5Fe43F378467a4AF3CC9F0c10931F83262",
+      "implementationRuntimeHash": "0x0ac681a079d8bee117ac0ed067a74162edbafc59544001abe560ee641d324399",
+      "proxyAdmin": "0x182aA7Cb0Eab75E33ee861902B5C49Ae2dD0ce10"
+    },
+    "M_OLP_QUEUE": {
+      "address": "0x3F992965F0E8DC7A11FbF34591040C66dF324678",
+      "contract": "OlpQueue",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "implementation": "0x929D3F5Fe43F378467a4AF3CC9F0c10931F83262",
+      "implementationRuntimeHash": "0x0ac681a079d8bee117ac0ed067a74162edbafc59544001abe560ee641d324399",
+      "proxyAdmin": "0x182aA7Cb0Eab75E33ee861902B5C49Ae2dD0ce10"
+    },
+    "L_OLP_QUEUE": {
+      "address": "0xEE9269CA87969665D8719553dB7bBAfc8BB177CD",
+      "contract": "OlpQueue",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "implementation": "0x929D3F5Fe43F378467a4AF3CC9F0c10931F83262",
+      "implementationRuntimeHash": "0x0ac681a079d8bee117ac0ed067a74162edbafc59544001abe560ee641d324399",
+      "proxyAdmin": "0x182aA7Cb0Eab75E33ee861902B5C49Ae2dD0ce10"
+    },
+    "POSITION_MANAGER": {
+      "address": "0x83B04701B227B045CBBAF921377137fF595a54af",
+      "contract": "PositionManager",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "implementation": "0x5031aa107820158Cc6cE24687c37E71c9D8c6Cb4",
+      "implementationRuntimeHash": "0xa13f81abb6611e537900bafaffe4b39fa780ced96eefbcf4ab4c7117a816113d",
+      "proxyAdmin": "0x182aA7Cb0Eab75E33ee861902B5C49Ae2dD0ce10"
+    },
+    "SETTLE_MANAGER": {
+      "address": "0x81A58c7F737a18a8964F62A2C165675C1819E77C",
+      "contract": "SettleManager",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "implementation": "0x74e9aF4D21872f63F146555e2BB35F73Adbc498e",
+      "implementationRuntimeHash": "0x27a9e465496276070cd6c9eb743921f7d8f42c39b5011c3f60dc5e4b3ea70bfa",
+      "proxyAdmin": "0x182aA7Cb0Eab75E33ee861902B5C49Ae2dD0ce10"
+    },
+    "FEE_DISTRIBUTOR": {
+      "address": "0x780b6b94C0FfCf8E659727CE421e976C1b6784Bc",
+      "contract": "FeeDistributor",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "implementation": "0x05E2bD5B42897018019F4e5309Ee363E18efDDF6",
+      "implementationRuntimeHash": "0x46875522c269653dfbc554c03c3da578381b3ede0c5eba2a27b3261ad08cf559",
+      "proxyAdmin": "0x182aA7Cb0Eab75E33ee861902B5C49Ae2dD0ce10"
+    },
+    "BTC_OPTIONS_TOKEN": {
+      "address": "0xc399D89bd99B7b68026703482bb6A2B9c69cE444",
+      "contract": "OptionsToken",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "implementation": "0x9337ed1666b28f2d6b8b7058c45f91D8BbD419eD",
+      "implementationRuntimeHash": "0x3d96f09cd3e0a5e1185450800331657765a0eb5911ccfdcf130d43ea5d72e8c3",
+      "proxyAdmin": "0x182aA7Cb0Eab75E33ee861902B5C49Ae2dD0ce10"
+    },
+    "ETH_OPTIONS_TOKEN": {
+      "address": "0x648DE615abD9339F5C85ed00cfD946C69BF858fA",
+      "contract": "OptionsToken",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "implementation": "0x9337ed1666b28f2d6b8b7058c45f91D8BbD419eD",
+      "implementationRuntimeHash": "0x3d96f09cd3e0a5e1185450800331657765a0eb5911ccfdcf130d43ea5d72e8c3",
+      "proxyAdmin": "0x182aA7Cb0Eab75E33ee861902B5C49Ae2dD0ce10"
+    },
+    "TSLA": {
+      "address": "0xb0a617bCa4c67f7A57d96b3b9f70d00f66Da9D71",
+      "contract": "ERC20",
+      "runtimeHash": "0x8f48c4f1cb4147bce1eab0faec408c7662af5af1fa0dc41a758226fa8f4cb0b5",
+      "totalSupply": "0"
+    },
+    "TSLA_OPTIONS_TOKEN": {
+      "address": "0xA6Bf25B9cB1BD079c9640aA9C798130d668600d9",
+      "contract": "OptionsToken",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "implementation": "0x9337ed1666b28f2d6b8b7058c45f91D8BbD419eD",
+      "implementationRuntimeHash": "0x3d96f09cd3e0a5e1185450800331657765a0eb5911ccfdcf130d43ea5d72e8c3",
+      "proxyAdmin": "0x182aA7Cb0Eab75E33ee861902B5C49Ae2dD0ce10"
+    },
+    "QQQ": {
+      "address": "0x1e2A220B0c054580dD0E0dfE69a7694D9d1D2037",
+      "contract": "ERC20",
+      "runtimeHash": "0x8f48c4f1cb4147bce1eab0faec408c7662af5af1fa0dc41a758226fa8f4cb0b5",
+      "totalSupply": "0"
+    },
+    "QQQ_OPTIONS_TOKEN": {
+      "address": "0x3886905F9990943631c252ebe01F53FA964f49Fa",
+      "contract": "OptionsToken",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "implementation": "0x9337ed1666b28f2d6b8b7058c45f91D8BbD419eD",
+      "implementationRuntimeHash": "0x3d96f09cd3e0a5e1185450800331657765a0eb5911ccfdcf130d43ea5d72e8c3",
+      "proxyAdmin": "0x182aA7Cb0Eab75E33ee861902B5C49Ae2dD0ce10"
+    },
+    "SPY": {
+      "address": "0xBCE136f8d8EE722A6C910a3d4598bcab1F9404A3",
+      "contract": "ERC20",
+      "runtimeHash": "0x8f48c4f1cb4147bce1eab0faec408c7662af5af1fa0dc41a758226fa8f4cb0b5",
+      "totalSupply": "0"
+    },
+    "SPY_OPTIONS_TOKEN": {
+      "address": "0x8257c5570240346DD00ddF952d750d71DEF25A3e",
+      "contract": "OptionsToken",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "implementation": "0x9337ed1666b28f2d6b8b7058c45f91D8BbD419eD",
+      "implementationRuntimeHash": "0x3d96f09cd3e0a5e1185450800331657765a0eb5911ccfdcf130d43ea5d72e8c3",
+      "proxyAdmin": "0x182aA7Cb0Eab75E33ee861902B5C49Ae2dD0ce10"
+    },
+    "EWY": {
+      "address": "0x5100b47F48aAf1b31f9Af29c8E9D27823385a131",
+      "contract": "ERC20",
+      "runtimeHash": "0x8f48c4f1cb4147bce1eab0faec408c7662af5af1fa0dc41a758226fa8f4cb0b5",
+      "totalSupply": "0"
+    },
+    "EWY_OPTIONS_TOKEN": {
+      "address": "0x68D167810e044641cc44178063a185BeA0F6EFf0",
+      "contract": "OptionsToken",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "implementation": "0x9337ed1666b28f2d6b8b7058c45f91D8BbD419eD",
+      "implementationRuntimeHash": "0x3d96f09cd3e0a5e1185450800331657765a0eb5911ccfdcf130d43ea5d72e8c3",
+      "proxyAdmin": "0x182aA7Cb0Eab75E33ee861902B5C49Ae2dD0ce10"
+    },
+    "NVDA": {
+      "address": "0xcA00BFE890A30AF19c516eb042A63C14A394bE69",
+      "contract": "ERC20",
+      "runtimeHash": "0x8f48c4f1cb4147bce1eab0faec408c7662af5af1fa0dc41a758226fa8f4cb0b5",
+      "totalSupply": "0"
+    },
+    "NVDA_OPTIONS_TOKEN": {
+      "address": "0x4f7A323E1067286962553269bA98386a5b44b118",
+      "contract": "OptionsToken",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "implementation": "0x9337ed1666b28f2d6b8b7058c45f91D8BbD419eD",
+      "implementationRuntimeHash": "0x3d96f09cd3e0a5e1185450800331657765a0eb5911ccfdcf130d43ea5d72e8c3",
+      "proxyAdmin": "0x182aA7Cb0Eab75E33ee861902B5C49Ae2dD0ce10"
+    },
+    "COIN": {
+      "address": "0x7e6f70E84262254C519B77AE399E0015b7567504",
+      "contract": "ERC20",
+      "runtimeHash": "0x8f48c4f1cb4147bce1eab0faec408c7662af5af1fa0dc41a758226fa8f4cb0b5",
+      "totalSupply": "0"
+    },
+    "COIN_OPTIONS_TOKEN": {
+      "address": "0x2Ad942ca8F22761CDc5F40FDb70Dd5ac5fF40641",
+      "contract": "OptionsToken",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "implementation": "0x9337ed1666b28f2d6b8b7058c45f91D8BbD419eD",
+      "implementationRuntimeHash": "0x3d96f09cd3e0a5e1185450800331657765a0eb5911ccfdcf130d43ea5d72e8c3",
+      "proxyAdmin": "0x182aA7Cb0Eab75E33ee861902B5C49Ae2dD0ce10"
+    },
+    "SPCX": {
+      "address": "0x2b177DA7e990eabbF1cA3EE3cbeDf2cFF453f071",
+      "contract": "ERC20",
+      "runtimeHash": "0x8f48c4f1cb4147bce1eab0faec408c7662af5af1fa0dc41a758226fa8f4cb0b5",
+      "totalSupply": "0"
+    },
+    "SPCX_OPTIONS_TOKEN": {
+      "address": "0xD866425f79603d444b21bA6C6B17e31C00E1692f",
+      "contract": "OptionsToken",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "implementation": "0x9337ed1666b28f2d6b8b7058c45f91D8BbD419eD",
+      "implementationRuntimeHash": "0x3d96f09cd3e0a5e1185450800331657765a0eb5911ccfdcf130d43ea5d72e8c3",
+      "proxyAdmin": "0x182aA7Cb0Eab75E33ee861902B5C49Ae2dD0ce10"
+    },
+    "MU": {
+      "address": "0xc96C6DF58fBBAECC1626D36EFC81D2905D7a54C8",
+      "contract": "ERC20",
+      "runtimeHash": "0x8f48c4f1cb4147bce1eab0faec408c7662af5af1fa0dc41a758226fa8f4cb0b5",
+      "totalSupply": "0"
+    },
+    "MU_OPTIONS_TOKEN": {
+      "address": "0xbb2EC5C3DA6C17Cd470812C8B4E660a283390711",
+      "contract": "OptionsToken",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "implementation": "0x9337ed1666b28f2d6b8b7058c45f91D8BbD419eD",
+      "implementationRuntimeHash": "0x3d96f09cd3e0a5e1185450800331657765a0eb5911ccfdcf130d43ea5d72e8c3",
+      "proxyAdmin": "0x182aA7Cb0Eab75E33ee861902B5C49Ae2dD0ce10"
+    },
+    "SKHY": {
+      "address": "0x98c448D9157fD68147fA41cCaD25D898DDF8b85a",
+      "contract": "ERC20",
+      "runtimeHash": "0x8f48c4f1cb4147bce1eab0faec408c7662af5af1fa0dc41a758226fa8f4cb0b5",
+      "totalSupply": "0"
+    },
+    "SKHY_OPTIONS_TOKEN": {
+      "address": "0xe99DB918aaFaC955fdB22A52e37a1A514c4332eF",
+      "contract": "OptionsToken",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "implementation": "0x9337ed1666b28f2d6b8b7058c45f91D8BbD419eD",
+      "implementationRuntimeHash": "0x3d96f09cd3e0a5e1185450800331657765a0eb5911ccfdcf130d43ea5d72e8c3",
+      "proxyAdmin": "0x182aA7Cb0Eab75E33ee861902B5C49Ae2dD0ce10"
+    },
+    "SNDK": {
+      "address": "0x9525981E4843049E4C0ca1bc3a8bd21cb0Acc7c9",
+      "contract": "ERC20",
+      "runtimeHash": "0x8f48c4f1cb4147bce1eab0faec408c7662af5af1fa0dc41a758226fa8f4cb0b5",
+      "totalSupply": "0"
+    },
+    "SNDK_OPTIONS_TOKEN": {
+      "address": "0xA504da11dD80311A7288F628D45DfB68e61dD1f4",
+      "contract": "OptionsToken",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "implementation": "0x9337ed1666b28f2d6b8b7058c45f91D8BbD419eD",
+      "implementationRuntimeHash": "0x3d96f09cd3e0a5e1185450800331657765a0eb5911ccfdcf130d43ea5d72e8c3",
+      "proxyAdmin": "0x182aA7Cb0Eab75E33ee861902B5C49Ae2dD0ce10"
+    },
+    "DRAM": {
+      "address": "0xFAe6B56Cb3EaDe8fc7F64bbfE9C3091C142091c1",
+      "contract": "ERC20",
+      "runtimeHash": "0x8f48c4f1cb4147bce1eab0faec408c7662af5af1fa0dc41a758226fa8f4cb0b5",
+      "totalSupply": "0"
+    },
+    "DRAM_OPTIONS_TOKEN": {
+      "address": "0xFB5B322f9Bac5390A756E9349aBbDE6922BdBdbE",
+      "contract": "OptionsToken",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "implementation": "0x9337ed1666b28f2d6b8b7058c45f91D8BbD419eD",
+      "implementationRuntimeHash": "0x3d96f09cd3e0a5e1185450800331657765a0eb5911ccfdcf130d43ea5d72e8c3",
+      "proxyAdmin": "0x182aA7Cb0Eab75E33ee861902B5C49Ae2dD0ce10"
+    },
+    "FAST_PRICE_EVENTS": {
+      "address": "0xC78764f0ebf90B1e76fea753FEC810eBbeEf9922",
+      "contract": "FastPriceEvents",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "implementation": "0x8420122C36F6d3556c1E84b5Ac5402aAdc0Aab19",
+      "implementationRuntimeHash": "0x83a18357cf13d6669e1f97658abae1fa3ee99ef045ae8acfb8854eee1ebb056c",
+      "proxyAdmin": "0x182aA7Cb0Eab75E33ee861902B5C49Ae2dD0ce10"
+    },
+    "FAST_PRICE_FEED": {
+      "address": "0xFd8fB8C96044cB35491f65F42edaE26047856bE9",
+      "contract": "FastPriceFeed",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "implementation": "0xb9d77F9181EE7887BFfFD5E8Ddc817345383a8af",
+      "implementationRuntimeHash": "0x54bd36b0959039f8c2968c889b95c590cc5fa76449d130a5ef1e60459d2f749b",
+      "proxyAdmin": "0x182aA7Cb0Eab75E33ee861902B5C49Ae2dD0ce10"
+    },
+    "POSITION_VALUE_FEED": {
+      "address": "0x6ad232A0dD0D26Dc54e1117e7b7Dc548BE4eB652",
+      "contract": "PositionValueFeed",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "implementation": "0x34014a1F7E635831b3f072fA87DC520437C09A72",
+      "implementationRuntimeHash": "0x9a470be0814bb0d045e523970edc1da0a87a48c97df43846b986495bbc4da393",
+      "proxyAdmin": "0x182aA7Cb0Eab75E33ee861902B5C49Ae2dD0ce10"
+    },
+    "SETTLE_PRICE_FEED": {
+      "address": "0xfd1Ca63B2b31ebaDDB17EbB7bCAcb5a834DaC3c6",
+      "contract": "SettlePriceFeed",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "implementation": "0xA1a0B37Ba1b0516b7Fe2dB3FAa8210B2E287a1Ec",
+      "implementationRuntimeHash": "0xd15f315e8e1d6bdce11ac9e2314bb89e452a5c449d762c7c4845d5a6d4cf9c0a",
+      "proxyAdmin": "0x182aA7Cb0Eab75E33ee861902B5C49Ae2dD0ce10"
+    },
+    "SPOT_PRICE_FEED": {
+      "address": "0x9eFCa77b626021f98342721Eba1a936137583b19",
+      "contract": "SpotPriceFeed",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "implementation": "0x56B7dC3bC57BCc70674C42b14fE2D496Cf742CD6",
+      "implementationRuntimeHash": "0x82623c7b5e9b5fb1ce68f318e6c03dbcd0cb6e60e0954efd3f2a574353f60832",
+      "proxyAdmin": "0x182aA7Cb0Eab75E33ee861902B5C49Ae2dD0ce10"
+    },
+    "PRIMARY_ORACLE": {
+      "address": "0xf78ea59667c31a0C2B77757A2C2ab5d980D08536",
+      "contract": "BasePrimaryOracle",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "implementation": "0xBd2C2A9E1a8F4d5dCeE8EaFdbF20E85623FF86Fc",
+      "implementationRuntimeHash": "0x0d1ba30c958c173da7e61cdaa9299b8034cef08159719f92f5d0f80d3d87eaac",
+      "proxyAdmin": "0x182aA7Cb0Eab75E33ee861902B5C49Ae2dD0ce10"
+    },
+    "VIEW_AGGREGATOR": {
+      "address": "0x9060a53f764578230674074cbCa9Daa9fbCa85A8",
+      "contract": "ViewAggregator",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "implementation": "0xF65f943ce078a40C9518D9C4B2E895606b003016",
+      "implementationRuntimeHash": "0xb4f42b5340f38740d68cef4b0f54425bebdc1948eb6d5b5f0705bd2ce65843f5",
+      "proxyAdmin": "0x182aA7Cb0Eab75E33ee861902B5C49Ae2dD0ce10"
+    },
+    "REFERRAL": {
+      "address": "0x321C9BaC0F88A84E942857377B5550e830431AF6",
+      "contract": "Referral",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "implementation": "0x6C924658ACcE3BE7D3Ee7c6277f83EA1ec920A5A",
+      "implementationRuntimeHash": "0xa7c7e5adee66b262b4e573265e8155a774e0216a122c1fbb2994b01f761f8cd2",
+      "proxyAdmin": "0x182aA7Cb0Eab75E33ee861902B5C49Ae2dD0ce10"
+    },
+    "PROXY_ADMIN": {
+      "address": "0x182aA7Cb0Eab75E33ee861902B5C49Ae2dD0ce10",
+      "contract": "ProxyAdmin",
+      "runtimeHash": "0x4e8a5693ecb0da4b8382ea10c4a2de307f3aefc5e894324ea538d420ee085cbc"
+    },
+    "META": {
+      "address": "0x24703D4D9EC6F260Bd72F19d4df2833f0b5439e5",
+      "contract": "ERC20",
+      "runtimeHash": "0x8f48c4f1cb4147bce1eab0faec408c7662af5af1fa0dc41a758226fa8f4cb0b5",
+      "totalSupply": "0"
+    },
+    "META_OPTIONS_TOKEN": {
+      "address": "0x9895295b7c9106FF638A8EB3Abc7699d2d9aae85",
+      "contract": "OptionsToken",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "implementation": "0x9337ed1666b28f2d6b8b7058c45f91D8BbD419eD",
+      "implementationRuntimeHash": "0x3d96f09cd3e0a5e1185450800331657765a0eb5911ccfdcf130d43ea5d72e8c3",
+      "proxyAdmin": "0x182aA7Cb0Eab75E33ee861902B5C49Ae2dD0ce10"
+    },
+    "GOOGL": {
+      "address": "0xF8766Bbedaa1c7C17bc96f520367713f2b13B45A",
+      "contract": "ERC20",
+      "runtimeHash": "0x8f48c4f1cb4147bce1eab0faec408c7662af5af1fa0dc41a758226fa8f4cb0b5",
+      "totalSupply": "0"
+    },
+    "GOOGL_OPTIONS_TOKEN": {
+      "address": "0x667cAeBB1504b05d10A337b7623632b41441Ee82",
+      "contract": "OptionsToken",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "implementation": "0x9337ed1666b28f2d6b8b7058c45f91D8BbD419eD",
+      "implementationRuntimeHash": "0x3d96f09cd3e0a5e1185450800331657765a0eb5911ccfdcf130d43ea5d72e8c3",
+      "proxyAdmin": "0x182aA7Cb0Eab75E33ee861902B5C49Ae2dD0ce10"
+    },
+    "AAPL": {
+      "address": "0xcA327e3b39DAd7A06b0f5259065705565F37b9DE",
+      "contract": "ERC20",
+      "runtimeHash": "0x8f48c4f1cb4147bce1eab0faec408c7662af5af1fa0dc41a758226fa8f4cb0b5",
+      "totalSupply": "0"
+    },
+    "AAPL_OPTIONS_TOKEN": {
+      "address": "0xeaEC004AA3a97B83BF718e053d15a7E6dA417E55",
+      "contract": "OptionsToken",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "implementation": "0x9337ed1666b28f2d6b8b7058c45f91D8BbD419eD",
+      "implementationRuntimeHash": "0x3d96f09cd3e0a5e1185450800331657765a0eb5911ccfdcf130d43ea5d72e8c3",
+      "proxyAdmin": "0x182aA7Cb0Eab75E33ee861902B5C49Ae2dD0ce10"
+    },
+    "CRCL": {
+      "address": "0x7dC5e07D8FbDE79351D006390777468312ea2a9a",
+      "contract": "ERC20",
+      "runtimeHash": "0x8f48c4f1cb4147bce1eab0faec408c7662af5af1fa0dc41a758226fa8f4cb0b5",
+      "totalSupply": "0"
+    },
+    "CRCL_OPTIONS_TOKEN": {
+      "address": "0x45a0D59e1Af36F29c429394e10272a582553877d",
+      "contract": "OptionsToken",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "implementation": "0x9337ed1666b28f2d6b8b7058c45f91D8BbD419eD",
+      "implementationRuntimeHash": "0x3d96f09cd3e0a5e1185450800331657765a0eb5911ccfdcf130d43ea5d72e8c3",
+      "proxyAdmin": "0x182aA7Cb0Eab75E33ee861902B5C49Ae2dD0ce10"
+    },
+    "AMZN": {
+      "address": "0x682692bEBb8B084Bc4d59e388f0726D55544CFd3",
+      "contract": "ERC20",
+      "runtimeHash": "0x8f48c4f1cb4147bce1eab0faec408c7662af5af1fa0dc41a758226fa8f4cb0b5",
+      "totalSupply": "0"
+    },
+    "AMZN_OPTIONS_TOKEN": {
+      "address": "0xF89d1500cC8E1fe7C314E12475bC6C6Acbf9792E",
+      "contract": "OptionsToken",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "implementation": "0x9337ed1666b28f2d6b8b7058c45f91D8BbD419eD",
+      "implementationRuntimeHash": "0x3d96f09cd3e0a5e1185450800331657765a0eb5911ccfdcf130d43ea5d72e8c3",
+      "proxyAdmin": "0x182aA7Cb0Eab75E33ee861902B5C49Ae2dD0ce10"
+    },
+    "MSFT": {
+      "address": "0x63DF674D0ae251e6041860fe52FF65189D3f4dd5",
+      "contract": "ERC20",
+      "runtimeHash": "0x8f48c4f1cb4147bce1eab0faec408c7662af5af1fa0dc41a758226fa8f4cb0b5",
+      "totalSupply": "0"
+    },
+    "MSFT_OPTIONS_TOKEN": {
+      "address": "0xdCd9bAE81ae3f528476c7d6170172c8e98F8e5E1",
+      "contract": "OptionsToken",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "implementation": "0x9337ed1666b28f2d6b8b7058c45f91D8BbD419eD",
+      "implementationRuntimeHash": "0x3d96f09cd3e0a5e1185450800331657765a0eb5911ccfdcf130d43ea5d72e8c3",
+      "proxyAdmin": "0x182aA7Cb0Eab75E33ee861902B5C49Ae2dD0ce10"
+    },
+    "PLTR": {
+      "address": "0xa40C5B16Ce0dC7E1E50593d83Bdc283F4539452E",
+      "contract": "ERC20",
+      "runtimeHash": "0x8f48c4f1cb4147bce1eab0faec408c7662af5af1fa0dc41a758226fa8f4cb0b5",
+      "totalSupply": "0"
+    },
+    "PLTR_OPTIONS_TOKEN": {
+      "address": "0x11e66d4a97aB5709Ba1D541D8d01Bb5b733D1Ec2",
+      "contract": "OptionsToken",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "implementation": "0x9337ed1666b28f2d6b8b7058c45f91D8BbD419eD",
+      "implementationRuntimeHash": "0x3d96f09cd3e0a5e1185450800331657765a0eb5911ccfdcf130d43ea5d72e8c3",
+      "proxyAdmin": "0x182aA7Cb0Eab75E33ee861902B5C49Ae2dD0ce10"
+    },
+    "HOOD": {
+      "address": "0x22832Ecdc92710fC9471a390B0F6f5a947f16474",
+      "contract": "ERC20",
+      "runtimeHash": "0x8f48c4f1cb4147bce1eab0faec408c7662af5af1fa0dc41a758226fa8f4cb0b5",
+      "totalSupply": "0"
+    },
+    "HOOD_OPTIONS_TOKEN": {
+      "address": "0x6B904748Fb58D24500638570Cd7ACd520FBD31dc",
+      "contract": "OptionsToken",
+      "runtimeHash": "0x4d9be648c5bf39973670d9f8b481d5d0b971e6a2db2deccc6b98cde21c5dd83e",
+      "implementation": "0x9337ed1666b28f2d6b8b7058c45f91D8BbD419eD",
+      "implementationRuntimeHash": "0x3d96f09cd3e0a5e1185450800331657765a0eb5911ccfdcf130d43ea5d72e8c3",
+      "proxyAdmin": "0x182aA7Cb0Eab75E33ee861902B5C49Ae2dD0ce10"
+    },
+    "SOXL": {
+      "address": "0x9edD0fd9AB1139932Cc67a1c0FA133A82449F89B",
+      "contract": "ERC20",
+      "runtimeHash": "0x8f48c4f1cb4147bce1eab0faec408c7662af5af1fa0dc41a758226fa8f4cb0b5",
+      "totalSupply": "0"
+    },
+    "SOXL_OPTIONS_TOKEN": {
+      "address": "0xa22D3145DD7E32BfE47F19C9aD5AA584Dfe612f5",
+      "contract": "OptionsToken",
+      "runtimeHash": "0xaf17ceabf4ecaafc8af8f347ec6479cb6fabba8deb53c63ca21605b805083480",
+      "implementation": "0x9337ed1666b28f2d6b8b7058c45f91D8BbD419eD",
+      "implementationRuntimeHash": "0x3d96f09cd3e0a5e1185450800331657765a0eb5911ccfdcf130d43ea5d72e8c3",
+      "proxyAdmin": "0x182aA7Cb0Eab75E33ee861902B5C49Ae2dD0ce10"
+    },
+    "KDEF": {
+      "address": "0xE06D4622E2fdd2417785cF4B24739dCE34217702",
+      "contract": "ERC20",
+      "runtimeHash": "0x8f48c4f1cb4147bce1eab0faec408c7662af5af1fa0dc41a758226fa8f4cb0b5",
+      "totalSupply": "0"
+    },
+    "KDEF_OPTIONS_TOKEN": {
+      "address": "0x73Ad6522a4f0eD2b92451688D87998a027ae4eC5",
+      "contract": "OptionsToken",
+      "runtimeHash": "0xaf17ceabf4ecaafc8af8f347ec6479cb6fabba8deb53c63ca21605b805083480",
+      "implementation": "0x9337ed1666b28f2d6b8b7058c45f91D8BbD419eD",
+      "implementationRuntimeHash": "0x3d96f09cd3e0a5e1185450800331657765a0eb5911ccfdcf130d43ea5d72e8c3",
+      "proxyAdmin": "0x182aA7Cb0Eab75E33ee861902B5C49Ae2dD0ce10"
+    },
+    "GOVERNANCE_SAFE": {
+      "address": "0x636CDdd2F8b18193Fea67e46F904a92706407316",
+      "contract": "SafeProxy",
+      "runtimeHash": "0xd7d408ebcd99b2b70be43e20253d6d92a8ea8fab29bd3be7f55b10032331fb4c",
+      "implementation": "0x29fcB43b46531BcA003ddC8FCB67FFE91900C762",
+      "implementationRuntimeHash": "0xb1f926978a0f44a2c0ec8fe822418ae969bd8c3f18d61e5103100339894f81ff"
+    }
+  },
+  "externalTokens": {
+    "WBTC": {
+      "address": "0x0555E30da8f98308EdB960aa94C0Db47230d2B9c",
+      "contract": "WBTCOFT",
+      "runtimeHash": "0xc28b4031dfe1ce6c045d58e0fbdf6d095f11cb9289bca97e627cd22b3c28845f",
+      "decimals": 8,
+      "deployedByCallPut": false
+    },
+    "WETH": {
+      "address": "0x4200000000000000000000000000000000000006",
+      "contract": "WETH9",
+      "runtimeHash": "0x8a3a1f6a9f9dce633117adee5b458245835a8645a8c8726a26382a4622508b1c",
+      "decimals": 18,
+      "deployedByCallPut": false
+    },
+    "USDC": {
+      "address": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "contract": "FiatTokenProxy",
+      "runtimeHash": "0xa6705a10bb756b5dea144591118be77d7af0c3eee3bf2dfe2583dcb0364fefab",
+      "implementation": "0x2Ce6311ddAE708829bc0784C967b7d77D19FD779",
+      "implementationRuntimeHash": "0x11b75a237997ab8328f65b2d5a55c10f0346d0a175741ed42ddf4f2c66b9e873",
+      "proxyAdmin": "0x4fc7850364958d97B4d3f5A08f79db2493f8cA44",
+      "decimals": 6,
+      "deployedByCallPut": false
+    }
+  },
+  "markets": [
+    {
+      "index": 1,
+      "symbol": "BTC",
+      "underlying": "0x0555E30da8f98308EdB960aa94C0Db47230d2B9c",
+      "active": true,
+      "optionsToken": "0xc399D89bd99B7b68026703482bb6A2B9c69cE444",
+      "controllerIsHandler": true
+    },
+    {
+      "index": 2,
+      "symbol": "ETH",
+      "underlying": "0x4200000000000000000000000000000000000006",
+      "active": true,
+      "optionsToken": "0x648DE615abD9339F5C85ed00cfD946C69BF858fA",
+      "controllerIsHandler": true
+    },
+    {
+      "index": 3,
+      "symbol": "TSLA",
+      "underlying": "0xb0a617bCa4c67f7A57d96b3b9f70d00f66Da9D71",
+      "active": true,
+      "optionsToken": "0xA6Bf25B9cB1BD079c9640aA9C798130d668600d9",
+      "controllerIsHandler": true
+    },
+    {
+      "index": 4,
+      "symbol": "QQQ",
+      "underlying": "0x1e2A220B0c054580dD0E0dfE69a7694D9d1D2037",
+      "active": true,
+      "optionsToken": "0x3886905F9990943631c252ebe01F53FA964f49Fa",
+      "controllerIsHandler": true
+    },
+    {
+      "index": 5,
+      "symbol": "SPY",
+      "underlying": "0xBCE136f8d8EE722A6C910a3d4598bcab1F9404A3",
+      "active": true,
+      "optionsToken": "0x8257c5570240346DD00ddF952d750d71DEF25A3e",
+      "controllerIsHandler": true
+    },
+    {
+      "index": 6,
+      "symbol": "EWY",
+      "underlying": "0x5100b47F48aAf1b31f9Af29c8E9D27823385a131",
+      "active": true,
+      "optionsToken": "0x68D167810e044641cc44178063a185BeA0F6EFf0",
+      "controllerIsHandler": true
+    },
+    {
+      "index": 7,
+      "symbol": "NVDA",
+      "underlying": "0xcA00BFE890A30AF19c516eb042A63C14A394bE69",
+      "active": true,
+      "optionsToken": "0x4f7A323E1067286962553269bA98386a5b44b118",
+      "controllerIsHandler": true
+    },
+    {
+      "index": 8,
+      "symbol": "COIN",
+      "underlying": "0x7e6f70E84262254C519B77AE399E0015b7567504",
+      "active": true,
+      "optionsToken": "0x2Ad942ca8F22761CDc5F40FDb70Dd5ac5fF40641",
+      "controllerIsHandler": true
+    },
+    {
+      "index": 9,
+      "symbol": "SPCX",
+      "underlying": "0x2b177DA7e990eabbF1cA3EE3cbeDf2cFF453f071",
+      "active": true,
+      "optionsToken": "0xD866425f79603d444b21bA6C6B17e31C00E1692f",
+      "controllerIsHandler": true
+    },
+    {
+      "index": 10,
+      "symbol": "MU",
+      "underlying": "0xc96C6DF58fBBAECC1626D36EFC81D2905D7a54C8",
+      "active": true,
+      "optionsToken": "0xbb2EC5C3DA6C17Cd470812C8B4E660a283390711",
+      "controllerIsHandler": true
+    },
+    {
+      "index": 11,
+      "symbol": "SKHY",
+      "underlying": "0x98c448D9157fD68147fA41cCaD25D898DDF8b85a",
+      "active": true,
+      "optionsToken": "0xe99DB918aaFaC955fdB22A52e37a1A514c4332eF",
+      "controllerIsHandler": true
+    },
+    {
+      "index": 12,
+      "symbol": "SNDK",
+      "underlying": "0x9525981E4843049E4C0ca1bc3a8bd21cb0Acc7c9",
+      "active": true,
+      "optionsToken": "0xA504da11dD80311A7288F628D45DfB68e61dD1f4",
+      "controllerIsHandler": true
+    },
+    {
+      "index": 13,
+      "symbol": "DRAM",
+      "underlying": "0xFAe6B56Cb3EaDe8fc7F64bbfE9C3091C142091c1",
+      "active": true,
+      "optionsToken": "0xFB5B322f9Bac5390A756E9349aBbDE6922BdBdbE",
+      "controllerIsHandler": true
+    },
+    {
+      "index": 14,
+      "symbol": "META",
+      "underlying": "0x24703D4D9EC6F260Bd72F19d4df2833f0b5439e5",
+      "active": true,
+      "optionsToken": "0x9895295b7c9106FF638A8EB3Abc7699d2d9aae85",
+      "controllerIsHandler": true
+    },
+    {
+      "index": 15,
+      "symbol": "GOOGL",
+      "underlying": "0xF8766Bbedaa1c7C17bc96f520367713f2b13B45A",
+      "active": true,
+      "optionsToken": "0x667cAeBB1504b05d10A337b7623632b41441Ee82",
+      "controllerIsHandler": true
+    },
+    {
+      "index": 16,
+      "symbol": "AAPL",
+      "underlying": "0xcA327e3b39DAd7A06b0f5259065705565F37b9DE",
+      "active": true,
+      "optionsToken": "0xeaEC004AA3a97B83BF718e053d15a7E6dA417E55",
+      "controllerIsHandler": true
+    },
+    {
+      "index": 17,
+      "symbol": "CRCL",
+      "underlying": "0x7dC5e07D8FbDE79351D006390777468312ea2a9a",
+      "active": true,
+      "optionsToken": "0x45a0D59e1Af36F29c429394e10272a582553877d",
+      "controllerIsHandler": true
+    },
+    {
+      "index": 18,
+      "symbol": "AMZN",
+      "underlying": "0x682692bEBb8B084Bc4d59e388f0726D55544CFd3",
+      "active": true,
+      "optionsToken": "0xF89d1500cC8E1fe7C314E12475bC6C6Acbf9792E",
+      "controllerIsHandler": true
+    },
+    {
+      "index": 19,
+      "symbol": "MSFT",
+      "underlying": "0x63DF674D0ae251e6041860fe52FF65189D3f4dd5",
+      "active": true,
+      "optionsToken": "0xdCd9bAE81ae3f528476c7d6170172c8e98F8e5E1",
+      "controllerIsHandler": true
+    },
+    {
+      "index": 20,
+      "symbol": "PLTR",
+      "underlying": "0xa40C5B16Ce0dC7E1E50593d83Bdc283F4539452E",
+      "active": true,
+      "optionsToken": "0x11e66d4a97aB5709Ba1D541D8d01Bb5b733D1Ec2",
+      "controllerIsHandler": true
+    },
+    {
+      "index": 21,
+      "symbol": "HOOD",
+      "underlying": "0x22832Ecdc92710fC9471a390B0F6f5a947f16474",
+      "active": true,
+      "optionsToken": "0x6B904748Fb58D24500638570Cd7ACd520FBD31dc",
+      "controllerIsHandler": true
+    },
+    {
+      "index": 22,
+      "symbol": "SOXL",
+      "underlying": "0x9edD0fd9AB1139932Cc67a1c0FA133A82449F89B",
+      "active": true,
+      "optionsToken": "0xa22D3145DD7E32BfE47F19C9aD5AA584Dfe612f5",
+      "controllerIsHandler": true
+    },
+    {
+      "index": 23,
+      "symbol": "KDEF",
+      "underlying": "0xE06D4622E2fdd2417785cF4B24739dCE34217702",
+      "active": true,
+      "optionsToken": "0x73Ad6522a4f0eD2b92451688D87998a027ae4eC5",
+      "controllerIsHandler": true
+    }
+  ],
+  "implementations": [
+    {
+      "address": "0x000ccfe36f03729fe69f33c7b20274c698a0797a",
+      "usedBy": [
+        "OPTIONS_MARKET"
+      ],
+      "runtimeHash": "0x7d0763b7cc98b9cc5be55a043d3c2c8746cd4b5e3a2637eb0415cb2ca93f2b65",
+      "localBuild": {
+        "contract": "OptionsMarket",
+        "buildGroup": "current",
+        "source": "contracts/OptionsMarket.sol",
+        "comparison": "full_runtime",
+        "compiledRuntimeHash": "0x7d0763b7cc98b9cc5be55a043d3c2c8746cd4b5e3a2637eb0415cb2ca93f2b65",
+        "executableHash": "0xa0fff7c33a469bdd5cad30c8846c5a116c68c5c698796b6d02f3fed75c40906f",
+        "compiledExecutableHash": "0xa0fff7c33a469bdd5cad30c8846c5a116c68c5c698796b6d02f3fed75c40906f"
+      }
+    },
+    {
+      "address": "0x05e2bd5b42897018019f4e5309ee363e18efddf6",
+      "usedBy": [
+        "FEE_DISTRIBUTOR"
+      ],
+      "runtimeHash": "0x46875522c269653dfbc554c03c3da578381b3ede0c5eba2a27b3261ad08cf559",
+      "localBuild": {
+        "contract": "FeeDistributor",
+        "buildGroup": "current",
+        "source": "contracts/peripherals/FeeDistributor.sol",
+        "comparison": "full_runtime",
+        "compiledRuntimeHash": "0x46875522c269653dfbc554c03c3da578381b3ede0c5eba2a27b3261ad08cf559",
+        "executableHash": "0xff2e90de0ec8a936e82d6d088c1276d99a48555a3c3a3cdbcfda70a1eda59529",
+        "compiledExecutableHash": "0xff2e90de0ec8a936e82d6d088c1276d99a48555a3c3a3cdbcfda70a1eda59529"
+      }
+    },
+    {
+      "address": "0x29fcb43b46531bca003ddc8fcb67ffe91900c762",
+      "usedBy": [
+        "GOVERNANCE_SAFE"
+      ],
+      "runtimeHash": "0xb1f926978a0f44a2c0ec8fe822418ae969bd8c3f18d61e5103100339894f81ff"
+    },
+    {
+      "address": "0x2ce6311ddae708829bc0784c967b7d77d19fd779",
+      "usedBy": [
+        "USDC"
+      ],
+      "runtimeHash": "0x11b75a237997ab8328f65b2d5a55c10f0346d0a175741ed42ddf4f2c66b9e873"
+    },
+    {
+      "address": "0x30da29bdd2e620d0a406d2f238f866d31019305b",
+      "usedBy": [
+        "S_OLP_MANAGER",
+        "M_OLP_MANAGER",
+        "L_OLP_MANAGER"
+      ],
+      "runtimeHash": "0x268b7a228deaf9122128d85b3e075819bc5ad773f1d4c6400bc761f41817b848",
+      "localBuild": {
+        "contract": "OlpManager",
+        "buildGroup": "current",
+        "source": "contracts/OlpManager.sol",
+        "comparison": "full_runtime",
+        "compiledRuntimeHash": "0x268b7a228deaf9122128d85b3e075819bc5ad773f1d4c6400bc761f41817b848",
+        "executableHash": "0x563ab933f8aa6f9a6adb07aab5ec76c528b44c0e65839162be81b7e45f8d50f2",
+        "compiledExecutableHash": "0x563ab933f8aa6f9a6adb07aab5ec76c528b44c0e65839162be81b7e45f8d50f2"
+      }
+    },
+    {
+      "address": "0x34014a1f7e635831b3f072fa87dc520437c09a72",
+      "usedBy": [
+        "POSITION_VALUE_FEED"
+      ],
+      "runtimeHash": "0x9a470be0814bb0d045e523970edc1da0a87a48c97df43846b986495bbc4da393",
+      "localBuild": {
+        "contract": "PositionValueFeed",
+        "buildGroup": "current",
+        "source": "contracts/oracles/PositionValueFeed.sol",
+        "comparison": "full_runtime",
+        "compiledRuntimeHash": "0x9a470be0814bb0d045e523970edc1da0a87a48c97df43846b986495bbc4da393",
+        "executableHash": "0x248231d7420317e54b3cddefcd7d2157f11c431f7006f9735e2564ee54ce8d55",
+        "compiledExecutableHash": "0x248231d7420317e54b3cddefcd7d2157f11c431f7006f9735e2564ee54ce8d55"
+      }
+    },
+    {
+      "address": "0x4535c9d93b2db132f7049b6ac49ccf3e8bfe343e",
+      "usedBy": [
+        "CONTROLLER"
+      ],
+      "runtimeHash": "0x2f986618ebe59b2bdea99d7377fd15e12c882881cc4e44d946207669af378d6b",
+      "localBuild": {
+        "contract": "Controller",
+        "buildGroup": "historical",
+        "source": "contracts/Controller.sol",
+        "comparison": "full_runtime",
+        "compiledRuntimeHash": "0x2f986618ebe59b2bdea99d7377fd15e12c882881cc4e44d946207669af378d6b",
+        "executableHash": "0xd462f21f0001bd33b45b3307a9672cf9bcc1c604f30d62e0afb91d47998d3be3",
+        "compiledExecutableHash": "0xd462f21f0001bd33b45b3307a9672cf9bcc1c604f30d62e0afb91d47998d3be3"
+      }
+    },
+    {
+      "address": "0x4dee94ebc8b48e25d6b9c7c730b873b38a4d8762",
+      "usedBy": [
+        "S_REWARD_TRACKER",
+        "M_REWARD_TRACKER",
+        "L_REWARD_TRACKER"
+      ],
+      "runtimeHash": "0x2a2bff55a991b1f9aaf4a2833776458bd6bc451a1e2d951495f66726bcdfcbeb",
+      "localBuild": {
+        "contract": "RewardTracker",
+        "buildGroup": "current",
+        "source": "contracts/staking/RewardTracker.sol",
+        "comparison": "full_runtime",
+        "compiledRuntimeHash": "0x2a2bff55a991b1f9aaf4a2833776458bd6bc451a1e2d951495f66726bcdfcbeb",
+        "executableHash": "0x8d6c7c8e5c77b18910225822c10084972c97ad39de870b3de97b8fa068aacda1",
+        "compiledExecutableHash": "0x8d6c7c8e5c77b18910225822c10084972c97ad39de870b3de97b8fa068aacda1"
+      }
+    },
+    {
+      "address": "0x5031aa107820158cc6ce24687c37e71c9d8c6cb4",
+      "usedBy": [
+        "POSITION_MANAGER"
+      ],
+      "runtimeHash": "0xa13f81abb6611e537900bafaffe4b39fa780ced96eefbcf4ab4c7117a816113d",
+      "localBuild": {
+        "contract": "PositionManager",
+        "buildGroup": "historical",
+        "source": "contracts/PositionManager.sol",
+        "comparison": "full_runtime",
+        "compiledRuntimeHash": "0xa13f81abb6611e537900bafaffe4b39fa780ced96eefbcf4ab4c7117a816113d",
+        "executableHash": "0x993748be6a34438ea1b168f7cee12fbf9e2296b8c2c8e9d64444dd03662c0924",
+        "compiledExecutableHash": "0x993748be6a34438ea1b168f7cee12fbf9e2296b8c2c8e9d64444dd03662c0924"
+      }
+    },
+    {
+      "address": "0x52ca26e783aa02bd98ba6caa21c12ed3eee6ac3b",
+      "usedBy": [
+        "OPTIONS_AUTHORITY"
+      ],
+      "runtimeHash": "0xb99960955a647f8a4b65235e22618b3cd86a029bc1dc96bf764843bdd1c41753",
+      "localBuild": {
+        "contract": "OptionsAuthority",
+        "buildGroup": "current",
+        "source": "contracts/OptionsAuthority.sol",
+        "comparison": "full_runtime",
+        "compiledRuntimeHash": "0xb99960955a647f8a4b65235e22618b3cd86a029bc1dc96bf764843bdd1c41753",
+        "executableHash": "0x41796560e8bb96613aee0a34fbb96f4e74666ae10e90015c5b6ef3a22767248b",
+        "compiledExecutableHash": "0x41796560e8bb96613aee0a34fbb96f4e74666ae10e90015c5b6ef3a22767248b"
+      }
+    },
+    {
+      "address": "0x54a5b13eaee6e9539cc32c9cc4c887fd80810842",
+      "usedBy": [
+        "S_OLP",
+        "M_OLP",
+        "L_OLP"
+      ],
+      "runtimeHash": "0x23b95c5d808686764c51585048ee3d2996b9a38a7edefd3fe8e3779a4339b63b",
+      "localBuild": {
+        "contract": "OLP",
+        "buildGroup": "current",
+        "source": "contracts/tokens/OLP.sol",
+        "comparison": "full_runtime",
+        "compiledRuntimeHash": "0x23b95c5d808686764c51585048ee3d2996b9a38a7edefd3fe8e3779a4339b63b",
+        "executableHash": "0x5d8ed8793749bbecdab6913cb8b814315ad43405ed55b11def96a9e1f927f537",
+        "compiledExecutableHash": "0x5d8ed8793749bbecdab6913cb8b814315ad43405ed55b11def96a9e1f927f537"
+      }
+    },
+    {
+      "address": "0x56b7dc3bc57bcc70674c42b14fe2d496cf742cd6",
+      "usedBy": [
+        "SPOT_PRICE_FEED"
+      ],
+      "runtimeHash": "0x82623c7b5e9b5fb1ce68f318e6c03dbcd0cb6e60e0954efd3f2a574353f60832",
+      "localBuild": {
+        "contract": "SpotPriceFeed",
+        "buildGroup": "current",
+        "source": "contracts/oracles/SpotPriceFeed.sol",
+        "comparison": "full_runtime",
+        "compiledRuntimeHash": "0x82623c7b5e9b5fb1ce68f318e6c03dbcd0cb6e60e0954efd3f2a574353f60832",
+        "executableHash": "0x327464a68cd7b8e75fd99791e93b735febf705c823ca8100152cbd8f556f9cea",
+        "compiledExecutableHash": "0x327464a68cd7b8e75fd99791e93b735febf705c823ca8100152cbd8f556f9cea"
+      }
+    },
+    {
+      "address": "0x596fc712f3e46995eee5a01ff21bc3dac9f3eaff",
+      "usedBy": [
+        "S_REWARD_ROUTER_V2",
+        "M_REWARD_ROUTER_V2",
+        "L_REWARD_ROUTER_V2"
+      ],
+      "runtimeHash": "0xdcf7bf575f274a6953642bf94195676712c44c39b82950583eeed6efc0ea3495",
+      "localBuild": {
+        "contract": "RewardRouterV2",
+        "buildGroup": "current",
+        "source": "contracts/staking/RewardRouterV2.sol",
+        "comparison": "full_runtime",
+        "compiledRuntimeHash": "0xdcf7bf575f274a6953642bf94195676712c44c39b82950583eeed6efc0ea3495",
+        "executableHash": "0x3661a5a2f6f90f7206d659f70a92d25871d076467bc505c6ee7128a285f47f59",
+        "compiledExecutableHash": "0x3661a5a2f6f90f7206d659f70a92d25871d076467bc505c6ee7128a285f47f59"
+      }
+    },
+    {
+      "address": "0x6c924658acce3be7d3ee7c6277f83ea1ec920a5a",
+      "usedBy": [
+        "REFERRAL"
+      ],
+      "runtimeHash": "0xa7c7e5adee66b262b4e573265e8155a774e0216a122c1fbb2994b01f761f8cd2",
+      "localBuild": {
+        "contract": "Referral",
+        "buildGroup": "current",
+        "source": "contracts/peripherals/Referral.sol",
+        "comparison": "full_runtime",
+        "compiledRuntimeHash": "0xa7c7e5adee66b262b4e573265e8155a774e0216a122c1fbb2994b01f761f8cd2",
+        "executableHash": "0xaba30626ab7c401ccdbdccd69b4a83adea7f2b20fd4e35d2dee4c41d63ba79fd",
+        "compiledExecutableHash": "0xaba30626ab7c401ccdbdccd69b4a83adea7f2b20fd4e35d2dee4c41d63ba79fd"
+      }
+    },
+    {
+      "address": "0x74e9af4d21872f63f146555e2bb35f73adbc498e",
+      "usedBy": [
+        "SETTLE_MANAGER"
+      ],
+      "runtimeHash": "0x27a9e465496276070cd6c9eb743921f7d8f42c39b5011c3f60dc5e4b3ea70bfa",
+      "localBuild": {
+        "contract": "SettleManager",
+        "buildGroup": "historical",
+        "source": "contracts/SettleManager.sol",
+        "comparison": "full_runtime",
+        "compiledRuntimeHash": "0x27a9e465496276070cd6c9eb743921f7d8f42c39b5011c3f60dc5e4b3ea70bfa",
+        "executableHash": "0x0653a343c306d77dc212c47ca39d563c53443a4598bfa14568b47ffaf5ceb357",
+        "compiledExecutableHash": "0x0653a343c306d77dc212c47ca39d563c53443a4598bfa14568b47ffaf5ceb357"
+      }
+    },
+    {
+      "address": "0x76ca8f9b83115d31cd5a6476f36597d45e75c70b",
+      "usedBy": [
+        "S_REWARD_DISTRIBUTOR",
+        "M_REWARD_DISTRIBUTOR",
+        "L_REWARD_DISTRIBUTOR"
+      ],
+      "runtimeHash": "0x661ba0753433cffc5d0dbb894a438352db2dbb1a572a72c4518208766e5505f7",
+      "localBuild": {
+        "contract": "RewardDistributor",
+        "buildGroup": "current",
+        "source": "contracts/staking/RewardDistributor.sol",
+        "comparison": "full_runtime",
+        "compiledRuntimeHash": "0x661ba0753433cffc5d0dbb894a438352db2dbb1a572a72c4518208766e5505f7",
+        "executableHash": "0xa5ef18d05c60befca81ab880a1a3bb81d31588943f5d59f5c4bda9ea51329195",
+        "compiledExecutableHash": "0xa5ef18d05c60befca81ab880a1a3bb81d31588943f5d59f5c4bda9ea51329195"
+      }
+    },
+    {
+      "address": "0x8228046d990bf432ce9f2a19d1786a3515a3fee1",
+      "usedBy": [
+        "S_VAULT",
+        "M_VAULT",
+        "L_VAULT"
+      ],
+      "runtimeHash": "0xfd7bb06587488bdbff0f9d163fff9e23b03a3474b4184323272608623e8de48f",
+      "localBuild": {
+        "contract": "Vault",
+        "buildGroup": "current",
+        "source": "contracts/Vault.sol",
+        "comparison": "full_runtime",
+        "compiledRuntimeHash": "0xfd7bb06587488bdbff0f9d163fff9e23b03a3474b4184323272608623e8de48f",
+        "executableHash": "0x6637c37d77407dd44d0b1606dc33d2f13568c2b3b93e8b4da748a35dec0a2b5e",
+        "compiledExecutableHash": "0x6637c37d77407dd44d0b1606dc33d2f13568c2b3b93e8b4da748a35dec0a2b5e"
+      }
+    },
+    {
+      "address": "0x8420122c36f6d3556c1e84b5ac5402aadc0aab19",
+      "usedBy": [
+        "FAST_PRICE_EVENTS"
+      ],
+      "runtimeHash": "0x83a18357cf13d6669e1f97658abae1fa3ee99ef045ae8acfb8854eee1ebb056c",
+      "localBuild": {
+        "contract": "FastPriceEvents",
+        "buildGroup": "current",
+        "source": "contracts/oracles/FastPriceEvents.sol",
+        "comparison": "full_runtime",
+        "compiledRuntimeHash": "0x83a18357cf13d6669e1f97658abae1fa3ee99ef045ae8acfb8854eee1ebb056c",
+        "executableHash": "0x5f588940267f031f5bbcb9cc4fb07ef3c98a4468a0b72d0951f36e39f9adee1c",
+        "compiledExecutableHash": "0x5f588940267f031f5bbcb9cc4fb07ef3c98a4468a0b72d0951f36e39f9adee1c"
+      }
+    },
+    {
+      "address": "0x929d3f5fe43f378467a4af3cc9f0c10931f83262",
+      "usedBy": [
+        "S_OLP_QUEUE",
+        "M_OLP_QUEUE",
+        "L_OLP_QUEUE"
+      ],
+      "runtimeHash": "0x0ac681a079d8bee117ac0ed067a74162edbafc59544001abe560ee641d324399",
+      "localBuild": {
+        "contract": "OlpQueue",
+        "buildGroup": "current",
+        "source": "contracts/staking/OlpQueue.sol",
+        "comparison": "full_runtime",
+        "compiledRuntimeHash": "0x0ac681a079d8bee117ac0ed067a74162edbafc59544001abe560ee641d324399",
+        "executableHash": "0xdffcd27a846cbd2cdd4e2da57c6405fd784ecfc7182f8c44a333e4e126e7157e",
+        "compiledExecutableHash": "0xdffcd27a846cbd2cdd4e2da57c6405fd784ecfc7182f8c44a333e4e126e7157e"
+      }
+    },
+    {
+      "address": "0x9337ed1666b28f2d6b8b7058c45f91d8bbd419ed",
+      "usedBy": [
+        "BTC_OPTIONS_TOKEN",
+        "ETH_OPTIONS_TOKEN",
+        "TSLA_OPTIONS_TOKEN",
+        "QQQ_OPTIONS_TOKEN",
+        "SPY_OPTIONS_TOKEN",
+        "EWY_OPTIONS_TOKEN",
+        "NVDA_OPTIONS_TOKEN",
+        "COIN_OPTIONS_TOKEN",
+        "SPCX_OPTIONS_TOKEN",
+        "MU_OPTIONS_TOKEN",
+        "SKHY_OPTIONS_TOKEN",
+        "SNDK_OPTIONS_TOKEN",
+        "DRAM_OPTIONS_TOKEN",
+        "META_OPTIONS_TOKEN",
+        "GOOGL_OPTIONS_TOKEN",
+        "AAPL_OPTIONS_TOKEN",
+        "CRCL_OPTIONS_TOKEN",
+        "AMZN_OPTIONS_TOKEN",
+        "MSFT_OPTIONS_TOKEN",
+        "PLTR_OPTIONS_TOKEN",
+        "HOOD_OPTIONS_TOKEN",
+        "SOXL_OPTIONS_TOKEN",
+        "KDEF_OPTIONS_TOKEN"
+      ],
+      "runtimeHash": "0x3d96f09cd3e0a5e1185450800331657765a0eb5911ccfdcf130d43ea5d72e8c3",
+      "localBuild": {
+        "contract": "OptionsToken",
+        "buildGroup": "current",
+        "source": "contracts/tokens/OptionsToken.sol",
+        "comparison": "full_runtime",
+        "compiledRuntimeHash": "0x3d96f09cd3e0a5e1185450800331657765a0eb5911ccfdcf130d43ea5d72e8c3",
+        "executableHash": "0xb20b318fea4331dfcda554be0e71a8a1d2578ab50ce7a763d49ef779541072bb",
+        "compiledExecutableHash": "0xb20b318fea4331dfcda554be0e71a8a1d2578ab50ce7a763d49ef779541072bb"
+      }
+    },
+    {
+      "address": "0xa1a0b37ba1b0516b7fe2db3faa8210b2e287a1ec",
+      "usedBy": [
+        "SETTLE_PRICE_FEED"
+      ],
+      "runtimeHash": "0xd15f315e8e1d6bdce11ac9e2314bb89e452a5c449d762c7c4845d5a6d4cf9c0a",
+      "localBuild": {
+        "contract": "SettlePriceFeed",
+        "buildGroup": "current",
+        "source": "contracts/oracles/SettlePriceFeed.sol",
+        "comparison": "full_runtime",
+        "compiledRuntimeHash": "0xd15f315e8e1d6bdce11ac9e2314bb89e452a5c449d762c7c4845d5a6d4cf9c0a",
+        "executableHash": "0xb7c4166074043177ec35f521a3cac113b886002af5a82743905217700f77185f",
+        "compiledExecutableHash": "0xb7c4166074043177ec35f521a3cac113b886002af5a82743905217700f77185f"
+      }
+    },
+    {
+      "address": "0xab99e202aa9c9238f3007481b9770fcce5661f12",
+      "usedBy": [
+        "VAULT_PRICE_FEED"
+      ],
+      "runtimeHash": "0xb435fb892e9130e5dea859ca5a8ec72ddc0a9fadb1638a65c899e71c9b726d68",
+      "localBuild": {
+        "contract": "VaultPriceFeed",
+        "buildGroup": "historical",
+        "source": "contracts/oracles/VaultPriceFeed.sol",
+        "comparison": "full_runtime",
+        "compiledRuntimeHash": "0xb435fb892e9130e5dea859ca5a8ec72ddc0a9fadb1638a65c899e71c9b726d68",
+        "executableHash": "0x798b1735a7ddfb88bb804cac55f43387fe79692c9a8956887ac65ab2a0f5472e",
+        "compiledExecutableHash": "0x798b1735a7ddfb88bb804cac55f43387fe79692c9a8956887ac65ab2a0f5472e"
+      }
+    },
+    {
+      "address": "0xb16cba1159f7f5eb1b2c3874fe82cfcec411c80d",
+      "usedBy": [
+        "S_USDG",
+        "M_USDG",
+        "L_USDG"
+      ],
+      "runtimeHash": "0x94cd2aef89a2109fd0b12d1546fdbb0a235bcdb4dd68e8b00a207c82f907bb5b",
+      "localBuild": {
+        "contract": "USDG",
+        "buildGroup": "current",
+        "source": "contracts/tokens/USDG.sol",
+        "comparison": "full_runtime",
+        "compiledRuntimeHash": "0x94cd2aef89a2109fd0b12d1546fdbb0a235bcdb4dd68e8b00a207c82f907bb5b",
+        "executableHash": "0x23dd787ce65f3e87710cf1190d03db6d1ac6b012ee7088fcbf6591181f00edbd",
+        "compiledExecutableHash": "0x23dd787ce65f3e87710cf1190d03db6d1ac6b012ee7088fcbf6591181f00edbd"
+      }
+    },
+    {
+      "address": "0xb9d77f9181ee7887bfffd5e8ddc817345383a8af",
+      "usedBy": [
+        "FAST_PRICE_FEED"
+      ],
+      "runtimeHash": "0x54bd36b0959039f8c2968c889b95c590cc5fa76449d130a5ef1e60459d2f749b",
+      "localBuild": {
+        "contract": "FastPriceFeed",
+        "buildGroup": "current",
+        "source": "contracts/oracles/FastPriceFeed.sol",
+        "comparison": "full_runtime",
+        "compiledRuntimeHash": "0x54bd36b0959039f8c2968c889b95c590cc5fa76449d130a5ef1e60459d2f749b",
+        "executableHash": "0xb06b4fa1ee06814c1b6ef6b4713ffde5fd186c443d4dbbbf6a7b971f471bbedc",
+        "compiledExecutableHash": "0xb06b4fa1ee06814c1b6ef6b4713ffde5fd186c443d4dbbbf6a7b971f471bbedc"
+      }
+    },
+    {
+      "address": "0xbd2c2a9e1a8f4d5dcee8eafdbf20e85623ff86fc",
+      "usedBy": [
+        "PRIMARY_ORACLE"
+      ],
+      "runtimeHash": "0x0d1ba30c958c173da7e61cdaa9299b8034cef08159719f92f5d0f80d3d87eaac",
+      "localBuild": {
+        "contract": "BasePrimaryOracle",
+        "buildGroup": "current",
+        "source": "contracts/oracles/chains/BasePrimaryOracle.sol",
+        "comparison": "full_runtime",
+        "compiledRuntimeHash": "0x0d1ba30c958c173da7e61cdaa9299b8034cef08159719f92f5d0f80d3d87eaac",
+        "executableHash": "0x0edb0ac048752cb517eea6118722a20abbca0a2f87951c7b2f206fdb94af2e99",
+        "compiledExecutableHash": "0x0edb0ac048752cb517eea6118722a20abbca0a2f87951c7b2f206fdb94af2e99"
+      }
+    },
+    {
+      "address": "0xcee828087ff795209ebc8471b56fb9db5a97bf43",
+      "usedBy": [
+        "S_VAULT_UTILS",
+        "M_VAULT_UTILS",
+        "L_VAULT_UTILS"
+      ],
+      "runtimeHash": "0x52c1cf4ceb7f8e0e59653b0d790cfe1469bbe30c78f1575b150cd922778f2bd4",
+      "localBuild": {
+        "contract": "VaultUtils",
+        "buildGroup": "historical",
+        "source": "contracts/VaultUtils.sol",
+        "comparison": "full_runtime",
+        "compiledRuntimeHash": "0x52c1cf4ceb7f8e0e59653b0d790cfe1469bbe30c78f1575b150cd922778f2bd4",
+        "executableHash": "0x29b6c59b25c50dac00220a89e78987169393971a65b124590bea60ea8c1ef461",
+        "compiledExecutableHash": "0x29b6c59b25c50dac00220a89e78987169393971a65b124590bea60ea8c1ef461"
+      }
+    },
+    {
+      "address": "0xf65f943ce078a40c9518d9c4b2e895606b003016",
+      "usedBy": [
+        "VIEW_AGGREGATOR"
+      ],
+      "runtimeHash": "0xb4f42b5340f38740d68cef4b0f54425bebdc1948eb6d5b5f0705bd2ce65843f5",
+      "localBuild": {
+        "contract": "ViewAggregator",
+        "buildGroup": "current",
+        "source": "contracts/ViewAggregator.sol",
+        "comparison": "full_runtime",
+        "compiledRuntimeHash": "0xb4f42b5340f38740d68cef4b0f54425bebdc1948eb6d5b5f0705bd2ce65843f5",
+        "executableHash": "0x6e24654ced50aa6a5e7a87fd3ec3003fd7d2a8a5bd0edc5f20e96aa435aed6d2",
+        "compiledExecutableHash": "0x6e24654ced50aa6a5e7a87fd3ec3003fd7d2a8a5bd0edc5f20e96aa435aed6d2"
+      }
+    }
+  ],
+  "transactions": {
+    "scope": "Creation receipts for the 25 current protocol implementations and the Safe upgrade receipt. Earlier bootstrap operations and subsequent listings are outside this transaction list.",
+    "receipts": [
+      {
+        "hash": "0x2c5b129946d248758f914ddc61897be3f54e35c96436ca51fbbeacfe2017df3d",
+        "contract": "0xAB99E202aa9c9238f3007481B9770FcCE5661F12",
+        "artifact": "BaseVaultPriceFeed",
+        "blockNumber": 53784512,
+        "blockHash": "0x31242fa1df64ad8aa304b859b215a6c687f6f68c0953162ecb9cf3e3c32f33cc"
+      },
+      {
+        "hash": "0x5b0bfa5bd7c5ec16a18b89b8c4cdb5411d4f0d0d92ee8612f30707fe8fbe1a26",
+        "contract": "0x000ccFe36f03729FE69F33c7b20274C698a0797a",
+        "artifact": "OptionsMarket",
+        "blockNumber": 53785457,
+        "blockHash": "0x2f98145b11e09d242c77993af9995d1dc8a0d1ebf466566b370a15b1771ba545"
+      },
+      {
+        "hash": "0xa4b905dfad88d067432656caf2a1568fe378fe48ae7fae3cefa32e8483ead4c1",
+        "contract": "0x8228046D990bf432ce9F2a19D1786a3515A3FEE1",
+        "artifact": "Vault",
+        "blockNumber": 53785473,
+        "blockHash": "0x9f2cacaaed1104752eff37db06f84b5bceaa7415512dc01dc3b30aac61e9caa5"
+      },
+      {
+        "hash": "0x2f185d8fead7572358212e1ffbe6bcb07305ad5d9c6732c0c61ffc75be467148",
+        "contract": "0xcEE828087FF795209EBc8471B56Fb9dB5A97Bf43",
+        "artifact": "BaseVaultUtils",
+        "blockNumber": 53785489,
+        "blockHash": "0x5f0f684a5636fd2ac7302314297c1046a705fa793793598d199d7d0b2595fc65"
+      },
+      {
+        "hash": "0x412ee01c2c0c978b50538ba279148afc030d6db400740908cc95b6e0c2f17fe5",
+        "contract": "0x4535c9d93B2db132F7049b6ac49ccF3E8BfE343E",
+        "artifact": "BaseController",
+        "blockNumber": 53785502,
+        "blockHash": "0xaa50a120fe462a34acb883f88bb8e5138572a2d4dfcff3b0375919c17c9f8da5"
+      },
+      {
+        "hash": "0x5dc13310723a189e8746f8b3d063a66968fb9bcceb1becbfa2ba10129d7f0c37",
+        "contract": "0xb16CBa1159f7f5eb1B2c3874FE82CfcEC411c80d",
+        "artifact": "USDG",
+        "blockNumber": 53785518,
+        "blockHash": "0xe0ace73fd0b942a9cf7c269bdc3144b4e561c76a6bb7a49d1e42d1e2af2b1ffb"
+      },
+      {
+        "hash": "0xa2a0f12d239dae992d08d1b12c1a115c3db4b16ba67ad51cc56e66850b130953",
+        "contract": "0x54a5b13eaeE6e9539Cc32C9Cc4c887FD80810842",
+        "artifact": "OLP",
+        "blockNumber": 53785534,
+        "blockHash": "0xdb9e4f33e169202a351333bc62794d1a3a4b621c319643d5feda2565fc6a8fb1"
+      },
+      {
+        "hash": "0xc634c7ebdb3113d7b443c714fe00a3da2c5be85cc2ab632adbcdf70c45d05e60",
+        "contract": "0x30DA29bDd2E620D0a406d2f238f866D31019305b",
+        "artifact": "OlpManager",
+        "blockNumber": 53785549,
+        "blockHash": "0xb12375d509993b8ba4f62e54b6de0403e605059c89f1835134c67a3781897a83"
+      },
+      {
+        "hash": "0xe2014eff4d36aaecd099a36e3817bc322ba5a55a38e53e368763956136c0808a",
+        "contract": "0x4DeE94ebc8b48E25D6b9c7c730B873b38A4d8762",
+        "artifact": "RewardTracker",
+        "blockNumber": 53785565,
+        "blockHash": "0xb062234995c390c2634b6ec098497eede8656f8f4ea4dc092daa3ce43a3556e5"
+      },
+      {
+        "hash": "0xe3d2ed1454cf7534e4c43b83db04215e3fff7994f5a3e81e49d849f380864cfd",
+        "contract": "0x76cA8f9b83115D31cd5a6476F36597d45e75C70B",
+        "artifact": "RewardDistributor",
+        "blockNumber": 53785580,
+        "blockHash": "0xfdf42ff0a55b1d9ac22c2aaa6f0bd2a7d31efee28b87d3bc949cb9437482d8fa"
+      },
+      {
+        "hash": "0x5b9a2ca2821f1ecdaad5e6e7af761abb8117c50007adabe004d4edb276357ef8",
+        "contract": "0x596fc712F3E46995Eee5A01Ff21Bc3dAc9f3EafF",
+        "artifact": "RewardRouterV2",
+        "blockNumber": 53785592,
+        "blockHash": "0xbec39ee01ed3764479aa384ed978df391097f17fbc23b4391c712c670ccb7491"
+      },
+      {
+        "hash": "0x8d00350cb098a3273e7520c91826c5b87602f0179284cc4cc74fb993cfd5b3c8",
+        "contract": "0x929D3F5Fe43F378467a4AF3CC9F0c10931F83262",
+        "artifact": "OlpQueue",
+        "blockNumber": 53785608,
+        "blockHash": "0xffe3639c9aeff17e109b7a17281b56142803cfe7179a376b97b29909a18bb0f0"
+      },
+      {
+        "hash": "0x613eec66380bef1c3e3c565f2307e4deb6bf8b85ec2fa4e4498f8a772a3ff5a2",
+        "contract": "0x5031aa107820158Cc6cE24687c37E71c9D8c6Cb4",
+        "artifact": "BasePositionManager",
+        "blockNumber": 53785623,
+        "blockHash": "0xbfb4591453977435c3587a43dc53846f1a55721d2527ece655ea1ef142d5e847"
+      },
+      {
+        "hash": "0x1bff2959fea05d3316ec5d984b01ad9cf6550944635f5b14d314d6742842fc66",
+        "contract": "0x74e9aF4D21872f63F146555e2BB35F73Adbc498e",
+        "artifact": "BaseSettleManager",
+        "blockNumber": 53785637,
+        "blockHash": "0x4366af995a57e3f96b2789dd6e2b16516634cfde514b95a6a986be2151481b0b"
+      },
+      {
+        "hash": "0x0d83be571d42887d9a3a9ebb0263536851f5165285f26812c78ce4235fc2d91e",
+        "contract": "0x05E2bD5B42897018019F4e5309Ee363E18efDDF6",
+        "artifact": "FeeDistributor",
+        "blockNumber": 53785650,
+        "blockHash": "0xde09e907798ff11d33b3a6c101368f507559902171c148e646d5689d4a838316"
+      },
+      {
+        "hash": "0x9042f34ee8348cd0b42a86f7ff4c7367ad7e23723cf6dabb6102a518bb3f6251",
+        "contract": "0x9337ed1666b28f2d6b8b7058c45f91D8BbD419eD",
+        "artifact": "OptionsToken",
+        "blockNumber": 53785665,
+        "blockHash": "0x69a9dbf7f762b6cac1280e9b2c35f53927bb81a16abc3e28a20afee815a6b2a4"
+      },
+      {
+        "hash": "0x2cf48a6a8b2471a1b35fd7d14629aa0749e053d42f0ca7c2c86aaa4e47aae781",
+        "contract": "0x8420122C36F6d3556c1E84b5Ac5402aAdc0Aab19",
+        "artifact": "FastPriceEvents",
+        "blockNumber": 53785677,
+        "blockHash": "0x9d886376960e0f72dbed79dd58babded3b31593ef0b74e1abd6ac0fd989b9fbf"
+      },
+      {
+        "hash": "0x7fd0536536112649f946d1969eb1816dc6c95248e2a9460d2a64ec73866a2737",
+        "contract": "0xb9d77F9181EE7887BFfFD5E8Ddc817345383a8af",
+        "artifact": "FastPriceFeed",
+        "blockNumber": 53785689,
+        "blockHash": "0x51547960642d0e92de29973aa5bd1f82f0f312d420c717c5be7bfeadda7286d0"
+      },
+      {
+        "hash": "0x97e3810f4f70090fb77e78552757ce339528d632266a49796cb1c4f0a754fe26",
+        "contract": "0x34014a1F7E635831b3f072fA87DC520437C09A72",
+        "artifact": "PositionValueFeed",
+        "blockNumber": 53785701,
+        "blockHash": "0x048dfda97ed91da52558cb36fb1dadd1595afb68cf0e5a6b4b9c37e54b46f089"
+      },
+      {
+        "hash": "0xc83facf6f8f60a8749188a4c9a1e3872105d71bfb7f987f21be0bdd8f330ae91",
+        "contract": "0xA1a0B37Ba1b0516b7Fe2dB3FAa8210B2E287a1Ec",
+        "artifact": "SettlePriceFeed",
+        "blockNumber": 53785714,
+        "blockHash": "0x5a38ad7aea73d0fdc38f41d1224d381220256ff524ca7bba7b5b868c9e2ae503"
+      },
+      {
+        "hash": "0xb5e659fbafff74516dcd23efa2c2324aaef34ce0c98f62ef996bf7b09732057c",
+        "contract": "0x56B7dC3bC57BCc70674C42b14fE2D496Cf742CD6",
+        "artifact": "SpotPriceFeed",
+        "blockNumber": 53785729,
+        "blockHash": "0x568209f7b85979dad152e810d86d0c28fdcb731094099e52e0273aee080c0649"
+      },
+      {
+        "hash": "0x5a9d987734af94e28b342d2fa4cca7c49171a61662a2e98332e5e8bc8af454f4",
+        "contract": "0xBd2C2A9E1a8F4d5dCeE8EaFdbF20E85623FF86Fc",
+        "artifact": "BasePrimaryOracle",
+        "blockNumber": 53785744,
+        "blockHash": "0x9333194bcaadb600bb9d6329ed1ad2f11d9f614b0c9036066bf959e806583bb8"
+      },
+      {
+        "hash": "0x438392a4c974e9ff0c6683ca46f6370d11458d3758d49f707c91e27f854da473",
+        "contract": "0xF65f943ce078a40C9518D9C4B2E895606b003016",
+        "artifact": "ViewAggregator",
+        "blockNumber": 53785759,
+        "blockHash": "0xb040ad719f1f60a53c46317813443bb52e06338640a89373be494fefdff12184"
+      },
+      {
+        "hash": "0x1578d3b470553d431eb0f3443527e54d9d0a0b67d94559142e0a617c5b9be6bc",
+        "contract": "0x6C924658ACcE3BE7D3Ee7c6277f83EA1ec920A5A",
+        "artifact": "Referral",
+        "blockNumber": 53785772,
+        "blockHash": "0x0acbf0c3a93f6fe1ee8019154f51f5559661320516b6e8bdfc2a11946fc2a7ee"
+      },
+      {
+        "hash": "0x7125d87267fd5e18aa5ca54a0b2fc5e71ebf536318c2888fac1ca842585326b8",
+        "contract": "0x52cA26e783aa02Bd98Ba6CAA21C12eD3Eee6AC3B",
+        "artifact": "OptionsAuthority",
+        "blockNumber": 53785787,
+        "blockHash": "0xa656f2e7a445d6f09ad3aae51eb55c578cfe0de1d0dc134baa14e80db89d42c7"
+      },
+      {
+        "hash": "0x5540eb5765d5b54b0fbd1389f648ed0a2203f87d6f86e2c3e595119f4521e178",
+        "artifact": "Safe upgrade",
+        "blockNumber": 53947015,
+        "blockHash": "0x464f0af8dfbeb126ef1d0311606e35ec774085a8eeb9dd7a746b005a35d96f55",
+        "upgradeEvents": 63
+      }
+    ]
+  },
+  "sourceVerification": "deployments/source-verification.json"
+}
