@@ -104,10 +104,10 @@ artifact. The other 63 proxy shells and ProxyAdmin match the published
 and [ProxyAdmin](https://unpkg.com/@openzeppelin/upgrades-core@1.40.0/artifacts/@openzeppelin/contracts/proxy/transparent/ProxyAdmin.sol/ProxyAdmin.json)
 artifacts in `@openzeppelin/upgrades-core` 1.40.0.
 
-BaseScan publishes source at six of the 118 addresses and identifies another 85 by
-runtime match to a contract with published source. The remaining 27 have no
-published source on BaseScan or Sourcify. Sourcify records 60 exact matches and
-10 other matches. The [verification report](../deployments/source-verification.json)
+BaseScan shows source for all 118 addresses. It records 31 direct exact matches,
+one genesis bytecode match and 86 links to verified source at another address.
+Sourcify records 87 exact creation and runtime matches, 10 other matches and
+21 addresses without a match. The [verification report](../deployments/source-verification.json)
 identifies the result for every address, including the Safe singleton and external
 USDC implementation. Explorer status was checked on 2026-12-06 KST.
 

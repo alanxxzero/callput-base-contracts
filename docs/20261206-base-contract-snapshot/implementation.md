@@ -21,6 +21,14 @@ twenty other live implementations use the current build. All 25 implementation
 artifacts match every byte returned by `eth_getCode` at the snapshot block.
 
 The [deployment record](../base-mainnet-deployment.md) identifies the checked
-block, receipts, shell artifacts and explorer verification limits. The
+block, receipts and shell artifacts. The
 [comparison](../changes-since-giwa.md) describes the file changes relative to the
 public source snapshots. No funded mainnet transaction was part of verification.
+
+## Explorer verification
+
+On 2026-12-06 KST, BaseScan showed directly verified source for all 25 protocol
+implementations and the SOXL OptionsToken proxy shell. The KDEF shell linked to
+SOXL’s verified source. Sourcify reported exact creation and runtime matches for
+all 27. The [per-address report](../../deployments/source-verification.json)
+records both explorers’ results and check times for all 118 addresses.

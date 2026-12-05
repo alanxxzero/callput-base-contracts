@@ -6,7 +6,7 @@
 
 [![Chain](https://img.shields.io/badge/Base-8453-0a0a0a)](https://basescan.org)
 [![Solidity](https://img.shields.io/badge/Solidity-0.8.16-363636?logo=solidity)](#build)
-[![Runtime comparison](https://img.shields.io/badge/Base-25%2F25%20runtimes%20matched-2ea44f)](deployments/source-verification.json)
+[![BaseScan source coverage](https://img.shields.io/badge/BaseScan-118%2F118%20with%20source-2ea44f)](deployments/source-verification.json)
 [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 [Website](https://app.callput.app) · [Docs](https://docs.callput.app) · [X](https://x.com/CallPutApp)
@@ -39,7 +39,7 @@ The hosted app returned HTTP 200. No funded transaction was submitted.
 
 | Area | Scope / checked state |
 | --- | --- |
-| Contracts and verification | All 25 current protocol implementations match the standalone compiler output byte-for-byte. Explorer results for 118 addresses are in the [verification report](deployments/source-verification.json). |
+| Contracts and verification | All 25 current protocol implementations match the standalone compiler output byte-for-byte. BaseScan verifies their source directly, and Sourcify reports exact creation and runtime matches for all 25. [Verification report](deployments/source-verification.json). |
 | Open, close and settle | Four vertical spreads enabled (`allowedStrategiesMask = 0x1e0`). ERC-1155 positions support early close and expiry settlement. |
 | Asset deployment and listing | All 23 underlyings registered and active. Every market maps to its published OptionsToken and every OptionsToken authorizes the Controller. |
 | Application and market data | The [Base app](https://app.callput.app) responded. Prices, keeper execution and order fills were outside this check. |
@@ -353,10 +353,10 @@ OptionsToken proxy. All 23 OptionsTokens share one implementation.
 | Standalone compilation | Passed for both source groups with Solidity 0.8.16 |
 | Deployment receipts and runtime code | Rechecked the 25 implementation creation receipts and the Safe upgrade receipt. All 118 inventory addresses had code. |
 | Source comparison | The complete deployed runtime, including compiler metadata, matches the local build for all 25 protocol implementations and 21 direct market identifiers. |
-| Explorer publication | BaseScan reports 5 directly verified exact matches, 1 verified genesis match, 85 matches to source at another address and 27 without published source. Sourcify reports 60 exact, 10 other matches and 48 without a match. |
+| Explorer publication | On 2026-12-06 KST, BaseScan showed source for all 118 addresses, with 31 direct exact matches, 1 genesis bytecode match and 86 links to verified source at another address. Sourcify reported 87 exact matches, 10 other matches and 21 addresses without a match. |
 
-All 25 current CallPut implementation addresses are among the 27 without published
-source on either service. The other two are the SOXL and KDEF OptionsToken proxy shells.
+The SOXL and KDEF OptionsToken proxy shells both have exact creation and runtime
+matches on Sourcify. BaseScan verifies SOXL directly and links KDEF to the SOXL shell’s source.
 The [address-by-address results](deployments/source-verification.json) include
 explorer links and runtime hashes. The [deployment record](docs/base-mainnet-deployment.md)
 links the upgrade transaction.
