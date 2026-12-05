@@ -9,7 +9,7 @@
     "url": "https://github.com/alanxxzero/callput-base-contracts.git"
   },
   "scripts": {
-    "compile": "hardhat compile --concurrency 1 && CALLPUT_SOURCE_GROUP=historical hardhat compile --force --concurrency 1",
+    "compile": "hardhat compile --concurrency 1 && CALLPUT_SOURCE_GROUP=historical hardhat compile --concurrency 1",
     "clean": "hardhat clean && CALLPUT_SOURCE_GROUP=historical hardhat clean"
   },
   "devDependencies": {

@@ -8,9 +8,15 @@ optimizer_runs = 10
 via_ir = true
 evm_version = "london"
 remappings = ["@openzeppelin/=node_modules/@openzeppelin/"]
+skip = [
+    "contracts/oracles/VaultPriceFeed.sol", "contracts/VaultUtils.sol",
+    "contracts/Controller.sol", "contracts/PositionManager.sol", "contracts/SettleManager.sol",
+    "contracts/BasePositionManager.sol", "contracts/Utils.base.sol",
+]
 
 # Select this profile when building the five historical targets in SOURCE.json.
 [profile.historical]
+skip = []
 out = "out/historical"
 cache_path = "cache/forge-historical"
 remappings = ["contracts/Utils.sol=contracts/Utils.base.sol", "@openzeppelin/=node_modules/@openzeppelin/"]
