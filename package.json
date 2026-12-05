@@ -1,0 +1,22 @@
+{
+  "name": "callput-base-contracts",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CallPut options protocol — contract sources for Base",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/alanxxzero/callput-base-contracts.git"
+  },
+  "scripts": {
+    "compile": "hardhat compile --concurrency 1 && CALLPUT_SOURCE_GROUP=historical hardhat compile --force --concurrency 1",
+    "clean": "hardhat clean && CALLPUT_SOURCE_GROUP=historical hardhat clean"
+  },
+  "devDependencies": {
+    "hardhat": "2.22.18",
+    "solc": "0.8.16"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "4.9.6"
+  }
+}
