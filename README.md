@@ -163,13 +163,20 @@ for reviewer prerequisites, app steps and expected results.
 ```mermaid
 sequenceDiagram
     autonumber
+    actor W as Trader wallet
     participant PM as PositionManager
     actor Keeper
     participant Core as Controller + Vault
-    Keeper->>PM: Execute with current mark price
-    PM->>Core: Open position
-    Core-->>Core: Mint mirror token to vault, reserve max payout
-    Keeper->>SettlePriceFeed: Submit settlement price after expiry
+    W->>USDC: For an open, approve Controller to spend USDC if needed
+    W->>PM: Submit open or close request with ETH execution fee
+    Keeper->>FastPriceFeed: Update prices and trigger execution
+    FastPriceFeed->>PM: Execute queued requests
+    PM->>Core: Open or close position
+    Core-->>Core: On open, mint the mirror position and reserve collateral
+    PM-->>W: On fill, deliver option tokens on open or any proceeds on close
+    Keeper->>SettlePriceFeed: Publish the expiry price
+    W->>SettleManager: Settle an expired position held by this wallet
+    SettleManager-->>W: Transfer any USDC payout
 ```
 
 Execution price is the oracle mark price plus a risk premium when buying, or
@@ -197,12 +204,15 @@ flowchart LR
         STF[SettlePriceFeed]
     end
     C -->|mint · burn| OT[OptionsToken ×23<br/>ERC-1155]
+    W((Trader wallet)) -->|createOpenPosition · createClosePosition| PM
+    W -->|settlePosition| SM
     C --> V
     SM --> C
     V --> VPF
-    SM --> STF
-    K((Keepers)) -.->|prices · execution| Pricing
-    K -.-> PM
+    VPF --> STF
+    K((Keepers)) -->|update prices and execute| FPF
+    FPF -->|executePositions| PM
+    K -->|feedSettlePrices| STF
     AUTH[OptionsAuthority] -.->|roles| Engine
 ```
 
@@ -450,14 +460,15 @@ does not establish source equivalence or trading readiness.
 
 ### 3. Reproduce a trade in the hosted app
 
-Execution requires live keepers and prices, an open market and sufficient liquidity.
+This example uses USDC for payment and payout. Execution requires live keepers
+and prices, an open market and sufficient liquidity.
 
 | Step | Action | Expected result |
 | --- | --- | --- |
-| 1. Connect | Open [app.callput.app](https://app.callput.app), select **Base** and choose **Connect**. | — |
-| 2. Open | Select an unexpired market and an enabled vertical spread. Choose two strikes and an amount within the displayed limits, review and submit. | A keeper can execute the accepted request. |
-| 3. Verify | Wait for the position to appear and inspect its execution transaction on BaseScan. | The ERC-1155 balance reflects the selected underlying, expiry and strategy. |
-| 4. Close or settle | Close an executable position before expiry, or wait for expiry and its settlement price and choose **Settle**. | The position balance decreases. |
+| 1. Connect | Open [app.callput.app](https://app.callput.app), select **Base** and connect your wallet. | Your connected wallet is the sender for trade requests. |
+| 2. Open | Select an unexpired vertical spread, two strikes and an amount. If needed, approve Controller to spend the USDC, then submit the open request to PositionManager with the ETH execution fee. | PositionManager receives the USDC and queues the request for keeper execution. |
+| 3. Verify | After the request fills, view the position and inspect its execution transaction on BaseScan. | Your wallet holds the ERC-1155 balance for that spread. |
+| 4. Close or settle | Submit a close request before expiry, or choose **Settle** from the wallet holding the position after the expiry price is published. | On close, the wallet receives any proceeds after execution. On settlement, SettleManager pays any USDC due to the calling wallet. |
 
 Use the app's current dates, strikes and quotes. A funded trade was outside the
 scope of this snapshot.
